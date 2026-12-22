@@ -2,17 +2,17 @@
  "version": 1,
  "editions": [
   {
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "policy": 2,
    "reader": 1,
-   "builtAt": "2026-12-22T04:49:45+00:00",
-   "releaseAt": "2026-12-21T12:00:00+00:00",
+   "builtAt": "2026-12-22T17:57:34+00:00",
+   "releaseAt": "2026-12-22T12:00:00+00:00",
    "checked": {
-    "usm": "2026-12-21",
-    "mississippi": "2026-12-21",
-    "world": "2026-12-21"
+    "usm": "2026-12-22",
+    "mississippi": "2026-12-22",
+    "world": "2026-12-22"
    },
-   "complete": true,
+   "complete": false,
    "sources": [
     "aquila",
     "ars",
@@ -30,6 +30,7 @@
     "its",
     "linux",
     "mc",
+    "mda",
     "meta",
     "mit",
     "msresearch",
@@ -44,7 +45,6 @@
     "python",
     "quanta",
     "rust",
-    "stennis",
     "tc",
     "tr",
     "usm",
@@ -52,6 +52,177 @@
     "wired"
    ],
    "stories": [
+    {
+     "id": "6f364fd29e0e6f3c7b8ec8ee",
+     "source": "wired",
+     "title": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
+     "url": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
+     "date": "2026-12-22",
+     "image": "",
+     "publishedAt": "2026-12-22T17:27:10+00:00",
+     "guid": "0e2c85cfab05228bca29d7ba",
+     "topic": "Hardware",
+     "brief": {
+      "paragraphs": [
+       "Intel CEO Lip-Bu Tan launched Salience Capital with his son and two partners to expand his investment portfolio. The new firm joined existing ventures including Walden International, Celesta Capital, and Walden Catalyst Ventures.",
+       "Tan maintains concurrent roles as a major company executive and a prolific venture capitalist in Silicon Valley. He previously cofounded Walden International in 1987 and served as founding managing partner of Celesta Capital since 2013.",
+       "Salience Capital initially planned to raise $50 million but now states committed capital is north of $80 million. The fund recently contributed to a $30 million round for GPU cluster startup Hyperbolic led by Walden Catalyst."
+      ],
+      "takeaways": [
+       "Andrew Tan claims he has never worked at Intel or Cadence to address concerns about nepotism."
+      ]
+     }
+    },
+    {
+     "id": "798ac1c64ab3fe399872ddf7",
+     "source": "tc",
+     "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+     "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+     "date": "2026-12-22",
+     "image": "",
+     "publishedAt": "2026-12-22T17:21:13+00:00",
+     "guid": "95c43bbbbb7400c1a02aad3e",
+     "topic": "Robotics",
+     "brief": {
+      "paragraphs": [
+       "Uber announced on Tuesday that WeRide will start mapping and testing self-driving vehicles in London. WeRide expects to deliver its GXR autonomous vehicles to the UK capital within the coming weeks.",
+       "London lacks a commercial robotaxi service unlike Austin, Las Vegas, or San Francisco which have active markets.",
+       "Uber and WeRide previously launched a service in Abu Dhabi with human operators before going driverless. Madrid, Zurich, and London are included in Uber's plan to bring robotaxi services to fifteen cities by 2030."
+      ],
+      "takeaways": [
+       "Uber committed an additional $100 million investment in WeRide in May 2025 to expand global operations."
+      ]
+     }
+    },
+    {
+     "id": "390128c41c16903228810330",
+     "source": "tc",
+     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+     "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+     "date": "2026-12-22",
+     "image": "",
+     "publishedAt": "2026-12-22T16:41:50+00:00",
+     "guid": "f8cddd3a8953ed0f71d60c5a",
+     "topic": "Software engineering",
+     "brief": {
+      "paragraphs": [
+       "Cognition is launching its AI coding assistant Devin on the iPhone and iPad for developers. The iOS version moved from a waitlisted beta to an official App Store launch after September 28.",
+       "Apple previously restricted vibe-coding apps to prevent them from functioning as unauthorized runtime platforms. Cognition, valued at $78 billion, reported its annualized revenue run rate grew to over $1.4 billion.",
+       "Devin runs in the cloud and sends push notifications when human input is required for a coding session. The company noted one of Devin's bots built its Android app while it was in open testing on Google Play."
+      ],
+      "takeaways": [
+       "Developers can start coding sessions from their phones and review pull requests without ever accessing a computer.",
+       "The app offers live voice sessions for hands-free interaction while walking or commuting to work."
+      ]
+     }
+    },
+    {
+     "id": "10213b19b7a69d72c6bb0dce",
+     "source": "github",
+     "title": "What if your data analytics agent can learn in between requests?",
+     "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+     "date": "2026-12-22",
+     "image": "https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/header.png",
+     "publishedAt": "2026-12-22T16:00:00+00:00",
+     "guid": "5d5e92c2f33030d5ff905b29",
+     "topic": "Data & systems",
+     "brief": {
+      "paragraphs": [
+       "GitHub engineers built two automated learning loops to improve their analytics agent named Qubot between user requests. The nightly automation curates a searchable library from daily queries written by team members. Earlier this year, the team created a Copilot-powered agent to help teams retrieve data and generate insights independently.",
+       "Automated loops search through more historical data than the agent can access while responding to individual user questions. When Qubot matches a past query, it receives specific instructions on which tables to use and how to join them."
+      ],
+      "takeaways": [
+       "Accuracy on difficult questions rose by about twenty percentage points when the query library was enabled during testing.",
+       "The weekly automation reviews session logs to propose focused fixes through pull requests for agent skills and instructions."
+      ]
+     }
+    },
+    {
+     "id": "7b2717943023874441e24fae",
+     "source": "tc",
+     "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+     "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+     "date": "2026-12-22",
+     "image": "",
+     "publishedAt": "2026-12-22T15:45:15+00:00",
+     "guid": "73faf4bd08f7aa9715e745d9",
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "Meta launched the Muse Network to enable AI agents to communicate and collaborate directly with one another. The new platform allows users to connect their personal AI assistants with those of trusted individuals for shared tasks.",
+       "Users can create custom interactive spaces within the network to organize shared items like shopping lists or travel plans."
+      ],
+      "takeaways": [
+       "The system uses encrypted channels to transmit data while allowing each agent to decide what information to share based on user relationships.",
+       "AI assistants can follow up with their owners using reminders or requests for approval regarding ongoing tasks and schedules."
+      ]
+     }
+    },
+    {
+     "id": "ee26ff9b0e82a6c434617724",
+     "source": "tc",
+     "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+     "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+     "date": "2026-12-22",
+     "image": "",
+     "publishedAt": "2026-12-22T13:33:18+00:00",
+     "guid": "3f862865eef95297e1993ec5",
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "An Indian nonprofit urged regulators to block Meta's Muse AI assistant on WhatsApp unless rival bots regain access.",
+       "Meta launched Muse in India just two days after cutting off third-party AI agents from its Business API. The nonprofit previously sued Apple in 2021 over similar practices regarding app store payment commissions.",
+       "The group alleges Meta uses WhatsApp's dominant market position to unfairly favor its own AI assistant. Restrictions on third-party bots came into effect in January 2025 following a policy change in October."
+      ],
+      "takeaways": [
+       "Other regulators in Britain, the European Union, and Brazil have also ordered Meta to allow competing AI assistants."
+      ]
+     }
+    },
+    {
+     "id": "c2de7e6fb955fdad6cc353e1",
+     "source": "wired",
+     "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+     "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+     "date": "2026-12-22",
+     "image": "",
+     "publishedAt": "2026-12-22T11:00:00+00:00",
+     "guid": "2909afa81ceea6ca652731aa",
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "Elon Musk promised an AI movie of The Odyssey before the year ended, but the resulting film was poorly received compared to Christopher Nolan's human-made version. Christopher Nolan's The Odyssey earned over $1.8 billion while the AI-generated Grok Imagine version was derided as soulless slop by paying audiences.",
+       "Hollywood faces an existential crisis regarding artificial intelligence as actors and writers push back against technology trained on their work to replace them. Studios have eagerly leveraged AI for post-production and visual effects, yet audiences are growing increasingly frustrated with sloppy content produced by social-media-sized videos.",
+       "Industry insights manager Christofer Hamilton found that audiences investigate movies they feel are off and that broad AI use can damage a filmmaker's reputation. Ava DuVernay faced heat for using AI to animate photos in her documentary 14th, while David Fincher was chased by Letterboxd users after admitting similar use."
+      ],
+      "takeaways": [
+       "Hamilton reported that audiences are forgiving if AI is used only for smaller tasks like previsualization or cleanup on a specific shot.",
+       "High-grossing films this year included Project Hail Mary at $685 million, Backrooms at $400 million, and The Odyssey at $1.8 billion."
+      ]
+     }
+    },
+    {
+     "id": "dad4694a993df59881c90e52",
+     "source": "mit",
+     "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+     "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+     "date": "2026-12-22",
+     "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Hydrogen-Scheduling-01-press.jpg?itok=xQaqdHJe",
+     "publishedAt": "2026-12-22T10:00:00+00:00",
+     "guid": "24ca10119d34b5d05f71e3ad",
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "MIT researchers developed an artificial intelligence system to manage hydrogen production equipment. This software optimizes electrochemical operations while minimizing material wear caused by frequent start and stop cycles. The team published findings in Nature Chemical Engineering regarding their new control method for water electrolyzers.",
+       "Green hydrogen relies on intermittent renewable energy, forcing electrolyzers to ramp up or down based on fluctuating electricity prices. These rapid changes cause devices to degrade faster, shortening their operational lifespan and reducing overall performance. Previous studies often assumed steady operating conditions, creating a disconnect between theoretical models and real-world industrial behavior.",
+       "The AI learns how frequent ramp-ups degrade materials over time while balancing these factors against electricity costs and production demand. On the Texas grid, electricity prices can change by two orders of magnitude within a single week."
+      ],
+      "takeaways": [
+       "The new approach reduced material degradation by about 60 percent compared to models that only factored in electricity cost alone.",
+       "Ju Li described the system as a custom software brain that balances competing demands without starting or stopping equipment too quickly."
+      ]
+     }
+    },
     {
      "id": "b2fa99b40d2984cd575b893f",
      "source": "bair",
@@ -75,72 +246,6 @@
      }
     },
     {
-     "id": "e52469e616405d89fe0901db",
-     "source": "bair",
-     "title": "Learning Continually from Inference Compute",
-     "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
-     "date": "2026-12-21",
-     "image": "https://bair.berkeley.edu/static/blog/population-serving/card.png",
-     "publishedAt": "2026-12-21T20:54:00+00:00",
-     "guid": "0396f2661aa20448ddc52679",
-     "topic": "AI & ML",
-     "brief": {
-      "paragraphs": [
-       "When a deployed AI model answers a question, the computation used to produce that answer normally ends there. A research team described on the Berkeley AI Research blog wants to reuse some of that work to improve the model while it is serving users.",
-       "The team calls its proposal population serving. It starts with a common model and creates multiple versions with small changes to their internal settings. Each version handles a share of incoming requests. The system scores how well each one performs on the requests it receives, then periodically combines the changes, giving better performers more influence.",
-       "The researchers are exploring this approach because conventional training requires the computer to save intermediate results and perform extra calculations. Doing that while answering every request could make serving a model considerably more expensive. Their proposal uses feedback about the quality of responses to guide updates across the whole group."
-      ],
-      "takeaways": [
-       "Different requests can be handled by slightly different versions of the model.",
-       "The method depends on having a useful way to score the answers those versions produce."
-      ]
-     }
-    },
-    {
-     "id": "a6e9a4b623db4deb8ebfe22d",
-     "source": "tc",
-     "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-     "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-     "date": "2026-12-21",
-     "image": "",
-     "publishedAt": "2026-12-21T19:30:00+00:00",
-     "guid": "48f384bba67f2f666b0741fc",
-     "topic": "AI & ML",
-     "brief": {
-      "paragraphs": [
-       "Anthropic has updated Claude Sonnet and Opus to version 5.6, adding a way to build and revise three-dimensional objects inside Claude. A user can describe an object, inspect the resulting model, ask for changes and share it or move it into a computer-aided design program.",
-       "The new workspace, called a 3D Build, gives those tasks a dedicated home alongside existing tools for spreadsheets and presentations. Anthropic demonstrated the idea with requests for physical objects that could be made with a 3D printer. The company also described an early test with Unity Technologies, which used a prerelease version of Opus to recreate its Montreal office as a real-time model.",
-       "TechCrunch reports that both updates also improved scores on tests involving programming and legal work. The report leaves open how well the new modeling features will perform alongside specialist design software in everyday use."
-      ],
-      "takeaways": [
-       "Anthropic kept pricing unchanged for both models.",
-       "The update includes additional safeguards for sensitive technical tasks."
-      ]
-     }
-    },
-    {
-     "id": "d3c548005746e6f984946304",
-     "source": "tc",
-     "title": "Proton takes on Google Translate with a privacy-focused translation service",
-     "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-     "date": "2026-12-21",
-     "image": "",
-     "publishedAt": "2026-12-21T17:42:29+00:00",
-     "guid": "d30a9e8ef96a7e1c9b427c54",
-     "topic": "AI & ML",
-     "brief": {
-      "paragraphs": [
-       "Proton has introduced a web translation service that works across 75 languages. Proton Translate accepts typed text, images and files, including PDF documents, Word files and PowerPoint presentations. Users can choose a faster translation or a slower review mode and adjust how formal or literal the result sounds.",
-       "The service runs on Proton’s Lumo assistant. According to the company, the browser encrypts material before sending it to the server. The server must decrypt it to perform the translation, then encrypts the result for the return trip. The browser reconstructs the document layout in temporary memory.",
-       "Proton says it does not keep a server log of requests or use submitted content to train models. The company developed the tool in part because its own teams needed to translate sensitive business documents across several countries. It also offers a way for developers to add translation to other software."
-      ],
-      "takeaways": [
-       "Visitors can translate up to 2,000 characters at once without an account.",
-       "Registered users get 5,000 characters per request, or 10,000 with a paid Proton plan."
-      ]
-     }
-    },
-    {
      "id": "7adc59262da1fa284cedc43a",
      "source": "meta",
      "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
@@ -159,28 +264,6 @@
       "takeaways": [
        "Meta is expanding the scope of its migration to include software signatures and device credentials.",
        "The company cites the difficulty of updating security features embedded in long-lived devices."
-      ]
-     }
-    },
-    {
-     "id": "dc92c5d40ae2189f638a1b40",
-     "source": "tc",
-     "title": "Earendil releases Pi Roam, an open source agentic operating system",
-     "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-     "date": "2026-12-21",
-     "image": "",
-     "publishedAt": "2026-12-21T17:00:00+00:00",
-     "guid": "a3c7f0be2a8d1dfc96cf912f",
-     "topic": "Software engineering",
-     "brief": {
-      "paragraphs": [
-       "Earendil has released Pi Roam, an open source platform where several people can work with the same AI agents. The Vienna startup also announced $25 million in seed funding to expand its team and develop a business around its software.",
-       "The platform builds on Pi, a tool that connects language models with the instructions and software they need to perform tasks. An earlier version called Pi Durable let agents keep working over long periods. Roam gives colleagues a way to share that work and assign different permissions to people in a common workspace.",
-       "One example came from Earendil’s own team. While working on a font, the team used Roam to create an editor for the individual characters. Colleagues could open the editor together and change the shapes in real time. They only needed that particular tool for the duration of the project."
-      ],
-      "takeaways": [
-       "Earendil also uses the platform to coordinate a bot that sorts software issue reports.",
-       "USV, Accel and Balderton led the funding round."
       ]
      }
     },
@@ -251,28 +334,6 @@
      }
     },
     {
-     "id": "04276bf6a3b1bd4031e70e7a",
-     "source": "openai",
-     "title": "Introducing OpenAI Voyager",
-     "url": "https://openai.com/index/voyager/",
-     "date": "2026-12-21",
-     "image": "",
-     "publishedAt": "2026-12-21T14:00:00+00:00",
-     "guid": "88e0aad773382dc92e6332f3",
-     "topic": "AI & ML",
-     "brief": {
-      "paragraphs": [
-       "OpenAI has announced Voyager, a program that gives selected companies and research organizations early access to AI models. The first model available through the program is GPT-Ada. OpenAI says its teams will work directly with participants on projects that have been difficult to complete with existing tools.",
-       "The announcement describes work in areas including chip design, software engineering, filmmaking and games. In one example, an engineering partner reported using the model to explore different arrangements for components and connections on a circuit board. That let the team compare more design options through simulation.",
-       "OpenAI also says one of its engineers built a JavaScript engine in two days with the model’s help. The company reported that the engine was in internal use and being prepared for production. The examples come from OpenAI and early participants, so they give a limited picture of how the model might perform on other projects."
-      ],
-      "takeaways": [
-       "Organizations interested in joining can contact OpenAI through the announcement.",
-       "OpenAI says lessons from the program will help guide future releases for a wider audience."
-      ]
-     }
-    },
-    {
      "id": "3d873dd5b56d4fc92de6d807",
      "source": "openai",
      "title": "The next generation of game development",
@@ -291,50 +352,6 @@
       "takeaways": [
        "The film adaptation is a research preview and may have performance issues on some devices.",
        "OpenAI is making GPT-Ada available to selected organizations through its Voyager program."
-      ]
-     }
-    },
-    {
-     "id": "e0b1b9fb0053500cf9aa8b5f",
-     "source": "openai",
-     "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-     "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
-     "date": "2026-12-20",
-     "image": "",
-     "publishedAt": "2026-12-21T00:00:00+00:00",
-     "guid": "67851e683cdab800d7d7d8c3",
-     "topic": "Cybersecurity",
-     "brief": {
-      "paragraphs": [
-       "OpenAI has announced GPT-6.2 Cyber and outlined changes to its Daybreak program for security teams. Access to the new model will initially go to a selection of Daybreak Red customers, with Amazon Bedrock among the ways those customers can use it.",
-       "The company highlights the challenge of maintaining software when the original source code is unavailable. According to OpenAI, its teams have used the model to examine compiled applications and firmware, propose repairs and check whether those repairs work. The company described tests involving both physical devices and software simulations.",
-       "OpenAI also announced changes to the general-purpose models available to participants. All Daybreak Red customers will get access to a version of GPT-6.3 Astra with adjusted restrictions for security work. A broader group of Daybreak Blue participants will be invited to evaluate two earlier models. The reported performance findings come from OpenAI’s own announcement."
-      ],
-      "takeaways": [
-       "Eligibility for the new cybersecurity model is narrower than eligibility for the general-purpose update.",
-       "The Daybreak Blue tests involve GPT-6 Astra and GPT-6.1 Sol."
-      ]
-     }
-    },
-    {
-     "id": "344f5284db03552a2a8980c2",
-     "source": "tc",
-     "title": "US Senate passes new chip export controls",
-     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-     "date": "2026-12-20",
-     "image": "",
-     "publishedAt": "2026-12-20T21:05:06+00:00",
-     "guid": "93bec3c6ee8dbca65c5a2c24",
-     "topic": "Hardware",
-     "brief": {
-      "paragraphs": [
-       "The U.S. Senate voted unanimously for a package of restrictions on exports of advanced AI chips, TechCrunch reports, citing CNBC. The bill still needed action in the House at the time of publication.",
-       "The proposal would limit shipments of the most powerful chips to countries including China and Iran. It would also restrict sales of some manufacturing equipment to companies in those countries. A separate provision would require businesses to keep track of where their advanced chips are located.",
-       "The Senate combined language from three earlier proposals that had been included in a defense spending measure that failed to pass. Senator Elizabeth Warren publicly supported the new package, describing it as a way to prevent sensitive U.S. technology from reaching countries of concern."
-      ],
-      "takeaways": [
-       "The package covers chipmaking equipment as well as finished processors.",
-       "The Senate vote was one step in the legislative process. The report did not establish that the proposal had become law."
       ]
      }
     },
