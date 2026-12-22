@@ -4,7 +4,7 @@
   {
    "day": "2026-12-21",
    "policy": 2,
-   "builtAt": "2026-12-22T01:18:34+00:00",
+   "builtAt": "2026-12-22T01:35:57+00:00",
    "releaseAt": "2026-12-21T12:00:00+00:00",
    "checked": {
     "usm": "2026-12-21",
@@ -29,18 +29,15 @@
     "its",
     "linux",
     "mc",
-    "mda",
     "meta",
     "mit",
     "msresearch",
     "msstate",
     "mstoday",
-    "muw",
     "ncs4",
     "ncsc",
     "nist",
     "nvidia",
-    "olemiss",
     "openai",
     "python",
     "quanta",
@@ -74,16 +71,6 @@
      "publishedAt": "2026-12-21T20:54:00+00:00",
      "guid": "0396f2661aa20448ddc52679",
      "topic": "AI & ML"
-    },
-    {
-     "id": "bbb1f7dafe4d138f0425818b",
-     "source": "mda",
-     "title": "CoreWeave plans more than $6.1 billion multiyear investment in Ellisville",
-     "url": "https://mississippi.org/news/coreweave-plans-more-than-6-1-billion-investment-in-ellisville/",
-     "date": "2026-12-21",
-     "image": "https://mississippi.org/wp-content/uploads/MDA-MSORG-Coreweave.jpg",
-     "publishedAt": "2026-12-21T19:30:38+00:00",
-     "topic": "Data & systems"
     },
     {
      "id": "a6e9a4b623db4deb8ebfe22d",
@@ -247,15 +234,6 @@
      "date": "2026-12-15",
      "image": "https://www.msstate.edu/sites/www.msstate.edu/files/styles/msstatedrupal_large/public/2026-12/Gang%20Li_FEATURED.jpg?itok=Gueb2Y5o",
      "publishedAt": "2026-12-15T16:11:46+00:00",
-     "topic": "AI & ML"
-    },
-    {
-     "id": "ca250307f04ef474f11e95cf",
-     "source": "olemiss",
-     "title": "Ole Miss Research Examines AI's Role in Consumer Decision-Making",
-     "url": "https://olemiss.edu/news/2026/12/ole-miss-research-examines-ais-role-in-consumer-decision-making/index.html",
-     "date": "2026-12-15",
-     "image": "https://olemiss.edu/news/2026/12/ole-miss-research-examines-ais-role-in-consumer-decision-making/ucimg-4162-1.jpg",
      "topic": "AI & ML"
     },
     {
