@@ -60,7 +60,18 @@
      "image": "https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg",
      "publishedAt": "2026-12-21T21:30:00+00:00",
      "guid": "95b64f6306789cb86d4fd075",
-     "topic": "AI & ML"
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "A single high-energy particle can change a bit in a computer’s memory. On a spacecraft, that could quietly alter one of the numbers a neural network uses to make a prediction. Researchers writing on the Berkeley AI Research blog describe a way for the network to detect and repair some of that damage as it runs.",
+       "Their method, called Projection Healing, looks for numbers that break the usual patterns in a group of related values. If the discrepancy is large and concentrated in a few places, the system uses the remaining values to estimate what belongs in those positions. It leaves the rest alone.",
+       "That approach addresses a problem with ordinary memory protection. A particle passing through stacked layers of memory can affect several bits at once. The researchers designed the repair process to work without having to store a second copy of the entire network."
+      ],
+      "takeaways": [
+       "The method checks both stored model weights and intermediate values produced during calculations.",
+       "The researchers report roughly twice the survivability in tests on standard hardware."
+      ]
+     }
     },
     {
      "id": "e52469e616405d89fe0901db",
@@ -71,7 +82,18 @@
      "image": "https://bair.berkeley.edu/static/blog/population-serving/card.png",
      "publishedAt": "2026-12-21T20:54:00+00:00",
      "guid": "0396f2661aa20448ddc52679",
-     "topic": "AI & ML"
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "When a deployed AI model answers a question, the computation used to produce that answer normally ends there. A research team described on the Berkeley AI Research blog wants to reuse some of that work to improve the model while it is serving users.",
+       "The team calls its proposal population serving. It starts with a common model and creates multiple versions with small changes to their internal settings. Each version handles a share of incoming requests. The system scores how well each one performs on the requests it receives, then periodically combines the changes, giving better performers more influence.",
+       "The researchers are exploring this approach because conventional training requires the computer to save intermediate results and perform extra calculations. Doing that while answering every request could make serving a model considerably more expensive. Their proposal uses feedback about the quality of responses to guide updates across the whole group."
+      ],
+      "takeaways": [
+       "Different requests can be handled by slightly different versions of the model.",
+       "The method depends on having a useful way to score the answers those versions produce."
+      ]
+     }
     },
     {
      "id": "a6e9a4b623db4deb8ebfe22d",
@@ -82,7 +104,18 @@
      "image": "",
      "publishedAt": "2026-12-21T19:30:00+00:00",
      "guid": "48f384bba67f2f666b0741fc",
-     "topic": "AI & ML"
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "Anthropic has updated Claude Sonnet and Opus to version 5.6, adding a way to build and revise three-dimensional objects inside Claude. A user can describe an object, inspect the resulting model, ask for changes and share it or move it into a computer-aided design program.",
+       "The new workspace, called a 3D Build, gives those tasks a dedicated home alongside existing tools for spreadsheets and presentations. Anthropic demonstrated the idea with requests for physical objects that could be made with a 3D printer. The company also described an early test with Unity Technologies, which used a prerelease version of Opus to recreate its Montreal office as a real-time model.",
+       "TechCrunch reports that both updates also improved scores on tests involving programming and legal work. The report leaves open how well the new modeling features will perform alongside specialist design software in everyday use."
+      ],
+      "takeaways": [
+       "Anthropic kept pricing unchanged for both models.",
+       "The update includes additional safeguards for sensitive technical tasks."
+      ]
+     }
     },
     {
      "id": "d3c548005746e6f984946304",
@@ -93,7 +126,18 @@
      "image": "",
      "publishedAt": "2026-12-21T17:42:29+00:00",
      "guid": "d30a9e8ef96a7e1c9b427c54",
-     "topic": "AI & ML"
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "Proton has introduced a web translation service that works across 75 languages. Proton Translate accepts typed text, images and files, including PDF documents, Word files and PowerPoint presentations. Users can choose a faster translation or a slower review mode and adjust how formal or literal the result sounds.",
+       "The service runs on Proton’s Lumo assistant. According to the company, the browser encrypts material before sending it to the server. The server must decrypt it to perform the translation, then encrypts the result for the return trip. The browser reconstructs the document layout in temporary memory.",
+       "Proton says it does not keep a server log of requests or use submitted content to train models. The company developed the tool in part because its own teams needed to translate sensitive business documents across several countries. It also offers a way for developers to add translation to other software."
+      ],
+      "takeaways": [
+       "Visitors can translate up to 2,000 characters at once without an account.",
+       "Registered users get 5,000 characters per request, or 10,000 with a paid Proton plan."
+      ]
+     }
     },
     {
      "id": "7adc59262da1fa284cedc43a",
@@ -104,7 +148,18 @@
      "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Acclerating-Post-Quantum-Cryptography-Migration-1.png",
      "publishedAt": "2026-12-21T17:00:08+00:00",
      "guid": "4c5d38509d5b9f067b3b286b",
-     "topic": "Cybersecurity"
+     "topic": "Cybersecurity",
+     "brief": {
+      "paragraphs": [
+       "Meta says it is bringing forward work on a new generation of security protections across its products and infrastructure. The company had concentrated first on keeping communications private. It now plans to move faster on the systems that confirm the identity of a service and establish whether a software update can be trusted.",
+       "The two jobs require separate work. A connection can use newer technology to protect information in transit while still relying on an older type of certificate to establish who is on the other end. Meta says that distinction matters especially for hardware that may remain in service for years.",
+       "The company plans to use reviewed implementations of standards published by the U.S. National Institute of Standards and Technology. It also wants to make future upgrades easier by reducing the number of places in an application that have to change when a security component is replaced."
+      ],
+      "takeaways": [
+       "Meta is expanding the scope of its migration to include software signatures and device credentials.",
+       "The company cites the difficulty of updating security features embedded in long-lived devices."
+      ]
+     }
     },
     {
      "id": "dc92c5d40ae2189f638a1b40",
@@ -115,7 +170,18 @@
      "image": "",
      "publishedAt": "2026-12-21T17:00:00+00:00",
      "guid": "a3c7f0be2a8d1dfc96cf912f",
-     "topic": "Software engineering"
+     "topic": "Software engineering",
+     "brief": {
+      "paragraphs": [
+       "Earendil has released Pi Roam, an open source platform where several people can work with the same AI agents. The Vienna startup also announced $25 million in seed funding to expand its team and develop a business around its software.",
+       "The platform builds on Pi, a tool that connects language models with the instructions and software they need to perform tasks. An earlier version called Pi Durable let agents keep working over long periods. Roam gives colleagues a way to share that work and assign different permissions to people in a common workspace.",
+       "One example came from Earendil’s own team. While working on a font, the team used Roam to create an editor for the individual characters. Colleagues could open the editor together and change the shapes in real time. They only needed that particular tool for the duration of the project."
+      ],
+      "takeaways": [
+       "Earendil also uses the platform to coordinate a bot that sorts software issue reports.",
+       "USV, Accel and Balderton led the funding round."
+      ]
+     }
     },
     {
      "id": "7589d3c3c294a7f55b9dce09",
@@ -126,7 +192,18 @@
      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Default.webp",
      "publishedAt": "2026-12-21T16:25:56+00:00",
      "guid": "1fbe205fca9c6e2ee465b7f4",
-     "topic": "Data & systems"
+     "topic": "Data & systems",
+     "brief": {
+      "paragraphs": [
+       "Computer scientists are revisiting years of research after two AI labs announced separate results challenging a widely used assumption, Quanta Magazine reports. The assumption, known as the exponential time hypothesis, has helped shape how researchers talk about the limits of computation since the late 1990s.",
+       "Quanta recounts how MIT professor Ryan Williams first approached a small group of colleagues with a hypothetical question about sharing a major discovery. One of the people he contacted was Russell Impagliazzo, a computer scientist who had helped formulate the hypothesis. Impagliazzo described the prospect of reexamining work built on the idea as unsettling.",
+       "According to the magazine, OpenAI made its announcement public several days after those conversations. Anthropic followed with a separate announcement within hours. The article looks at how researchers reacted to an unexpected result and why colleagues urged the labs to share their findings with the wider scientific community."
+      ],
+      "takeaways": [
+       "Quanta interviewed researchers involved in the early discussions about the news.",
+       "The report focuses on the reaction across theoretical computer science."
+      ]
+     }
     },
     {
      "id": "7284c19363b9416caf4dc5c0",
@@ -137,7 +214,18 @@
      "image": "https://spectrum.ieee.org/media-library/a-decorative-glass-slab-with-two-grey-microchips-embedded-in-it.jpg?id=68908422&width=980",
      "publishedAt": "2026-12-21T15:00:02+00:00",
      "guid": "1c4f200b98cfc402ecacaebe",
-     "topic": "Hardware"
+     "topic": "Hardware",
+     "brief": {
+      "paragraphs": [
+       "Xiaomi’s 18 Fold smartphone marks a milestone for China’s memory industry, according to IEEE Spectrum. A version of the phone that went on sale in September used a new generation of mobile memory supplied by CXMT. The magazine describes it as the first consumer product to include LPDDR6.",
+       "Two Chinese companies are making gains in different parts of the market. CXMT makes DRAM, which devices use while programs are running. Yangtze Memory Technologies, known as YMTC, makes NAND flash, which stores files and other data. Their progress follows more than a decade of investment in manufacturing and design.",
+       "Looking ahead to 2027, the report identifies an opportunity for CXMT to expand into the high-bandwidth memory used by AI processors. It also points to uncertainty about which markets the firms can reach. The magazine expects demand from AI infrastructure to keep pressure on supply even as production grows."
+      ],
+      "takeaways": [
+       "Counterpoint Research put CXMT’s share of global DRAM revenue at 10% in the second quarter of 2026.",
+       "YMTC accounted for 14% of NAND shipments when measured by the number of bits shipped."
+      ]
+     }
     },
     {
      "id": "7831ceb8e6113ad5866e407d",
@@ -148,7 +236,18 @@
      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5RPSS37N76E9EDWWFNHQVF.png",
      "publishedAt": "2026-12-21T14:00:00+00:00",
      "guid": "9cfc082ea8473a26f4080601",
-     "topic": "Data & systems"
+     "topic": "Data & systems",
+     "brief": {
+      "paragraphs": [
+       "Cloudflare has introduced a way for website owners to set a shared traffic limit across its network. The feature is designed for services that receive requests from many locations but depend on a common set of servers to do the work.",
+       "A developer might want to put a single limit on how often an application uses a particular API key. With separate counts at each data center, the developer has to estimate how that activity will be divided among locations. A change in where requests come from can make those estimates less useful.",
+       "Cloudflare says the new feature combines activity from more than 340 data centers. Each location uses the shared count when deciding whether the configured limit has been reached. That gives a service owner a way to tie the rule more closely to how much traffic the underlying service can handle."
+      ],
+      "takeaways": [
+       "Cloudflare announced early access through its Advanced Rate Limiting product.",
+       "Rules based on IP addresses continue to use local counters."
+      ]
+     }
     },
     {
      "id": "04276bf6a3b1bd4031e70e7a",
@@ -159,7 +258,18 @@
      "image": "",
      "publishedAt": "2026-12-21T14:00:00+00:00",
      "guid": "88e0aad773382dc92e6332f3",
-     "topic": "AI & ML"
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "OpenAI has announced Voyager, a program that gives selected companies and research organizations early access to AI models. The first model available through the program is GPT-Ada. OpenAI says its teams will work directly with participants on projects that have been difficult to complete with existing tools.",
+       "The announcement describes work in areas including chip design, software engineering, filmmaking and games. In one example, an engineering partner reported using the model to explore different arrangements for components and connections on a circuit board. That let the team compare more design options through simulation.",
+       "OpenAI also says one of its engineers built a JavaScript engine in two days with the model’s help. The company reported that the engine was in internal use and being prepared for production. The examples come from OpenAI and early participants, so they give a limited picture of how the model might perform on other projects."
+      ],
+      "takeaways": [
+       "Organizations interested in joining can contact OpenAI through the announcement.",
+       "OpenAI says lessons from the program will help guide future releases for a wider audience."
+      ]
+     }
     },
     {
      "id": "3d873dd5b56d4fc92de6d807",
@@ -170,7 +280,18 @@
      "image": "",
      "publishedAt": "2026-12-21T05:44:00+00:00",
      "guid": "17b95348f62d6a8f11a98ce0",
-     "topic": "Data & systems"
+     "topic": "Data & systems",
+     "brief": {
+      "paragraphs": [
+       "In a two-week experiment, a small team at OpenAI made two games with the help of GPT-Ada. One adapted an animated film in development, while the other began as an original project in Unreal Engine. The team wanted to see how quickly developers could explore different ideas and turn them into playable scenes.",
+       "For the adaptation, filmmakers at Native Foreign and Amersia supplied footage and concept art from CRITTERZ. The developers had to create an island that players could explore from different angles. The team also worked on how a character’s glider responded to wind and gravity as the player moved through the environment.",
+       "The second game, Bite Size Town, involved testing dozens of prototypes. The team settled on a world where players could break apart hundreds of individually modeled objects. OpenAI presents both projects as examples of its own development process with the model."
+      ],
+      "takeaways": [
+       "The film adaptation is a research preview and may have performance issues on some devices.",
+       "OpenAI is making GPT-Ada available to selected organizations through its Voyager program."
+      ]
+     }
     },
     {
      "id": "e0b1b9fb0053500cf9aa8b5f",
@@ -181,7 +302,18 @@
      "image": "",
      "publishedAt": "2026-12-21T00:00:00+00:00",
      "guid": "67851e683cdab800d7d7d8c3",
-     "topic": "Cybersecurity"
+     "topic": "Cybersecurity",
+     "brief": {
+      "paragraphs": [
+       "OpenAI has announced GPT-6.2 Cyber and outlined changes to its Daybreak program for security teams. Access to the new model will initially go to a selection of Daybreak Red customers, with Amazon Bedrock among the ways those customers can use it.",
+       "The company highlights the challenge of maintaining software when the original source code is unavailable. According to OpenAI, its teams have used the model to examine compiled applications and firmware, propose repairs and check whether those repairs work. The company described tests involving both physical devices and software simulations.",
+       "OpenAI also announced changes to the general-purpose models available to participants. All Daybreak Red customers will get access to a version of GPT-6.3 Astra with adjusted restrictions for security work. A broader group of Daybreak Blue participants will be invited to evaluate two earlier models. The reported performance findings come from OpenAI’s own announcement."
+      ],
+      "takeaways": [
+       "Eligibility for the new cybersecurity model is narrower than eligibility for the general-purpose update.",
+       "The Daybreak Blue tests involve GPT-6 Astra and GPT-6.1 Sol."
+      ]
+     }
     },
     {
      "id": "344f5284db03552a2a8980c2",
@@ -192,7 +324,18 @@
      "image": "",
      "publishedAt": "2026-12-20T21:05:06+00:00",
      "guid": "93bec3c6ee8dbca65c5a2c24",
-     "topic": "Hardware"
+     "topic": "Hardware",
+     "brief": {
+      "paragraphs": [
+       "The U.S. Senate voted unanimously for a package of restrictions on exports of advanced AI chips, TechCrunch reports, citing CNBC. The bill still needed action in the House at the time of publication.",
+       "The proposal would limit shipments of the most powerful chips to countries including China and Iran. It would also restrict sales of some manufacturing equipment to companies in those countries. A separate provision would require businesses to keep track of where their advanced chips are located.",
+       "The Senate combined language from three earlier proposals that had been included in a defense spending measure that failed to pass. Senator Elizabeth Warren publicly supported the new package, describing it as a way to prevent sensitive U.S. technology from reaching countries of concern."
+      ],
+      "takeaways": [
+       "The package covers chipmaking equipment as well as finished processors.",
+       "The Senate vote was one step in the legislative process. The report did not establish that the proposal had become law."
+      ]
+     }
     },
     {
      "id": "5971a3411ffd0197dc17deeb",
@@ -201,7 +344,18 @@
      "url": "https://www.usm.edu/news/2026/releases/gulf-blue-announces-fifth-cohort.php",
      "date": "2026-12-18",
      "image": "https://www.usm.edu/news/2026/_images/gulf-blue-vector-from-brittney.jpg",
-     "topic": "Robotics"
+     "topic": "Robotics",
+     "brief": {
+      "paragraphs": [
+       "Six maritime technology companies will come to the Mississippi Gulf Coast in 2027 for the fifth Gulf Blue Navigator program. The accelerator works with businesses that already have technology in development and need a place to demonstrate it to potential customers.",
+       "This group will focus on the stretch of water closest to shore. A navigation system that works in open water can face very different conditions there. Waves break, the shape of the bottom changes, and suspended material can make it difficult for a camera to see. Equipment can also lose its connection to operators on land.",
+       "The program will give companies access to researchers, facilities and testing opportunities through Southern Miss and its partners. The U.S. Army Engineer Research and Development Center is helping support the effort. The companies will have opportunities to show how their equipment performs under coastal conditions and get feedback from people who might use it."
+      ],
+      "takeaways": [
+       "The program focuses on navigation, sensing and autonomous maritime systems.",
+       "Gulf Blue says 17 of the 24 companies it previously supported established a presence in Mississippi."
+      ]
+     }
     },
     {
      "id": "c7fed56e5966ad5b9150978b",
@@ -213,7 +367,18 @@
      "publishedAt": "2026-12-15T17:34:21+00:00",
      "guid": "4b4194c88cabf3412b5fe4a4",
      "dateKind": "deposit",
-     "topic": "AI & ML"
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "How can a computer fill a hole in a picture more accurately? A Southern Miss thesis tested a change to the way an image model learns. During training, the model received a larger penalty for errors in the missing area of a picture.",
+       "The researcher held the model design and training schedule constant, then compared results on two sets of small images. Giving the missing area more attention helped in both tests, but by different amounts. The effect was much larger on the MNIST dataset than on CIFAR-10.",
+       "The comparison measured how closely reconstructed pixels matched the original. The results suggest the choice of weight needs to be tested for the particular images being restored."
+      ],
+      "takeaways": [
+       "The average squared error in the missing area fell by 39% in the reported MNIST tests.",
+       "On CIFAR-10, the reported improvement on that measure was 8.21%."
+      ]
+     }
     },
     {
      "id": "03eb84fdf38d125d3c305f19",
@@ -225,7 +390,18 @@
      "publishedAt": "2026-12-15T17:33:50+00:00",
      "guid": "514a1413389c7c4779f0e3fe",
      "dateKind": "deposit",
-     "topic": "AI & ML"
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "A Southern Miss study of Moss Point, Mississippi, asked which neighborhoods should be first in line for flood prevention work. The federal map the city uses leaves out many places that residents say flood repeatedly. The researcher compared that map with a second picture of flooding built from 158 locations identified by local participants.",
+       "The study examined decades of rainfall, river flow and storm surge records. Heavy rain and elevated coastal water were the most important combination. They tended to occur together in summer and fall, when tropical weather affects the Gulf Coast.",
+       "Three machine learning methods helped identify places where flooding was more likely. The researcher then combined those estimates with seven measures of how vulnerable residents were to the effects of a flood. Ward 4 emerged as the highest priority under the main calculation. Changing the importance assigned to individual factors changed the ordering of the wards."
+      ],
+      "takeaways": [
+       "Using locally reported flood sites changed which features of the landscape best predicted risk.",
+       "Four of the six most extreme overlapping events coincided with named tropical storms."
+      ]
+     }
     },
     {
      "id": "0eb233c4f6143c84dee1561c",
@@ -235,7 +411,18 @@
      "date": "2026-12-15",
      "image": "https://www.msstate.edu/sites/www.msstate.edu/files/styles/msstatedrupal_large/public/2026-12/Gang%20Li_FEATURED.jpg?itok=Gueb2Y5o",
      "publishedAt": "2026-12-15T16:11:46+00:00",
-     "topic": "AI & ML"
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "Mississippi State mechanical engineering professor Gang Li has received a fellowship to study a difficult decision for offshore operators. When an aging platform becomes unsafe, taking it apart can also put workers and the surrounding water at risk.",
+       "Li plans to build an AI system that pulls together maintenance records, readings from sensors and information about the surrounding environment. The system would estimate the condition of parts that lack sensors. Different AI assistants would examine problems such as corrosion and fatigue in the metal, then recommend a way to retire the platform.",
+       "Over the two-year project, Li plans to compare removal strategies using a virtual platform. He will also test the prototype against the histories of real structures and develop reports that let regulators trace recommendations back to the evidence. The American Bureau of Shipping is a partner on the project."
+      ],
+      "takeaways": [
+       "Li is one of seven fellows in the Gulf Research Program’s energy track for 2026–2028.",
+       "A federal study published in 2025 counted roughly 1,700 platforms in Gulf waters in 2022."
+      ]
+     }
     },
     {
      "id": "e3edb73870a519e926d40e4e",
@@ -244,7 +431,18 @@
      "url": "https://www.usm.edu/news/2026/releases/hatchathon-2026.php",
      "date": "2026-11-23",
      "image": "https://www.usm.edu/news/2026/_images/2026-hatchathon.jpeg",
-     "topic": "Software engineering"
+     "topic": "Software engineering",
+     "brief": {
+      "paragraphs": [
+       "Three Southern Miss students won the $3,000 grand prize at Hatchathon 2026 with GG, a rehabilitation system that uses sensors to help physical therapists follow a patient’s recovery at home. Sakshyam Sigdel, Aayusha Niroula and Prasant Koirala developed the project during a weeklong competition.",
+       "Teams had seven days to turn an idea into a working prototype they could demonstrate to judges. Industry mentors helped participants test their assumptions and work through technical problems before the final demonstrations. The two strongest teams in each of four categories then advanced to a live final.",
+       "The categories gave students several ways to apply computing skills. One focused on using AI and data analysis in health and biology. Others asked students to address Gulf Coast industry needs, update older technology or solve everyday problems for people on campus. The Southern Miss Center for Entrepreneurship and VOXO organized the competition together."
+      ],
+      "takeaways": [
+       "Participation rose from 26 teams in 2025 to 48 in 2026.",
+       "Eight teams advanced to compete for the overall prize."
+      ]
+     }
     },
     {
      "id": "a3d245f80994f06bbed1b173",
@@ -253,9 +451,21 @@
      "url": "https://www.usm.edu/news/2026/releases/research-day-2026.php",
      "date": "2026-11-16",
      "image": "https://www.usm.edu/news/2026/_images/research-day-2.jpg",
-     "topic": "Robotics"
+     "topic": "Robotics",
+     "brief": {
+      "paragraphs": [
+       "A camera that can work underwater gives researchers a way to observe the Gulf from a different perspective. Underwater video was among the technologies Southern Miss demonstrated during its annual Research Day on November 6. The gathering took place in Ocean Springs at the Marine Education Center.",
+       "The event connected people who work on problems ranging from computer engineering to coastal science and crowd safety. Jose Martinez, a computer science and computer engineering professor, joined Kelly Darnell of the Gulf Coast Research Laboratory and Stacey Hall of the university’s sports safety center for a panel moderated by Leila Hamdan.",
+       "Later sessions covered how researchers move ideas into practice and collaborate across departments. The afternoon showcase gave participants a closer look at that work through research posters, live demonstrations, exhibits and visits to university laboratories. Projects included engineering, health, education and marine science."
+      ],
+      "takeaways": [
+       "Coastal demonstrations included uncrewed maritime systems and the operation of research vessels.",
+       "Tours included the university’s aquaculture center and aquatic toxicology lab."
+      ]
+     }
     }
-   ]
+   ],
+   "reader": 1
   }
  ]
 }
