@@ -5,14 +5,14 @@
    "day": "2026-12-22",
    "policy": 2,
    "reader": 1,
-   "builtAt": "2026-12-22T19:11:17+00:00",
+   "builtAt": "2026-12-22T20:26:11+00:00",
    "releaseAt": "2026-12-22T12:00:00+00:00",
    "checked": {
     "usm": "2026-12-22",
     "mississippi": "2026-12-22",
     "world": "2026-12-22"
    },
-   "complete": false,
+   "complete": true,
    "sources": [
     "aquila",
     "ars",
@@ -30,6 +30,7 @@
     "its",
     "linux",
     "mc",
+    "mda",
     "meta",
     "mit",
     "msresearch",
@@ -52,6 +53,28 @@
     "wired"
    ],
    "stories": [
+    {
+     "id": "4094dbfa3ad668f605b5d019",
+     "source": "openai",
+     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+     "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+     "date": "2026-12-22",
+     "image": "",
+     "publishedAt": "2026-12-22T19:00:00+00:00",
+     "guid": "fd0e2025c66a92e51f4eafe6",
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "OpenAI released an update to ChatGPT for Financial Services featuring GPT-6.3 Astra, which improves financial reasoning and judgment capabilities. The new version adds Company Screeners tools and precise search features to help investors find specific companies based on criteria.",
+       "Financial professionals face challenges applying advanced AI to the nuanced details required for accurate investment analysis and decision making. Previous versions of the model trained users to use financial search tools more effectively to synthesize complex document information.",
+       "GPT-6.3 Astra connects information across various financial documents to help analysts understand what drives a company's performance. A footnote in a quarterly filing might reveal that $500 million of debt has been refinanced, extending its maturity by five years."
+      ],
+      "takeaways": [
+       "The model scored 50.9% on average during internal investment banking tasks compared to 46.8% for Claude Fable 5.2.",
+       "GPT-6.3 Astra performed at approximately 70% lower cost per task than the competing model during evaluation."
+      ]
+     }
+    },
     {
      "id": "655cbc003b0300f63480cf99",
      "source": "wired",
@@ -223,6 +246,27 @@
      }
     },
     {
+     "id": "9e1a02e23bdd46ee74890344",
+     "source": "openai",
+     "title": "An update on OpenAI’s approach to safety cases",
+     "url": "https://openai.com/index/openai-safety-cases-update/",
+     "date": "2026-12-22",
+     "image": "",
+     "publishedAt": "2026-12-22T12:00:00+00:00",
+     "guid": "ec2257dec21f2717b1bfab50",
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "OpenAI now requires every research job involving inference to have an approved safety case before execution. The Control Room system automatically enforces this requirement across the organization's research infrastructure.",
+       "Safety cases help build confidence that alignment, monitoring, and security safeguards can manage risks during training and deployment. Engineering organizations in other safety-critical industries also use safety cases as a core mechanism for confidence building.",
+       "Researchers and reviewers use these documents to test assumptions and agree on necessary safeguards before starting a training run. Each case answers three specific questions regarding model alignment, perimeter protection, and monitoring capabilities during the workload."
+      ],
+      "takeaways": [
+       "Reviews can involve safety, research, and security leads to identify gaps teams must address before moving forward."
+      ]
+     }
+    },
+    {
      "id": "c2de7e6fb955fdad6cc353e1",
      "source": "wired",
      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
@@ -241,28 +285,6 @@
       "takeaways": [
        "Hamilton reported that audiences are forgiving if AI is used only for smaller tasks like previsualization or cleanup on a specific shot.",
        "High-grossing films this year included Project Hail Mary at $685 million, Backrooms at $400 million, and The Odyssey at $1.8 billion."
-      ]
-     }
-    },
-    {
-     "id": "dad4694a993df59881c90e52",
-     "source": "mit",
-     "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
-     "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
-     "date": "2026-12-22",
-     "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Hydrogen-Scheduling-01-press.jpg?itok=xQaqdHJe",
-     "publishedAt": "2026-12-22T10:00:00+00:00",
-     "guid": "24ca10119d34b5d05f71e3ad",
-     "topic": "AI & ML",
-     "brief": {
-      "paragraphs": [
-       "MIT researchers developed an artificial intelligence system to manage hydrogen production equipment. This software optimizes electrochemical operations while minimizing material wear caused by frequent start and stop cycles. The team published findings in Nature Chemical Engineering regarding their new control method for water electrolyzers.",
-       "Green hydrogen relies on intermittent renewable energy, forcing electrolyzers to ramp up or down based on fluctuating electricity prices. These rapid changes cause devices to degrade faster, shortening their operational lifespan and reducing overall performance. Previous studies often assumed steady operating conditions, creating a disconnect between theoretical models and real-world industrial behavior.",
-       "The AI learns how frequent ramp-ups degrade materials over time while balancing these factors against electricity costs and production demand. On the Texas grid, electricity prices can change by two orders of magnitude within a single week."
-      ],
-      "takeaways": [
-       "The new approach reduced material degradation by about 60 percent compared to models that only factored in electricity cost alone.",
-       "Ju Li described the system as a custom software brain that balances competing demands without starting or stopping equipment too quickly."
       ]
      }
     },
