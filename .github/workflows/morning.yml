@@ -1,0 +1,72 @@
+name: FindPYN morning edition
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '9 5 * * *'
+      timezone: America/Chicago
+    - cron: '37 5 * * *'
+      timezone: America/Chicago
+    - cron: '7,39 6 * * *'
+      timezone: America/Chicago
+    - cron: '17 8 * * *'
+      timezone: America/Chicago
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/morning.yml
+      - news.py
+      - sources.json
+      - blocked.json
+      - requirements.txt
+      - test_news.py
+permissions: {}
+concurrency:
+  group: findpyn-edition
+  cancel-in-progress: false
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Check policy and regression tests
+        run: |
+          python -m pip install --only-binary=:all: --disable-pip-version-check --require-hashes -r requirements.txt
+          python -m unittest -v test_news.Policy test_news.Reliability
+      - name: Collect, verify and validate
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = schedule ]; then
+            python news.py --prepare --backup
+          else
+            python news.py --prepare
+          fi
+          python -m unittest -v test_news.Snapshot
+      - name: Publish one atomic update
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- feed.json history.json
+          if ! git diff --cached --quiet; then
+            git config --local user.name 'github-actions[bot]'
+            git config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Refresh FindPYN news for $(TZ=America/Chicago date +%F)"
+            git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
+            echo "Published commit $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Report failure in Actions
+        if: failure()
+        run: |
+          echo "::error::Check failed publishers, tests or branch permissions above. Check the last successful main commit. Scheduled recovery runs retry incomplete editions."
+          echo "### Recovery" >> "$GITHUB_STEP_SUMMARY"
+          echo "Inspect the first failed step. Retry with Run workflow on main." >> "$GITHUB_STEP_SUMMARY"
