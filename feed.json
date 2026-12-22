@@ -1,0 +1,282 @@
+{
+ "version": 1,
+ "editions": [
+  {
+   "day": "2026-12-21",
+   "policy": 2,
+   "builtAt": "2026-12-22T01:18:34+00:00",
+   "releaseAt": "2026-12-21T12:00:00+00:00",
+   "checked": {
+    "usm": "2026-12-21",
+    "mississippi": "2026-12-21",
+    "world": "2026-12-21"
+   },
+   "complete": true,
+   "sources": [
+    "aquila",
+    "ars",
+    "bair",
+    "bbc",
+    "cloudflare",
+    "cmu",
+    "deepmind",
+    "eth",
+    "github",
+    "google",
+    "governor",
+    "hpc",
+    "ieee",
+    "its",
+    "linux",
+    "mc",
+    "mda",
+    "meta",
+    "mit",
+    "msresearch",
+    "msstate",
+    "mstoday",
+    "muw",
+    "ncs4",
+    "ncsc",
+    "nist",
+    "nvidia",
+    "olemiss",
+    "openai",
+    "python",
+    "quanta",
+    "rust",
+    "stennis",
+    "tc",
+    "tr",
+    "usm",
+    "verge",
+    "wired"
+   ],
+   "stories": [
+    {
+     "id": "b2fa99b40d2984cd575b893f",
+     "source": "bair",
+     "title": "Hardening Neural Networks for Space",
+     "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+     "date": "2026-12-21",
+     "image": "https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg",
+     "publishedAt": "2026-12-21T21:30:00+00:00",
+     "guid": "95b64f6306789cb86d4fd075",
+     "topic": "AI & ML"
+    },
+    {
+     "id": "e52469e616405d89fe0901db",
+     "source": "bair",
+     "title": "Learning Continually from Inference Compute",
+     "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+     "date": "2026-12-21",
+     "image": "https://bair.berkeley.edu/static/blog/population-serving/card.png",
+     "publishedAt": "2026-12-21T20:54:00+00:00",
+     "guid": "0396f2661aa20448ddc52679",
+     "topic": "AI & ML"
+    },
+    {
+     "id": "bbb1f7dafe4d138f0425818b",
+     "source": "mda",
+     "title": "CoreWeave plans more than $6.1 billion multiyear investment in Ellisville",
+     "url": "https://mississippi.org/news/coreweave-plans-more-than-6-1-billion-investment-in-ellisville/",
+     "date": "2026-12-21",
+     "image": "https://mississippi.org/wp-content/uploads/MDA-MSORG-Coreweave.jpg",
+     "publishedAt": "2026-12-21T19:30:38+00:00",
+     "topic": "Data & systems"
+    },
+    {
+     "id": "a6e9a4b623db4deb8ebfe22d",
+     "source": "tc",
+     "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+     "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+     "date": "2026-12-21",
+     "image": "",
+     "publishedAt": "2026-12-21T19:30:00+00:00",
+     "guid": "48f384bba67f2f666b0741fc",
+     "topic": "AI & ML"
+    },
+    {
+     "id": "d3c548005746e6f984946304",
+     "source": "tc",
+     "title": "Proton takes on Google Translate with a privacy-focused translation service",
+     "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+     "date": "2026-12-21",
+     "image": "",
+     "publishedAt": "2026-12-21T17:42:29+00:00",
+     "guid": "d30a9e8ef96a7e1c9b427c54",
+     "topic": "AI & ML"
+    },
+    {
+     "id": "7adc59262da1fa284cedc43a",
+     "source": "meta",
+     "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+     "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+     "date": "2026-12-21",
+     "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Acclerating-Post-Quantum-Cryptography-Migration-1.png",
+     "publishedAt": "2026-12-21T17:00:08+00:00",
+     "guid": "4c5d38509d5b9f067b3b286b",
+     "topic": "Cybersecurity"
+    },
+    {
+     "id": "dc92c5d40ae2189f638a1b40",
+     "source": "tc",
+     "title": "Earendil releases Pi Roam, an open source agentic operating system",
+     "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+     "date": "2026-12-21",
+     "image": "",
+     "publishedAt": "2026-12-21T17:00:00+00:00",
+     "guid": "a3c7f0be2a8d1dfc96cf912f",
+     "topic": "Software engineering"
+    },
+    {
+     "id": "7589d3c3c294a7f55b9dce09",
+     "source": "quanta",
+     "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+     "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+     "date": "2026-12-21",
+     "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Default.webp",
+     "publishedAt": "2026-12-21T16:25:56+00:00",
+     "guid": "1fbe205fca9c6e2ee465b7f4",
+     "topic": "Data & systems"
+    },
+    {
+     "id": "7284c19363b9416caf4dc5c0",
+     "source": "ieee",
+     "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+     "url": "https://spectrum.ieee.org/chinese-memory-industry",
+     "date": "2026-12-21",
+     "image": "https://spectrum.ieee.org/media-library/a-decorative-glass-slab-with-two-grey-microchips-embedded-in-it.jpg?id=68908422&width=980",
+     "publishedAt": "2026-12-21T15:00:02+00:00",
+     "guid": "1c4f200b98cfc402ecacaebe",
+     "topic": "Hardware"
+    },
+    {
+     "id": "7831ceb8e6113ad5866e407d",
+     "source": "cloudflare",
+     "title": "Introducing global rate limiting",
+     "url": "https://blog.cloudflare.com/global-rate-limiting/",
+     "date": "2026-12-21",
+     "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5RPSS37N76E9EDWWFNHQVF.png",
+     "publishedAt": "2026-12-21T14:00:00+00:00",
+     "guid": "9cfc082ea8473a26f4080601",
+     "topic": "Data & systems"
+    },
+    {
+     "id": "04276bf6a3b1bd4031e70e7a",
+     "source": "openai",
+     "title": "Introducing OpenAI Voyager",
+     "url": "https://openai.com/index/voyager/",
+     "date": "2026-12-21",
+     "image": "",
+     "publishedAt": "2026-12-21T14:00:00+00:00",
+     "guid": "88e0aad773382dc92e6332f3",
+     "topic": "AI & ML"
+    },
+    {
+     "id": "3d873dd5b56d4fc92de6d807",
+     "source": "openai",
+     "title": "The next generation of game development",
+     "url": "https://openai.com/index/next-generation-game-development/",
+     "date": "2026-12-20",
+     "image": "",
+     "publishedAt": "2026-12-21T05:44:00+00:00",
+     "guid": "17b95348f62d6a8f11a98ce0",
+     "topic": "Data & systems"
+    },
+    {
+     "id": "e0b1b9fb0053500cf9aa8b5f",
+     "source": "openai",
+     "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+     "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+     "date": "2026-12-20",
+     "image": "",
+     "publishedAt": "2026-12-21T00:00:00+00:00",
+     "guid": "67851e683cdab800d7d7d8c3",
+     "topic": "Cybersecurity"
+    },
+    {
+     "id": "344f5284db03552a2a8980c2",
+     "source": "tc",
+     "title": "US Senate passes new chip export controls",
+     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+     "date": "2026-12-20",
+     "image": "",
+     "publishedAt": "2026-12-20T21:05:06+00:00",
+     "guid": "93bec3c6ee8dbca65c5a2c24",
+     "topic": "Hardware"
+    },
+    {
+     "id": "5971a3411ffd0197dc17deeb",
+     "source": "usm",
+     "title": "Gulf Blue® Navigator Selects Six Companies for 2027 Cohort",
+     "url": "https://www.usm.edu/news/2026/releases/gulf-blue-announces-fifth-cohort.php",
+     "date": "2026-12-18",
+     "image": "https://www.usm.edu/news/2026/_images/gulf-blue-vector-from-brittney.jpg",
+     "topic": "Robotics"
+    },
+    {
+     "id": "c7fed56e5966ad5b9150978b",
+     "source": "aquila",
+     "title": "Mask-Aware Conditional Diffusion Models for Image Inpainting",
+     "url": "https://aquila.usm.edu/masters_theses/1221/",
+     "date": "2026-12-15",
+     "image": "",
+     "publishedAt": "2026-12-15T17:34:21+00:00",
+     "guid": "4b4194c88cabf3412b5fe4a4",
+     "dateKind": "deposit",
+     "topic": "AI & ML"
+    },
+    {
+     "id": "03eb84fdf38d125d3c305f19",
+     "source": "aquila",
+     "title": "Flood Driver Dependence and Vulnerability-informed Mitigation Prioritization Using Machine Learning Models",
+     "url": "https://aquila.usm.edu/masters_theses/1215/",
+     "date": "2026-12-15",
+     "image": "",
+     "publishedAt": "2026-12-15T17:33:50+00:00",
+     "guid": "514a1413389c7c4779f0e3fe",
+     "dateKind": "deposit",
+     "topic": "AI & ML"
+    },
+    {
+     "id": "0eb233c4f6143c84dee1561c",
+     "source": "msstate",
+     "title": "MSU’s Li receives national fellowship to build AI system for assessing aging offshore Gulf infrastructure",
+     "url": "https://www.msstate.edu/newsroom/article/2026/12/msus-li-receives-national-fellowship-build-ai-system-assessing-aging",
+     "date": "2026-12-15",
+     "image": "https://www.msstate.edu/sites/www.msstate.edu/files/styles/msstatedrupal_large/public/2026-12/Gang%20Li_FEATURED.jpg?itok=Gueb2Y5o",
+     "publishedAt": "2026-12-15T16:11:46+00:00",
+     "topic": "AI & ML"
+    },
+    {
+     "id": "ca250307f04ef474f11e95cf",
+     "source": "olemiss",
+     "title": "Ole Miss Research Examines AI's Role in Consumer Decision-Making",
+     "url": "https://olemiss.edu/news/2026/12/ole-miss-research-examines-ais-role-in-consumer-decision-making/index.html",
+     "date": "2026-12-15",
+     "image": "https://olemiss.edu/news/2026/12/ole-miss-research-examines-ais-role-in-consumer-decision-making/ucimg-4162-1.jpg",
+     "topic": "AI & ML"
+    },
+    {
+     "id": "e3edb73870a519e926d40e4e",
+     "source": "usm",
+     "title": "Southern Miss Students Turn Ideas into Innovation at Record-Breaking Hatchathon 2026",
+     "url": "https://www.usm.edu/news/2026/releases/hatchathon-2026.php",
+     "date": "2026-11-23",
+     "image": "https://www.usm.edu/news/2026/_images/2026-hatchathon.jpeg",
+     "topic": "Software engineering"
+    },
+    {
+     "id": "a3d245f80994f06bbed1b173",
+     "source": "usm",
+     "title": "Southern Miss Research Day Highlights University Scholarship and Collaboration",
+     "url": "https://www.usm.edu/news/2026/releases/research-day-2026.php",
+     "date": "2026-11-16",
+     "image": "https://www.usm.edu/news/2026/_images/research-day-2.jpg",
+     "topic": "Robotics"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,386 @@
+"""Offline regression checks. No network, credentials or production changes."""
+
+from datetime import date, datetime
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest import TestCase, main
+from unittest.mock import patch
+from urllib.error import HTTPError
+import json
+import news as n
+
+DAY = date(2026, 12, 21)
+
+
+def story(
+    slug="story", title="Southern Miss launches robotics research lab", key="usm", day="2026-12-20"
+):
+    url = (
+        {
+            "usm": "https://www.usm.edu/news/2026/releases/",
+            "mit": "https://news.mit.edu/2026/",
+            "msstate": "https://www.msstate.edu/newsroom/article/2026/12/",
+        }[key]
+        + slug
+        + (".php" if key == "usm" else "")
+    )
+    return dict(
+        id=n.identity(url), source=key, title=title, date=day, image="", topic="Robotics", url=url
+    )
+
+
+class Policy(TestCase):
+    def test_timezones(self):
+        for utc, d in [
+            ("2026-12-21T11:59:59+00:00", "2026-12-20"),
+            ("2026-12-21T12:00:00+00:00", "2026-12-21"),
+            ("2027-07-12T10:59:59+00:00", "2027-07-11"),
+            ("2027-07-12T11:00:00+00:00", "2027-07-12"),
+            ("2027-03-14T11:00:00+00:00", "2027-03-14"),
+            ("2027-11-07T11:59:59+00:00", "2027-11-06"),
+            ("2027-11-07T12:00:00+00:00", "2027-11-07"),
+        ]:
+            self.assertEqual(n.release_day(datetime.fromisoformat(utc)).isoformat(), d)
+
+    def test_scheduled_staging(self):
+        self.assertEqual(n.release_day(datetime.fromisoformat("2026-12-21T05:13:00-06:00"), True), DAY)
+
+    def test_limits(self):
+        for s, days in n.KEEP.items():
+            self.assertTrue(n.fresh((DAY - n.timedelta(days=days - 1)).isoformat(), s, DAY))
+            self.assertFalse(n.fresh((DAY - n.timedelta(days=days)).isoformat(), s, DAY))
+            self.assertFalse(n.fresh("2026-12-22", s, DAY))
+            self.assertFalse(n.fresh("not a date", s, DAY))
+
+    def test_links(self):
+        for url in [
+            "http://www.usm.edu.example.org/news/2026/releases/x.php",
+            "https://www.usm.edu@invalid.example/news/2026/releases/x.php",
+            "file:///etc/passwd",
+            "https://www.usm.edu/news/2026/../index.php",
+            "https://www.usm.edu/sports/football.php",
+            "javascript:void(0)",
+            "//127.0.0.1/test",
+        ]:
+            self.assertEqual(n.article_url("usm", url), "")
+        self.assertEqual(
+            n.article_url("usm", story()["url"] + "?utm_medium=twitter#share"), story()["url"]
+        )
+        self.assertFalse(n.image_url("mit", "https://external.example/image.png", ""))
+
+    def test_marketing(self):
+        for title in [
+            "Sponsored content on AI research",
+            "Rumor about a new GPU",
+            "Southern Miss wins homecoming game",
+            "Annual board meeting about AI",
+            "Newsletter for cybersecurity experts",
+        ]:
+            self.assertFalse(n.initial(n.candidate("usm", title, story()["url"], "2026-12-18"), DAY))
+        self.assertFalse(
+            n.initial(
+                n.candidate(
+                    "usm",
+                    "New AI platform introduced",
+                    story()["url"],
+                    "2026-12-18",
+                    desc="This article is brought to you by Ads Co.",
+                ),
+                DAY,
+            )
+        )
+
+    def test_undated(self):
+        self.assertFalse(
+            n.initial(n.candidate("usm", "Computer science wins award", story()["url"]), DAY)
+        )
+
+    def test_matches(self):
+        for name in [
+            "Machine learning",
+            "Artificial intelligence",
+            "cybersecurity",
+            "software engineering",
+            "software development",
+            "embedded systems",
+            "neural networks",
+            "robotics",
+            "quantum computing",
+            "data science",
+        ]:
+            self.assertTrue(n.topic(name), name)
+
+    def test_aliases(self):
+        a = story()
+        b = story("duplicate", "USM launches new robotics research lab", "msstate")
+        rows, h = n.merge(DAY, [], [a, b], [])
+        self.assertEqual(len(rows), 1)
+        self.assertNotIn("title", h[0])
+        self.assertEqual(n.merge(DAY, [], [b], h)[0], [])
+
+    def test_same_advisory(self):
+        a = {**story(), "event": "CVE-2026-123456"}
+        b = {**story("elsewhere", "Another report with a different headline", "mit"), "event": a["event"]}
+        self.assertEqual(len(n.merge(DAY, [], [a, b], [])[0]), 1)
+
+    def test_expiry_and_repost(self):
+        a = story("old", key="mit", day="2026-12-07")
+        rows, h = n.merge(DAY, [a], [{**a, "date": "2026-12-21"}], [n.mark(a)])
+        self.assertFalse(rows)
+        self.assertFalse(n.merge(DAY, [], [{**a, "date": "2026-12-21"}], h)[0])
+
+    def test_unchanged_does_not_jump_to_top(self):
+        a = story()
+        self.assertEqual(
+            n.merge(DAY, [a], [{**a, "date": "2026-12-21"}], [n.mark(a)])[0][0]["date"], a["date"]
+        )
+
+    def test_block_retracts(self):
+        a = story()
+        with patch.object(n, "BLOCKED", {a["url"]}):
+            self.assertFalse(n.merge(DAY, [a], [a], [])[0])
+
+    def test_authorized_channel(self):
+        payload = b'<feed xmlns="http://www.w3.org/2005/Atom"><author><uri>https://www.youtube.com/channel/fake</uri></author></feed>'
+        with self.assertRaises(ValueError):
+            list(n.read_xml("usmvideo", payload))
+
+    def test_withdrawal(self):
+        a = story()
+        for status in [410, 404, 503, 403]:
+            with patch.object(n, "fetch", side_effect=HTTPError(a["url"], status, "removed", None, None)):
+                self.assertEqual(n.retired(a), status in (404, 410, 403))
+
+    def test_reject_changed_heading(self):
+        a = story()
+        with patch.object(
+            n, "fetch", return_value=(b"<html><h1>Football schedule</h1></html>", a["url"])
+        ):
+            self.assertIsNone(n.verify(a, DAY))
+
+    def test_failure_keeps_previous_file(self):
+        with TemporaryDirectory() as d, patch.object(n, "read_feed", return_value=("usm", [], False)):
+            p = Path(d) / "feed.json"
+            p.write_text('{"editions": []}')
+            with self.assertRaises(RuntimeError):
+                n.build(Path(d), datetime.fromisoformat("2026-12-21T06:00:00-06:00"))
+            self.assertEqual(p.read_text(), '{"editions": []}')
+
+    def test_rollover_and_cleanup(self):
+        with (
+            TemporaryDirectory() as d,
+            patch.object(n, "read_feed", side_effect=lambda x: (x[0], [{**story(), "desc": ""}], True)),
+            patch.object(n, "verify", side_effect=lambda r, day, withdrawn: r),
+            patch.object(n, "retired", return_value=False),
+        ):
+            out = Path(d)
+            p = out / "feed.json"
+            n.write_json(
+                p,
+                {
+                    "editions": [
+                        {"day": "2026-12-20", "builtAt": "2026-12-20T12:15:00Z", "stories": [story()]}
+                    ]
+                },
+            )
+            n.build(out, datetime.fromisoformat("2026-12-21T05:13:00-06:00"), prepare=True)
+            self.assertEqual(
+                [e["day"] for e in json.loads(p.read_text())["editions"]], ["2026-12-21", "2026-12-20"]
+            )
+            n.build(out, datetime.fromisoformat("2026-12-21T06:00:00-06:00"), prepare=True, backup=True)
+            self.assertEqual([e["day"] for e in json.loads(p.read_text())["editions"]], ["2026-12-21"])
+
+    def test_tracking_and_cosmetic_changes(self):
+        self.assertTrue(
+            n.similar(
+                "Artificial intelligence model detects new malware variants",
+                "AI model detects malware variants!",
+            )
+        )
+        self.assertFalse(n.similar("AI model detects malware variants", "MSU opens AI student lab"))
+
+
+class Reliability(TestCase):
+    def test_exact_world_cutoff(self):
+        r = {**story(key="mit"), "publishedAt": "2026-12-20T23:15:20Z"}
+        self.assertTrue(n.live(r, "world", datetime.fromisoformat("2026-12-22T23:15:19Z")))
+        self.assertFalse(n.live(r, "world", datetime.fromisoformat("2026-12-22T23:15:20Z")))
+        self.assertFalse(n.live(r, "world", datetime.fromisoformat("2026-12-20T23:15:19Z")))
+
+    def test_disallowed_redirect(self):
+        from urllib.request import Request
+
+        r = story()
+        for dest in ("https://example.org/", "http://www.usm.edu/news/2026/releases/page.php"):
+            with self.assertRaises(ValueError):
+                n.CheckedRedirect({"www.usm.edu"}).redirect_request(
+                    Request(r["url"]), None, 302, "", {}, dest
+                )
+        for suffix in ("?url=https://elsewhere.example", "?next=x", "%2f..%2ffake.php"):
+            self.assertFalse(n.article_url("usm", r["url"] + suffix))
+
+    def test_xml_and_atom(self):
+        with self.assertRaises(Exception):
+            list(n.read_xml("mit", b'<!DOCTYPE rss [<!ENTITY x "bad">]><rss><channel/></rss>'))
+        a = b'<feed xmlns="http://www.w3.org/2005/Atom"><entry><id>1</id><title>New Rust compiler</title><link href="https://blog.rust-lang.org/2026/12/20/release/"/><published>2026-12-20T16:30:00Z</published></entry></feed>'
+        entry = list(n.read_xml("rust", a))[0]
+        self.assertTrue(entry["guid"])
+        self.assertEqual(entry["date"], "2026-12-20")
+        self.assertTrue(n.initial(entry, DAY))
+
+    def test_robots(self):
+        with patch.dict(n._robots, {"www.usm.edu": n.Protego.parse("User-agent: *\nDisallow: /news/")}):
+            with self.assertRaises(PermissionError):
+                n.respect_robots(story()["url"])
+
+    def test_geo(self):
+        self.assertFalse(n.geo("mstoday", "A major AI investment", "This lab is in Seattle"))
+        self.assertFalse(n.geo("mda", "New USM computer science labs", "Southern Miss in Mississippi"))
+        self.assertTrue(n.geo("msstate", "A new AI fellowship", "MSU researchers working in Starkville"))
+        self.assertFalse(n.geo("stennis", "NASA launches robotics challenge", "Washington, DC"))
+        self.assertTrue(n.geo("usm", "New robotics lab", "Southern Miss in Hattiesburg"))
+
+    def test_sensitive_and_advertising(self):
+        a = dict(
+            story(title="A computing data breach reports exposed records", key="mit"),
+            publishedAt="2026-12-20T18:00:00Z",
+        )
+        for content, expected in [
+            ("Sponsored by a bank for the marketing campaign for computer science products", False),
+            (
+                "A recent report describes a security incident in a software development environment.",
+                True,
+            ),
+        ]:
+            html = ("<article><h1>" + a["title"] + "</h1><p>" + content + "</p></article>").encode()
+            with (
+                patch.dict(n.SOURCES["mit"], {"press": True}),
+                patch.object(n, "fetch", return_value=(html, a["url"])),
+            ):
+                row = n.verify(a, DAY)
+                self.assertEqual(bool(row and row.get("_needsPrimary")), expected)
+
+    def test_canonical_date_and_injection(self):
+        a = story()
+        body = (
+            "<main><h1>"
+            + a["title"]
+            + '</h1><div class="main__content"><p>Southern Miss funds a robotics project for its newest computer science laboratory.</p></div></main>'
+        )
+        for meta in [
+            '<link rel="canonical" href="https://example.org/invalid">',
+            '<meta property="article:published_time" content="2027-07-01T12:00:00Z">',
+            '<meta property="article:published_time" content="2026-11-15T12:00:00Z">',
+        ]:
+            with patch.object(n, "fetch", return_value=((meta + body).encode(), a["url"])):
+                self.assertIsNone(n.verify(a, DAY))
+        self.assertFalse(n.eligible({**a, "title": "USM <script>alert(0)</script>"}, DAY))
+
+    def test_fingerprint_event(self):
+        a = story("a", "OpenAI unveils GPT-7.2 for app developers", "mit")
+        b = story("b", "A new model called GPT 7.2 launches with OpenAI", "msstate")
+        c = story("c", "OpenAI unveils GPT-7.3 for app developers", "mit")
+        d = story("d", "OpenAI recalls GPT-7.2 for app developers", "mit")
+        self.assertTrue(n.duplicate(n.mark(a), n.mark(b)))
+        for r in [c, d]:
+            self.assertFalse(n.duplicate(n.mark(a), n.mark(r)))
+        self.assertTrue(n.duplicate(n.mark({**c, "guid": "same"}), n.mark({**d, "guid": "same"})))
+
+    def test_primary_over_press(self):
+        title = "An important computing project in Mississippi"
+        a = story("a", title, "msstate")
+        b = story("b", title, "mit")
+        with patch.dict(n.SOURCES["mit"], {"press": True}):
+            self.assertEqual(n.merge(DAY, [], [b, a], [])[0], [a])
+
+    def test_history_and_repost(self):
+        a = story()
+        future = DAY + n.timedelta(days=200)
+        self.assertEqual(n.merge(future, [], [{**a, "date": future.isoformat()}], [n.mark(a)])[0], [])
+        self.assertEqual(len(n.merge(future, [a], [], [n.mark(a)])[1]), 1)
+
+    def test_image_outage(self):
+        with patch.object(n, "download", side_effect=TimeoutError()):
+            self.assertEqual(n.good_pic("mit", ["https://news.mit.edu/test.jpg"]), "")
+
+    def test_invalid_json(self):
+        with TemporaryDirectory() as td:
+            f = Path(td) / "feed.json"
+            f.write_text('{"bad":')
+            with self.assertRaises(json.JSONDecodeError):
+                n.build(Path(td), datetime.fromisoformat("2026-12-21T12:10:00Z"))
+            self.assertEqual(f.read_text(), '{"bad":')
+
+    def test_empty_index(self):
+        with patch.object(n, "fetch", return_value=(b"<rss><channel/></rss>", "")):
+            self.assertFalse(n.read_feed(("mit", n.SOURCES["mit"]["feeds"][0]))[2])
+
+    def test_capacity(self):
+        self.assertEqual(n.LIMIT, {"usm": 15, "mississippi": 20, "world": 30})
+        self.assertEqual(n.KEEP, {"usm": 45, "mississippi": 10, "world": 2})
+        self.assertGreaterEqual(n.HISTORY_DAYS, 180)
+
+    def test_one_source_then_recovery(self):
+        a = story()
+        with (
+            TemporaryDirectory() as tmp,
+            patch.object(
+                n,
+                "read_feed",
+                side_effect=lambda x: (x[0], [dict(a, desc="")] if x[0] == "usm" else [], x[0] == "usm"),
+            ),
+            patch.object(n, "verify", return_value=a),
+        ):
+            out = Path(tmp)
+            instant = datetime.fromisoformat("2026-12-21T12:10:00Z")
+            m = n.build(out, instant)
+            self.assertEqual(m["new_ids"], 1)
+            before = (out / "feed.json").read_bytes()
+            with patch.object(n, "read_feed", return_value=("usm", [], False)):
+                with self.assertRaises(RuntimeError):
+                    n.build(out, instant)
+            self.assertEqual(before, (out / "feed.json").read_bytes())
+            self.assertEqual(n.build(out, instant)["new_ids"], 0)
+
+    def test_whole_edition_rejected(self):
+        with self.assertRaises(ValueError):
+            n.validate(
+                {
+                    "version": 1,
+                    "editions": [{"day": "2026-12-21", "builtAt": "2026-12-21T12:00:00Z", "stories": []}],
+                },
+                [],
+            )
+
+
+class Snapshot(TestCase):
+    def test_data(self):
+        raw = n.read_json(n.ROOT / "feed.json", None)
+        self.assertIsNotNone(raw)
+        n.validate(raw, n.read_json(n.ROOT / "history.json", []))
+        self.assertEqual(raw["version"], 1)
+        self.assertTrue(1 <= len(raw["editions"]) <= 2)
+        for entry in raw["editions"]:
+            d = n.parse_time(entry["builtAt"])
+            ids = set()
+            urls = set()
+            titles = set()
+            images = set()
+            advisories = set()
+            self.assertTrue(entry["stories"])
+            for r in entry["stories"]:
+                self.assertTrue(n.eligible(r, d) or r["url"] in n.BLOCKED, r)
+                for group, x in [(ids, r["id"]), (urls, r["url"]), (titles, r["title"])]:
+                    self.assertNotIn(x, group)
+                    group.add(x)
+                if r.get("event"):
+                    self.assertNotIn(r["event"], advisories)
+                    advisories.add(r["event"])
+                if r["image"]:
+                    self.assertNotIn(r["image"], images)
+                    self.assertEqual(n.image_url(r["source"], r["image"], r["url"]), r["image"])
+                    images.add(r["image"])
+
+
+if __name__ == "__main__":
+    main()

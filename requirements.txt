@@ -1,0 +1,3 @@
+# Pin the Python 3.12 Linux x86-64 runner wheels.
+lxml==6.2.1 --hash=sha256:0871dd64bfd2e230a8ed6d05edcd94add024f8449f973a19dfec53708917ffc8
+protego==0.7.0 --hash=sha256:944638aaee608f6c83fcad442695f3f9381a60be8d5007248f46b00f201fa5fc

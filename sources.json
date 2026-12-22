@@ -1,0 +1,535 @@
+{
+  "usm": {
+    "section": "usm",
+    "name": "Southern Miss Now",
+    "kind": "usm",
+    "home": "https://www.usm.edu/news/",
+    "feeds": [
+      "https://www.usm.edu/news/",
+      "https://www.usm.edu/news/?page=2",
+      "https://www.usm.edu/news/?page=3",
+      "https://www.usm.edu/news/?page=4",
+      "https://www.usm.edu/news/?page=5",
+      "https://www.usm.edu/news/?page=6",
+      "https://www.usm.edu/news/?tags=Research",
+      "https://www.usm.edu/news/?tags=Arts%20and%20Sciences",
+      "https://www.usm.edu/news/?tags=Coastal%20USM"
+    ],
+    "articles": [
+      "www.usm.edu/news/20"
+    ]
+  },
+  "ncs4": {
+    "section": "usm",
+    "name": "USM NCS⁴",
+    "home": "https://ncs4.usm.edu/",
+    "feeds": [
+      "https://ncs4.usm.edu/feed/"
+    ],
+    "articles": [
+      "ncs4.usm.edu/20"
+    ]
+  },
+  "aquila": {
+    "section": "usm",
+    "name": "USM Aquila · research deposits",
+    "home": "https://aquila.usm.edu/",
+    "feeds": [
+      "https://aquila.usm.edu/recent.rss"
+    ],
+    "articles": [
+      "aquila.usm.edu/masters_theses/",
+      "aquila.usm.edu/dissertations/",
+      "aquila.usm.edu/honors_theses/"
+    ],
+    "kind": "rss",
+    "feedImagesOnly": true
+  },
+  "msstate": {
+    "section": "mississippi",
+    "name": "Mississippi State University",
+    "kind": "msstate",
+    "home": "https://www.msstate.edu/newsroom",
+    "feeds": [
+      "https://www.msstate.edu/newsroom",
+      "https://www.msstate.edu/newsroom/college/engineering",
+      "https://www.msstate.edu/newsroom/college/engineering?page=1"
+    ],
+    "articles": [
+      "www.msstate.edu/newsroom/article/"
+    ]
+  },
+  "olemiss": {
+    "section": "mississippi",
+    "name": "University of Mississippi",
+    "kind": "olemiss",
+    "home": "https://olemiss.edu/news/",
+    "feeds": [
+      "https://olemiss.edu/news/"
+    ],
+    "articles": [
+      "olemiss.edu/news/20"
+    ]
+  },
+  "its": {
+    "section": "mississippi",
+    "name": "Mississippi ITS",
+    "kind": "its",
+    "home": "https://www.its.ms.gov/news",
+    "feeds": [
+      "https://www.its.ms.gov/news"
+    ],
+    "articles": [
+      "www.its.ms.gov/node/",
+      "www.its.ms.gov/news/"
+    ]
+  },
+  "governor": {
+    "section": "mississippi",
+    "name": "Office of the Governor of Mississippi",
+    "home": "https://governorreeves.ms.gov/",
+    "feeds": [
+      "https://governorreeves.ms.gov/feed/"
+    ],
+    "articles": [
+      "governorreeves.ms.gov/"
+    ]
+  },
+  "mstoday": {
+    "section": "mississippi",
+    "name": "Mississippi Today",
+    "home": "https://mississippitoday.org/",
+    "feeds": [
+      "https://mississippitoday.org/topic/artificial-intelligence/feed/",
+      "https://mississippitoday.org/topic/cybersecurity/feed/",
+      "https://mississippitoday.org/topic/data-centers/feed/",
+      "https://mississippitoday.org/feed/"
+    ],
+    "articles": [
+      "mississippitoday.org/20"
+    ],
+    "images": [
+      "cdn.mississippitoday.org",
+      "i0.wp.com"
+    ],
+    "press": true
+  },
+  "mda": {
+    "section": "mississippi",
+    "name": "Mississippi Development Authority",
+    "home": "https://mississippi.org/news-media-library/",
+    "feeds": [
+      "https://mississippi.org/news-media-library/"
+    ],
+    "articles": [
+      "mississippi.org/news/"
+    ],
+    "kind": "mda"
+  },
+  "hpc": {
+    "section": "mississippi",
+    "name": "MSU High Performance Computing Collaboratory",
+    "home": "https://www.hpc.msstate.edu/news/",
+    "feeds": [
+      "https://www.hpc.msstate.edu/news/"
+    ],
+    "articles": [
+      "www.hpc.msstate.edu/news/?d="
+    ],
+    "kind": "hpc"
+  },
+  "muw": {
+    "section": "mississippi",
+    "name": "Mississippi University for Women",
+    "home": "https://www.muw.edu/category/news/",
+    "feeds": [
+      "https://www.muw.edu/category/news/feed/"
+    ],
+    "articles": [
+      "www.muw.edu/news/"
+    ],
+    "kind": "rss"
+  },
+  "mc": {
+    "section": "mississippi",
+    "name": "Mississippi Christian University",
+    "home": "https://www.mc.edu/news",
+    "feeds": [
+      "https://www.mc.edu/rss/news"
+    ],
+    "articles": [
+      "www.mc.edu/news/"
+    ],
+    "kind": "rss"
+  },
+  "stennis": {
+    "section": "mississippi",
+    "name": "NASA Stennis Space Center",
+    "home": "https://www.nasa.gov/stennis/stennis-news/",
+    "feeds": [
+      "https://www.nasa.gov/stennis/stennis-news/"
+    ],
+    "articles": [
+      "www.nasa.gov/centers-and-facilities/stennis/",
+      "www.nasa.gov/news-release/"
+    ],
+    "kind": "stennis"
+  },
+  "mit": {
+    "section": "world",
+    "name": "MIT News",
+    "home": "https://news.mit.edu/topic/computers",
+    "feeds": [
+      "https://news.mit.edu/rss/topic/computers",
+      "https://news.mit.edu/rss/topic/machine-learning"
+    ],
+    "articles": [
+      "news.mit.edu/20"
+    ]
+  },
+  "ieee": {
+    "section": "world",
+    "name": "IEEE Spectrum",
+    "home": "https://spectrum.ieee.org/",
+    "feeds": [
+      "https://spectrum.ieee.org/feeds/feed.rss"
+    ],
+    "articles": [
+      "spectrum.ieee.org/"
+    ],
+    "press": true
+  },
+  "bbc": {
+    "section": "world",
+    "name": "BBC News",
+    "home": "https://www.bbc.com/news/technology",
+    "feeds": [
+      "https://feeds.bbci.co.uk/news/technology/rss.xml"
+    ],
+    "articles": [
+      "www.bbc.co.uk/news/",
+      "www.bbc.com/news/"
+    ],
+    "images": [
+      "ichef.bbci.co.uk",
+      "images.bbc.co.uk"
+    ],
+    "press": true,
+    "feedImagesOnly": true
+  },
+  "ars": {
+    "section": "world",
+    "name": "Ars Technica",
+    "home": "https://arstechnica.com/",
+    "feeds": [
+      "https://feeds.arstechnica.com/arstechnica/technology-lab"
+    ],
+    "articles": [
+      "arstechnica.com/"
+    ],
+    "images": [
+      "cdn.arstechnica.net",
+      "cdn.arstechnica.com"
+    ],
+    "press": true
+  },
+  "tr": {
+    "section": "world",
+    "name": "MIT Technology Review",
+    "home": "https://www.technologyreview.com/",
+    "feeds": [
+      "https://www.technologyreview.com/feed/"
+    ],
+    "articles": [
+      "www.technologyreview.com/20"
+    ],
+    "images": [
+      "wp.technologyreview.com"
+    ],
+    "press": true,
+    "feedImagesOnly": true
+  },
+  "nist": {
+    "section": "world",
+    "name": "NIST",
+    "home": "https://www.nist.gov/news-events/news",
+    "feeds": [
+      "https://www.nist.gov/news-events/news/rss.xml"
+    ],
+    "articles": [
+      "www.nist.gov/news-events/news/"
+    ]
+  },
+  "ncsc": {
+    "section": "world",
+    "name": "UK National Cyber Security Centre",
+    "home": "https://www.ncsc.gov.uk/",
+    "feeds": [
+      "https://www.ncsc.gov.uk/api/1/services/v1/news-rss-feed.xml"
+    ],
+    "articles": [
+      "www.ncsc.gov.uk/news/",
+      "www.ncsc.gov.uk/report/",
+      "www.ncsc.gov.uk/blog-post/"
+    ]
+  },
+  "github": {
+    "section": "world",
+    "name": "GitHub Blog",
+    "home": "https://blog.github.com/",
+    "feeds": [
+      "https://blog.github.com/feed/"
+    ],
+    "articles": [
+      "github.blog/",
+      "blog.github.com/"
+    ],
+    "images": [
+      "github.blog",
+      "blog.github.com",
+      "i0.wp.com",
+      "user-images.githubusercontent.com"
+    ],
+    "company": true
+  },
+  "google": {
+    "section": "world",
+    "name": "Google Research",
+    "home": "https://research.google/blog/",
+    "feeds": [
+      "https://research.google/blog/rss/"
+    ],
+    "articles": [
+      "research.google/blog/"
+    ],
+    "images": [
+      "storage.googleapis.com",
+      "lh3.googleusercontent.com",
+      "lh3.google"
+    ],
+    "company": true
+  },
+  "deepmind": {
+    "section": "world",
+    "name": "Google DeepMind",
+    "home": "https://deepmind.google/blog/",
+    "feeds": [
+      "https://deepmind.google/blog/rss.xml"
+    ],
+    "articles": [
+      "deepmind.google/blog/",
+      "blog.google/innovation-and-ai/"
+    ],
+    "images": [
+      "storage.googleapis.com",
+      "lh3.googleusercontent.com",
+      "lh3.google",
+      "deepmind.google"
+    ],
+    "company": true
+  },
+  "meta": {
+    "section": "world",
+    "name": "Engineering at Meta",
+    "home": "https://engineering.fb.com/",
+    "feeds": [
+      "https://engineering.fb.com/feed/"
+    ],
+    "articles": [
+      "engineering.fb.com/20"
+    ],
+    "images": [
+      "engineering.fb.com",
+      "i0.wp.com"
+    ],
+    "company": true
+  },
+  "quanta": {
+    "section": "world",
+    "name": "Quanta Magazine",
+    "home": "https://www.quantamagazine.org/computer-science/",
+    "feeds": [
+      "https://www.quantamagazine.org/computer-science/feed/"
+    ],
+    "articles": [
+      "www.quantamagazine.org/"
+    ],
+    "kind": "rss",
+    "press": true,
+    "feedImagesOnly": true
+  },
+  "cmu": {
+    "section": "world",
+    "name": "Carnegie Mellon School of Computer Science",
+    "home": "https://www.cs.cmu.edu/news/",
+    "feeds": [
+      "https://www.cs.cmu.edu/news/feed.rss"
+    ],
+    "articles": [
+      "www.cs.cmu.edu/news/20"
+    ],
+    "kind": "rss"
+  },
+  "bair": {
+    "section": "world",
+    "name": "Berkeley AI Research",
+    "home": "https://bair.berkeley.edu/blog/",
+    "feeds": [
+      "https://bair.berkeley.edu/blog/feed.xml"
+    ],
+    "articles": [
+      "bair.berkeley.edu/blog/20"
+    ],
+    "kind": "rss"
+  },
+  "eth": {
+    "section": "world",
+    "name": "ETH Zurich",
+    "home": "https://ethz.ch/en/news-and-events/eth-news.html",
+    "feeds": [
+      "https://ethz.ch/en/news-und-veranstaltungen/eth-news/news/_jcr_content.feed.html"
+    ],
+    "articles": [
+      "ethz.ch/en/news-and-events/eth-news/news/20"
+    ],
+    "kind": "rss"
+  },
+  "rust": {
+    "section": "world",
+    "name": "Rust Blog",
+    "home": "https://blog.rust-lang.org/",
+    "feeds": [
+      "https://blog.rust-lang.org/feed.xml"
+    ],
+    "articles": [
+      "blog.rust-lang.org/20"
+    ],
+    "kind": "rss"
+  },
+  "python": {
+    "section": "world",
+    "name": "Python Insider",
+    "home": "https://blog.python.org/",
+    "feeds": [
+      "https://blog.python.org/rss.xml"
+    ],
+    "articles": [
+      "blog.python.org/20"
+    ],
+    "kind": "rss"
+  },
+  "linux": {
+    "section": "world",
+    "name": "Linux Foundation",
+    "home": "https://www.linuxfoundation.org/blog",
+    "feeds": [
+      "https://www.linuxfoundation.org/blog/rss.xml"
+    ],
+    "articles": [
+      "www.linuxfoundation.org/blog/"
+    ],
+    "kind": "rss",
+    "feedImagesOnly": true
+  },
+  "openai": {
+    "section": "world",
+    "name": "OpenAI",
+    "home": "https://openai.com/news/",
+    "feeds": [
+      "https://openai.com/news/rss.xml"
+    ],
+    "articles": [
+      "openai.com/index/"
+    ],
+    "kind": "rss",
+    "company": true,
+    "feedImagesOnly": true
+  },
+  "msresearch": {
+    "section": "world",
+    "name": "Microsoft Research",
+    "home": "https://www.microsoft.com/en-us/research/blog/",
+    "feeds": [
+      "https://www.microsoft.com/en-us/research/feed/"
+    ],
+    "articles": [
+      "www.microsoft.com/en-us/research/blog/"
+    ],
+    "kind": "rss",
+    "company": true
+  },
+  "nvidia": {
+    "section": "world",
+    "name": "NVIDIA Blog",
+    "home": "https://blogs.nvidia.com/",
+    "feeds": [
+      "https://blogs.nvidia.com/feed/"
+    ],
+    "articles": [
+      "blogs.nvidia.com/blog/"
+    ],
+    "kind": "rss",
+    "company": true
+  },
+  "cloudflare": {
+    "section": "world",
+    "name": "Cloudflare Blog",
+    "home": "https://blog.cloudflare.com/",
+    "feeds": [
+      "https://blog.cloudflare.com/rss/"
+    ],
+    "articles": [
+      "blog.cloudflare.com/"
+    ],
+    "kind": "rss",
+    "company": true
+  },
+  "tc": {
+    "section": "world",
+    "name": "TechCrunch",
+    "home": "https://techcrunch.com/",
+    "feeds": [
+      "https://techcrunch.com/feed/"
+    ],
+    "articles": [
+      "techcrunch.com/20"
+    ],
+    "kind": "rss",
+    "press": true,
+    "feedImagesOnly": true
+  },
+  "verge": {
+    "section": "world",
+    "name": "The Verge",
+    "home": "https://www.theverge.com/",
+    "feeds": [
+      "https://www.theverge.com/rss/index.xml"
+    ],
+    "articles": [
+      "www.theverge.com/news/",
+      "www.theverge.com/tech/",
+      "www.theverge.com/policy/",
+      "www.theverge.com/science/",
+      "www.theverge.com/ai/",
+      "www.theverge.com/security/",
+      "www.theverge.com/report/"
+    ],
+    "kind": "rss",
+    "press": true,
+    "feedImagesOnly": true
+  },
+  "wired": {
+    "section": "world",
+    "name": "WIRED",
+    "home": "https://www.wired.com/",
+    "feeds": [
+      "https://www.wired.com/feed/rss"
+    ],
+    "articles": [
+      "www.wired.com/story/"
+    ],
+    "kind": "rss",
+    "press": true,
+    "feedImagesOnly": true
+  }
+}

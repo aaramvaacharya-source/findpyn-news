@@ -1,0 +1,1401 @@
+[
+ {
+  "id": "7284c19363b9416caf4dc5c0",
+  "date": "2026-12-21",
+  "event": "",
+  "guid": "1c4f200b98cfc402ecacaebe",
+  "models": [],
+  "stage": "",
+  "keys": [
+   "486ea46224d1bb4f",
+   "50c0152c2952082a",
+   "5313e5bf17148de8",
+   "878c240fd717f39d",
+   "c064fbca9d9de8dd",
+   "d1905cf90af29a5a",
+   "d7cea7305a333d5c"
+  ],
+  "words": [
+   "486ea46224d1",
+   "50c0152c2952",
+   "5313e5bf1714",
+   "878c240fd717",
+   "c064fbca9d9d",
+   "d1905cf90af2",
+   "d7cea7305a33"
+  ],
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "f53d09e181ea90ef984cdfc6",
+  "date": "2026-12-21",
+  "event": "",
+  "words": [
+   "0c8859f537ec",
+   "150166168279",
+   "32e83e92d45d",
+   "50c0152c2952",
+   "8954b4ce200e",
+   "a718e3e9aefa",
+   "d46aee08cc49",
+   "d7cea7305a33",
+   "fd13d46bad4b"
+  ]
+ },
+ {
+  "id": "6e403eaf101ff20369fbcab7",
+  "date": "2026-12-21",
+  "event": "",
+  "words": [
+   "2a1db49adbe0",
+   "32e83e92d45d",
+   "406effb1e9c5",
+   "486ea46224d1",
+   "7d3194f79e64",
+   "908aec4512d8",
+   "9372c470eead",
+   "afd1a8fffb87",
+   "e2efdd7db924"
+  ]
+ },
+ {
+  "id": "cb0157770193f57506235781",
+  "date": "2026-12-21",
+  "event": "",
+  "words": [
+   "2fdc0177057d",
+   "3ea125d0bff3",
+   "66a424a9a958",
+   "944c27e5b97a",
+   "9c53c074d7ac",
+   "a3b142af6e97",
+   "b808e156d18d",
+   "c0b0109d9439"
+  ]
+ },
+ {
+  "id": "7adc59262da1fa284cedc43a",
+  "date": "2026-12-21",
+  "event": "",
+  "guid": "4c5d38509d5b9f067b3b286b",
+  "models": [],
+  "stage": "",
+  "keys": [
+   "05c7dbe48616e6d4",
+   "72231043bc1807e6",
+   "8a6cead4385ed439",
+   "8fb7cf7a46995c95",
+   "e06554818e902b4b",
+   "ea3bd73e2b506e00"
+  ],
+  "words": [
+   "05c7dbe48616",
+   "72231043bc18",
+   "8a6cead4385e",
+   "8fb7cf7a4699",
+   "e06554818e90",
+   "ea3bd73e2b50"
+  ],
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "1b7d4ce88b372d6be907614b",
+  "date": "2026-12-19",
+  "event": "",
+  "words": [
+   "179151bcc554",
+   "1aca80e8b55c",
+   "2a21fe6d592a",
+   "419a636ccc2a",
+   "5038384a678c",
+   "721c9525ade2",
+   "7e8eea5cc609",
+   "fe9bbd400bb6"
+  ]
+ },
+ {
+  "id": "25440e5ae87b1ff2d6135f36",
+  "date": "2026-12-19",
+  "event": "",
+  "words": [
+   "21af6f1260f9",
+   "28a3a5e81d1e",
+   "32e83e92d45d",
+   "372f7e2fd2d0",
+   "5779368d6e88",
+   "5e89e9d8544a",
+   "73c9c98668a3",
+   "77adb2e90c4a",
+   "bcc649cfdb8c",
+   "d4017430f17f",
+   "f3b643eead27",
+   "f6a214f7a5fc"
+  ]
+ },
+ {
+  "id": "5971a3411ffd0197dc17deeb",
+  "date": "2026-12-18",
+  "event": "",
+  "guid": "",
+  "models": [],
+  "stage": "",
+  "keys": [
+   "16477688c0e00699",
+   "16accdf4ccc09faa",
+   "44778d82365e4af6",
+   "5313e5bf17148de8",
+   "682e9763d43140d8",
+   "b1a36d25d9633ed2",
+   "c004a9458d6f08dc",
+   "ebf49dcd836f8100"
+  ],
+  "words": [
+   "16477688c0e0",
+   "16accdf4ccc0",
+   "44778d82365e",
+   "5313e5bf1714",
+   "682e9763d431",
+   "b1a36d25d963",
+   "c004a9458d6f",
+   "ebf49dcd836f"
+  ],
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "2db034e06a91cad3ae22fb76",
+  "date": "2026-12-18",
+  "event": "",
+  "words": [
+   "1137b15c7797",
+   "151e58a83130",
+   "3ac1ecbd2220",
+   "50fdd552ebef",
+   "6497e4b3d7be",
+   "7208794c984e",
+   "b4bf5d7e5fcf",
+   "dc7c811b9561",
+   "fca30679635b"
+  ]
+ },
+ {
+  "id": "295d210451e87fc9d7c86531",
+  "date": "2026-12-18",
+  "event": "",
+  "words": [
+   "02ddbea2b67e",
+   "32e83e92d45d",
+   "81b6b2c874b7",
+   "97fe8a374906",
+   "c70eca6b0f88",
+   "c7b56896c4d7",
+   "f6ec582c1001"
+  ]
+ },
+ {
+  "id": "ed19f949c4b8434a68426afd",
+  "date": "2026-12-18",
+  "event": "",
+  "words": [
+   "2b9bbcb8686a",
+   "34a989eb3e22",
+   "3a6eb0790f39",
+   "5d7318303179",
+   "9b4ef3e5b7b4",
+   "a0561fd649cd",
+   "ac1ee7f04c94",
+   "b78e58750d4f",
+   "d78e3c38d98d"
+  ]
+ },
+ {
+  "id": "f5a5879403aca8823d7889dc",
+  "date": "2026-12-18",
+  "event": "",
+  "words": [
+   "040ffd5925d4",
+   "0b7ad61b6faa",
+   "49eaab7e75d9",
+   "8367cd66fdd1",
+   "b27947c8b049",
+   "bbfb73f57dd8",
+   "c84681744764",
+   "fca30679635b"
+  ]
+ },
+ {
+  "id": "3e60f0247de09a9bbd5d6663",
+  "date": "2026-12-18",
+  "event": "",
+  "words": [
+   "2d5f5a8dc4bb",
+   "3a6eb0790f39",
+   "58a6d6801ae7",
+   "81f52337ebb4",
+   "830fb3fa0ba8",
+   "f179a509d32b"
+  ]
+ },
+ {
+  "id": "b38f66d5d476a0d9177a7db7",
+  "date": "2026-12-18",
+  "event": "",
+  "words": [
+   "0c2355784aac",
+   "134326bba1c7",
+   "5694d08a2e53",
+   "6cdfd271da63",
+   "8ff66efd4530",
+   "e6d6a7299f3e"
+  ]
+ },
+ {
+  "id": "25091f1734b4fc07345d418c",
+  "date": "2026-12-18",
+  "event": "",
+  "words": [
+   "04f8996da763",
+   "1115728d9e50",
+   "241932906782",
+   "2c6ef0f0d0e4",
+   "3a6eb0790f39",
+   "79fa388db95e",
+   "a4cc6bc01a92",
+   "b11f203e8e6c",
+   "d959b638663f"
+  ]
+ },
+ {
+  "id": "ee7802bcdffe82e80ed92dd9",
+  "date": "2026-12-18",
+  "event": "",
+  "words": [
+   "5d72436256ad",
+   "c1cda2636282",
+   "d84cbe8b573d",
+   "fa44132b238e"
+  ]
+ },
+ {
+  "id": "ecf427e7d7d3a3f678c2ef75",
+  "date": "2026-12-18",
+  "event": "",
+  "words": [
+   "32e83e92d45d",
+   "558d53f7b4c3",
+   "5c4b21cb1af8",
+   "5e8818d1dd19",
+   "7ee6118994b5",
+   "9372c470eead",
+   "da24c3162ab8"
+  ]
+ },
+ {
+  "id": "5417e6b4f35b290462d51a2d",
+  "date": "2026-12-17",
+  "event": "",
+  "words": [
+   "263a4dbe4148",
+   "32e83e92d45d",
+   "6ca7ea2feefc",
+   "81db8ebbbbc6",
+   "9372c470eead",
+   "c2fb788c7dee",
+   "e7fbe4df6577",
+   "edb465624291",
+   "f1f61cc7216e"
+  ]
+ },
+ {
+  "id": "bc9c3a4df04fbf93cb5c2185",
+  "date": "2026-12-17",
+  "event": "",
+  "words": [
+   "0282d9b79f42",
+   "084e990a49ba",
+   "32c088ccc02c",
+   "372f7e2fd2d0",
+   "5e7434f45c5e",
+   "7edb360f06ac",
+   "7f2e0a7216cd",
+   "8577da2ea540",
+   "8d4321d93632",
+   "cf1a8e2ff02d",
+   "d7cea7305a33",
+   "fb609472f106"
+  ]
+ },
+ {
+  "id": "35f38b5573a60e01a82b103d",
+  "date": "2026-12-17",
+  "event": "",
+  "words": [
+   "158a323a7ba4",
+   "1c6333509deb",
+   "32e83e92d45d",
+   "4a44dc153642",
+   "b808e156d18d",
+   "cc57fc1903e4",
+   "d67e2e944994"
+  ]
+ },
+ {
+  "id": "017c6163ec0f3d1aca142ae4",
+  "date": "2026-12-17",
+  "event": "",
+  "words": [
+   "106a5842fc5f",
+   "1b29226934e6",
+   "39d5ef92ac20",
+   "5038384a678c",
+   "a4f12c389525",
+   "aa33996d60e8",
+   "d4b1e0f3f3f7",
+   "ee8250fb76e0"
+  ]
+ },
+ {
+  "id": "eb7230f73c4c0c177fe0061b",
+  "date": "2026-12-17",
+  "event": "",
+  "words": [
+   "1f5087db919c",
+   "3ea125d0bff3",
+   "8ce33c6c86e9",
+   "9372c470eead",
+   "944c27e5b97a",
+   "c0b0109d9439",
+   "d9298a10d1b0",
+   "f5d36c673cea"
+  ]
+ },
+ {
+  "id": "d477553fbd663e8933341592",
+  "date": "2026-12-16",
+  "event": "",
+  "words": [
+   "12765295db4f",
+   "247610f4dedd",
+   "3c75438c7cae",
+   "4cea37fadf07",
+   "5d72436256ad",
+   "8b34dbc2c05e",
+   "c7575274a20d"
+  ]
+ },
+ {
+  "id": "2c37f3e86bca3dec5efb1958",
+  "date": "2026-12-16",
+  "event": "",
+  "words": [
+   "1b0b7e51ee5d",
+   "3656fa4d5539",
+   "5d72436256ad",
+   "b4bf5d7e5fcf",
+   "c7575274a20d",
+   "d37f48d80411"
+  ]
+ },
+ {
+  "id": "c0d0610aabae71a21f0af3b2",
+  "date": "2026-12-16",
+  "event": "",
+  "words": [
+   "06a61df042ad",
+   "3a6eb0790f39",
+   "5d660f58c550",
+   "fad52928eda5"
+  ]
+ },
+ {
+  "id": "ca250307f04ef474f11e95cf",
+  "date": "2026-12-15",
+  "event": "",
+  "guid": "",
+  "models": [],
+  "stage": "",
+  "keys": [
+   "29eca53e82548eaa",
+   "4b168d88dc872a77",
+   "66f62d1807d3821a",
+   "6bfbd709d5fdc061",
+   "80688fc3d5f88a06",
+   "86ae35d58a6aa3b5",
+   "ccb261d43dccffa7",
+   "febb9f32c94e238e"
+  ],
+  "words": [
+   "29eca53e8254",
+   "32e83e92d45d",
+   "4b168d88dc87",
+   "66f62d1807d3",
+   "6bfbd709d5fd",
+   "80688fc3d5f8",
+   "86ae35d58a6a",
+   "ccb261d43dcc",
+   "febb9f32c94e"
+  ],
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "0eb233c4f6143c84dee1561c",
+  "date": "2026-12-15",
+  "event": "",
+  "guid": "",
+  "models": [],
+  "stage": "",
+  "keys": [
+   "00a9e4255a5b6306",
+   "01d4a0fcebc9e5a1",
+   "1c4f8dc45ce111fe",
+   "400464e9e99bb03f",
+   "44575cf5b28512d7",
+   "5a504f29f5571f21",
+   "682e9763d43140d8",
+   "95100519be034221",
+   "9fec08e4574bcb96",
+   "a8f780ae35e70862",
+   "bbc5e661e106c6dc",
+   "fbac8a3f9969c928"
+  ],
+  "words": [
+   "00a9e4255a5b",
+   "01d4a0fcebc9",
+   "1c4f8dc45ce1",
+   "32e83e92d45d",
+   "400464e9e99b",
+   "44575cf5b285",
+   "5a504f29f557",
+   "682e9763d431",
+   "95100519be03",
+   "9fec08e4574b",
+   "a8f780ae35e7",
+   "bbc5e661e106",
+   "fbac8a3f9969"
+  ],
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "df54dd321ab25566fa8dc4eb",
+  "date": "2026-12-15",
+  "event": "",
+  "words": [
+   "0ebb429fa86d",
+   "157dca92e425",
+   "381cfb6e1e42",
+   "3ea125d0bff3",
+   "9623c1ece5cf",
+   "c0b0109d9439",
+   "d4f0bc5a29de",
+   "f5d36c673cea"
+  ]
+ },
+ {
+  "id": "59333370af3c9acc6fc390a5",
+  "date": "2026-12-15",
+  "event": "",
+  "words": [
+   "05c7dbe48616",
+   "158a323a7ba4",
+   "1f5087db919c",
+   "2142487324cd",
+   "66f62d1807d3",
+   "8636c9478370",
+   "bbdefa2950f4",
+   "e0007a5bca8d"
+  ]
+ },
+ {
+  "id": "cc7a803fec6c6af69bb0c7bd",
+  "date": "2026-12-15",
+  "event": "",
+  "words": [
+   "39c42dbad94b",
+   "5d72436256ad",
+   "66f62d1807d3",
+   "70430045cb50",
+   "c2da2700b851"
+  ]
+ },
+ {
+  "id": "7d158ab753541d78bb88efc5",
+  "date": "2026-12-15",
+  "event": "",
+  "words": [
+   "5d72436256ad",
+   "86ae35d58a6a",
+   "9372c470eead",
+   "c7575274a20d"
+  ]
+ },
+ {
+  "id": "f823a8377379333765e1ae93",
+  "date": "2026-12-14",
+  "event": "CVE-2026-142748",
+  "words": [
+   "24ea913efda2",
+   "44ff7b02c80d",
+   "63212655f2e2",
+   "6ca7ea2feefc",
+   "73661f01f586",
+   "7692c3ad3540",
+   "9113a84fdf3b",
+   "bfba7033571d",
+   "de991ade781e"
+  ]
+ },
+ {
+  "id": "eee8a16dbf7380f5c28127ee",
+  "date": "2026-12-14",
+  "event": "",
+  "words": [
+   "1b3ad7a9a8d2",
+   "32ceacc06e89",
+   "32e83e92d45d",
+   "39b88951a7e5",
+   "a4cc6bc01a92",
+   "fa44132b238e"
+  ]
+ },
+ {
+  "id": "cb5a85f74c28ed98bec1216c",
+  "date": "2026-12-14",
+  "event": "",
+  "words": [
+   "01fc9649de80",
+   "4bb24efc9641",
+   "8a6cead4385e",
+   "b304adc33719",
+   "ea3bd73e2b50",
+   "f469802a3144",
+   "f9e53ef695f2"
+  ]
+ },
+ {
+  "id": "01b45a3a70e15bcaa966e310",
+  "date": "2026-12-11",
+  "event": "",
+  "words": [
+   "32e83e92d45d",
+   "382635c9325b",
+   "47c215b5f70e",
+   "4a44dc153642",
+   "4cb4ea25583c",
+   "5215377cf135",
+   "7200ba282744",
+   "7692c3ad3540",
+   "c8ce96a5ba0d"
+  ]
+ },
+ {
+  "id": "cb14a9210d9ce6c9a45a2b86",
+  "date": "2026-12-10",
+  "event": "",
+  "words": [
+   "3a6eb0790f39",
+   "4d3971de6224",
+   "8ff09c475dc4",
+   "9f17469d178f",
+   "c57d7e920197",
+   "d7105a0046fc",
+   "dd51a825d06a",
+   "f179a509d32b"
+  ]
+ },
+ {
+  "id": "3d2d08b08d1f4c80cb4bce4f",
+  "date": "2026-12-10",
+  "event": "",
+  "words": [
+   "158a323a7ba4",
+   "2937013f2181",
+   "5d2d3ceb7abe",
+   "c0b0109d9439",
+   "d41918347145",
+   "ee4d988c65de"
+  ]
+ },
+ {
+  "id": "172e8b8de9b67176e981e5a8",
+  "date": "2026-12-10",
+  "event": "",
+  "words": [
+   "7d0df4916ad7",
+   "8c6612c4cb78",
+   "a4cc6bc01a92",
+   "db0f1125da5d",
+   "e0603c499aae",
+   "ea3bd73e2b50",
+   "fcde2b2edba5"
+  ]
+ },
+ {
+  "id": "21cc9a698d328e29f04e6d45",
+  "date": "2026-12-09",
+  "event": "",
+  "words": [
+   "1daf82f62247",
+   "2ea88c7a3035",
+   "4ba69735ca53",
+   "75fba45b9a91",
+   "c73a8305648b",
+   "eb8771659e9f"
+  ]
+ },
+ {
+  "id": "c7b1f96be416ad693ca9cdf6",
+  "date": "2026-12-09",
+  "event": "",
+  "words": [
+   "1a0dc227b5aa",
+   "2a59d59e3809",
+   "32e83e92d45d",
+   "5c02ee91532d",
+   "879915cfdc2c",
+   "9fe430e52746",
+   "c2a5ac3a8c02",
+   "ca73f61034af"
+  ]
+ },
+ {
+  "id": "03df1f4d7f67c780e3258b66",
+  "date": "2026-12-09",
+  "event": "",
+  "words": [
+   "512738161b2a",
+   "78198e7ab262",
+   "8fb7cf7a4699",
+   "aa97302150fc",
+   "bbc5e661e106",
+   "bbdefa2950f4",
+   "fbae041b02c4"
+  ]
+ },
+ {
+  "id": "5508f208dce80d093ff74cf2",
+  "date": "2026-12-09",
+  "event": "",
+  "words": [
+   "2a97516c354b",
+   "381cfb6e1e42",
+   "3a6eb0790f39",
+   "cccbe264816d",
+   "e642b12901a6",
+   "f179a509d32b"
+  ]
+ },
+ {
+  "id": "8633b460f70f41830b9f924d",
+  "date": "2026-12-09",
+  "event": "",
+  "words": [
+   "06a61df042ad",
+   "1b29226934e6",
+   "27eb5e51506c",
+   "288965a1f2c8",
+   "2c6ef0f0d0e4",
+   "73d1b1b1bc1d",
+   "7743ce348d92",
+   "9f80a5e14017",
+   "c44bb2fd5169",
+   "cbd345d6a281",
+   "efa1f375d761"
+  ]
+ },
+ {
+  "id": "ceedc8897ba801b0cdb131d8",
+  "date": "2026-12-09",
+  "event": "",
+  "words": [
+   "158a323a7ba4",
+   "845e91831319",
+   "b68823eded0b",
+   "c0b0109d9439",
+   "f95dac581e9b"
+  ]
+ },
+ {
+  "id": "bd28d3367daca6030d8f5e5b",
+  "date": "2026-12-09",
+  "event": "",
+  "words": [
+   "2ddeaa83d089",
+   "484b846b6db9",
+   "828febb7609a",
+   "8fb7cf7a4699",
+   "9623c1ece5cf"
+  ]
+ },
+ {
+  "id": "d3a15e30395277d86b59e1b9",
+  "date": "2026-12-09",
+  "event": "",
+  "words": [
+   "1310ca2c8932",
+   "4cb4ea25583c",
+   "5d2d3ceb7abe",
+   "6b51d431df5d",
+   "721152d9d7ea",
+   "c0b0109d9439",
+   "ecb53f367b35"
+  ]
+ },
+ {
+  "id": "a9bb31c899dd730f82176d87",
+  "date": "2026-12-09",
+  "event": "",
+  "words": [
+   "32e83e92d45d",
+   "63bd7065ef1e",
+   "8c85b6639e62",
+   "b5d53fbd36cc",
+   "f3d1701e1d57"
+  ]
+ },
+ {
+  "id": "f0e1004a423e628babe58eed",
+  "date": "2026-12-08",
+  "event": "",
+  "words": [
+   "32e83e92d45d",
+   "4a2326c64ab2",
+   "6a930006ef29",
+   "79a5478768d2",
+   "7a47d46e30a5",
+   "9372c470eead",
+   "9fbf261b62c1",
+   "a24e10fde71a",
+   "a4ef304ba42a",
+   "f9dc689e6d50"
+  ]
+ },
+ {
+  "id": "2874626dcc1a532e5156de65",
+  "date": "2026-12-08",
+  "event": "",
+  "words": [
+   "06a61df042ad",
+   "1b29226934e6",
+   "2937013f2181",
+   "5ca4f3850ccc",
+   "a4cc6bc01a92",
+   "a4d451ec2346",
+   "c298bcd33a75"
+  ]
+ },
+ {
+  "id": "96115d88f9d7d88dcfa22e47",
+  "date": "2026-12-08",
+  "event": "",
+  "words": [
+   "28cdd20eaf13",
+   "3fc4ccfe7458",
+   "4d040d3f6466",
+   "6a934b45144e",
+   "e2885f2bbe3d",
+   "fb2b7fce0940"
+  ]
+ },
+ {
+  "id": "e80162ff905d01673fa28396",
+  "date": "2026-12-01",
+  "event": "",
+  "words": [
+   "1310ca2c8932",
+   "218aae86a99e",
+   "2905b73396ed",
+   "2a424875a847",
+   "382635c9325b",
+   "5e60ff5ac0ec",
+   "636485868971",
+   "8b5b9db0c13d",
+   "a2bca9949a55",
+   "ab8d60d707e2",
+   "e3456bc1f4d2"
+  ]
+ },
+ {
+  "id": "e3edb73870a519e926d40e4e",
+  "date": "2026-11-23",
+  "event": "",
+  "guid": "",
+  "models": [],
+  "stage": "",
+  "keys": [
+   "158a323a7ba44870",
+   "264c8c381bf16c98",
+   "4a1acb3fdfd1fcf8",
+   "6611032577e5a7b3",
+   "70ce871f8a3d3fb4",
+   "9b473845f684444f",
+   "ae0a9ad3227c5420",
+   "b51a2d3121405db5",
+   "d048ec5f58954a4a"
+  ],
+  "words": [
+   "158a323a7ba4",
+   "264c8c381bf1",
+   "4a1acb3fdfd1",
+   "6611032577e5",
+   "70ce871f8a3d",
+   "9b473845f684",
+   "ae0a9ad3227c",
+   "b51a2d312140",
+   "d048ec5f5895"
+  ],
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "a3d245f80994f06bbed1b173",
+  "date": "2026-11-16",
+  "event": "",
+  "guid": "",
+  "models": [],
+  "stage": "",
+  "keys": [
+   "0d5a011050205b39",
+   "66f62d1807d3821a",
+   "944c27e5b97ab779",
+   "adba6c0ec8a8d89e",
+   "d048ec5f58954a4a",
+   "dc2c5be187f6f31e",
+   "f552935eea2a6d76"
+  ],
+  "words": [
+   "0d5a01105020",
+   "66f62d1807d3",
+   "944c27e5b97a",
+   "adba6c0ec8a8",
+   "d048ec5f5895",
+   "dc2c5be187f6",
+   "f552935eea2a"
+  ],
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "7358832ae25b1aee28c00c75",
+  "date": "2026-11-13",
+  "event": "",
+  "words": [
+   "0ad06e7cf103",
+   "2161403032b8",
+   "2905b73396ed",
+   "a1f95e4f6e5e",
+   "a27f98238d2c",
+   "aa67dae8e210",
+   "b96cfc99095d",
+   "d01acdec3a3b",
+   "d1905cf90af2"
+  ]
+ },
+ {
+  "id": "91f1a1cef7a698281e57cb2b",
+  "date": "2026-11-06",
+  "event": "",
+  "words": [
+   "03494afd4248",
+   "0f4168490e38",
+   "1216b2a88975",
+   "216eb3558053",
+   "348aebcdb4c5",
+   "3a12b051e041",
+   "3a6eb0790f39",
+   "4ba69735ca53",
+   "630dc133336b",
+   "7a01adea4b8a",
+   "85441a43c7cb",
+   "b5c0ec655092",
+   "d14a58bae804",
+   "f179a509d32b"
+  ]
+ },
+ {
+  "id": "6379d1d3afc4ad9b3618dc16",
+  "date": "2026-11-02",
+  "event": "",
+  "words": [
+   "10e86c6514d4",
+   "2fe840e13244",
+   "348aebcdb4c5",
+   "3a6eb0790f39",
+   "4137b01e1395",
+   "85441a43c7cb",
+   "93acacd17d94",
+   "9fe430e52746",
+   "b74e6b8e7391",
+   "f179a509d32b"
+  ]
+ },
+ {
+  "id": "c499a2cab8fdb4bca335aced",
+  "date": "2026-10-19",
+  "event": "",
+  "words": [
+   "2fdc0177057d",
+   "32e83e92d45d",
+   "4311902217ad",
+   "4ba69735ca53",
+   "4c713b660433",
+   "607c4fbd4491",
+   "76f9df77e8af",
+   "c2fb788c7dee",
+   "c9195f094689",
+   "f178ad42d80e"
+  ]
+ },
+ {
+  "id": "5cddc890d8e37171464fd5c9",
+  "date": "2026-10-19",
+  "event": "",
+  "words": [
+   "126c3b743c63",
+   "158a323a7ba4",
+   "452139ff8f95",
+   "5674991da3fa",
+   "64a1e1972b66",
+   "7aee5b5dbb9e",
+   "a5c7d1719e28",
+   "b3f6a67e0413"
+  ]
+ },
+ {
+  "id": "517a9ff85ab0a59f8f3886da",
+  "date": "2026-10-14",
+  "event": "",
+  "words": [
+   "3a6eb0790f39",
+   "47afad612b1f",
+   "56681010b753",
+   "c8ce96a5ba0d",
+   "d048ec5f5895",
+   "d294fcce0cc8",
+   "d3fb7168cbef",
+   "d78de925a878",
+   "f658598f3d73"
+  ]
+ },
+ {
+  "id": "9bc5b7e53e5f9122c2d1cb4c",
+  "date": "2026-10-14",
+  "event": "",
+  "words": [
+   "12ea12eace7d",
+   "32e83e92d45d",
+   "3c01eba119e0",
+   "4ba69735ca53",
+   "64a1e1972b66",
+   "6ca5cab77e70",
+   "9f7f561ef6ac",
+   "d767748a6037",
+   "fca30679635b"
+  ]
+ },
+ {
+  "id": "0c8e7adcfbe6e9d75308618d",
+  "date": "2026-09-30",
+  "event": "",
+  "words": [
+   "158a323a7ba4",
+   "1d2550bc320e",
+   "28720365c5e7",
+   "4ba69735ca53",
+   "4c713b660433",
+   "811f2a14b985",
+   "ab5e9e376f95",
+   "afbfaf8cdbc3",
+   "cda3c373f19f",
+   "f179a509d32b"
+  ]
+ },
+ {
+  "id": "c01c326e1eeb977fbc90a679",
+  "date": "2026-09-23",
+  "event": "",
+  "words": [
+   "08d603d29078",
+   "1310ca2c8932",
+   "64a1e1972b66",
+   "7df3253d5d95",
+   "95100519be03",
+   "a8f0ddb94b0f"
+  ]
+ },
+ {
+  "id": "8aae6a6c26c3d07eefd738da",
+  "date": "2026-12-09",
+  "event": "",
+  "words": [
+   "0c4d01e81bb3",
+   "47a493567208",
+   "725fed9d1ae9",
+   "73dff70e25ad",
+   "83ca68be6227",
+   "8f4375ec65c2",
+   "bbc5e661e106",
+   "dc81c82673f8",
+   "de2187af3fb0"
+  ]
+ },
+ {
+  "id": "99dfd07d9a8aa493becbcdcb",
+  "date": "2026-10-28",
+  "event": "",
+  "words": [
+   "0cc56d9b7587",
+   "11d404179596",
+   "1e7dc6d6c165",
+   "3a6eb0790f39",
+   "4379105aca40",
+   "4d5b66094362",
+   "cae662172fd4",
+   "dc355ec75a2d",
+   "f179a509d32b"
+  ]
+ },
+ {
+  "id": "b2fa99b40d2984cd575b893f",
+  "date": "2026-12-21",
+  "event": "",
+  "guid": "95b64f6306789cb86d4fd075",
+  "models": [],
+  "stage": "",
+  "keys": [
+   "1de2de31f4156592",
+   "3009be769fb8f956",
+   "3f49dbbfe051cb20",
+   "fce466b97aea7edc"
+  ],
+  "words": [
+   "1de2de31f415",
+   "3009be769fb8",
+   "3f49dbbfe051",
+   "fce466b97aea"
+  ],
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "e52469e616405d89fe0901db",
+  "date": "2026-12-21",
+  "event": "",
+  "guid": "0396f2661aa20448ddc52679",
+  "models": [],
+  "stage": "",
+  "keys": [
+   "62849eb6914cf2d8",
+   "925733dafd743699",
+   "b04a12f6483ea24a",
+   "edd95740e339e6aa"
+  ],
+  "words": [
+   "62849eb6914c",
+   "925733dafd74",
+   "b04a12f6483e",
+   "edd95740e339"
+  ],
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "bbb1f7dafe4d138f0425818b",
+  "date": "2026-12-21",
+  "event": "",
+  "guid": "",
+  "models": [],
+  "stage": "",
+  "keys": [
+   "64879f7d6b960a01",
+   "7383711c1b05e72a",
+   "80c697e9924a5260",
+   "8348e0915fc78ec2",
+   "b2c86f0fae94e9aa",
+   "c564624a692ddf73",
+   "f9b21c4bda58a631"
+  ],
+  "words": [
+   "64879f7d6b96",
+   "7383711c1b05",
+   "80c697e9924a",
+   "8348e0915fc7",
+   "b2c86f0fae94",
+   "c564624a692d",
+   "f9b21c4bda58"
+  ],
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "a6e9a4b623db4deb8ebfe22d",
+  "date": "2026-12-21",
+  "event": "",
+  "guid": "48f384bba67f2f666b0741fc",
+  "models": [],
+  "stage": "launch",
+  "keys": [
+   "9c53c074d7ac6a27",
+   "aedbe9f5f1f5eaec",
+   "c70eca6b0f88f44d",
+   "c9ad8f2cc1294afa",
+   "da0568a25209c765",
+   "e12ce8285efc67c6"
+  ],
+  "words": [
+   "9372c470eead",
+   "9c53c074d7ac",
+   "a4d451ec2346",
+   "aedbe9f5f1f5",
+   "c70eca6b0f88",
+   "c9ad8f2cc129",
+   "da0568a25209",
+   "e12ce8285efc"
+  ],
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "d3c548005746e6f984946304",
+  "date": "2026-12-21",
+  "event": "",
+  "guid": "d30a9e8ef96a7e1c9b427c54",
+  "models": [],
+  "stage": "",
+  "keys": [
+   "469dfc0b18c73eb2",
+   "7fd690e20d081646",
+   "839cd11692e82b35",
+   "9df6b026a8c6c26e",
+   "a4cc6bc01a927e2a",
+   "b0185429c6b99273",
+   "bbdefa2950f49882",
+   "d1905cf90af29a5a"
+  ],
+  "words": [
+   "469dfc0b18c7",
+   "7fd690e20d08",
+   "839cd11692e8",
+   "9df6b026a8c6",
+   "a4cc6bc01a92",
+   "b0185429c6b9",
+   "bbdefa2950f4",
+   "d1905cf90af2"
+  ],
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "dc92c5d40ae2189f638a1b40",
+  "date": "2026-12-21",
+  "event": "",
+  "guid": "a3c7f0be2a8d1dfc96cf912f",
+  "models": [],
+  "stage": "launch",
+  "keys": [
+   "01ff033d051e5a40",
+   "03be000a0e6680fe",
+   "2348f99874421257",
+   "41cf6794ba4200b8",
+   "6f49db6846664c1e",
+   "85b42e1702877c85",
+   "bbc5e661e106c6dc",
+   "c247e9808f5e81b8"
+  ],
+  "words": [
+   "01ff033d051e",
+   "03be000a0e66",
+   "2348f9987442",
+   "41cf6794ba42",
+   "6f49db684666",
+   "85b42e170287",
+   "a4d451ec2346",
+   "bbc5e661e106",
+   "c247e9808f5e"
+  ],
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "7589d3c3c294a7f55b9dce09",
+  "date": "2026-12-21",
+  "event": "",
+  "guid": "1fbe205fca9c6e2ee465b7f4",
+  "models": [],
+  "stage": "",
+  "keys": [
+   "7beb7f4a57251263",
+   "aa97302150fce811",
+   "af193190b8d3cd14",
+   "c247ca88b2f52052",
+   "c2da2700b851b132",
+   "dce616287f318b48",
+   "f9e7d4ce56c2fae1"
+  ],
+  "words": [
+   "7beb7f4a5725",
+   "aa97302150fc",
+   "af193190b8d3",
+   "c247ca88b2f5",
+   "c2da2700b851",
+   "dce616287f31",
+   "f9e7d4ce56c2"
+  ],
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "7831ceb8e6113ad5866e407d",
+  "date": "2026-12-21",
+  "event": "",
+  "guid": "9cfc082ea8473a26f4080601",
+  "models": [],
+  "stage": "launch",
+  "keys": [
+   "8001c27439650c5c",
+   "bc9656f11620c8ea",
+   "c549779d79e5c8e9"
+  ],
+  "words": [
+   "8001c2743965",
+   "8d55a46bf05a",
+   "bc9656f11620",
+   "c549779d79e5"
+  ],
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "04276bf6a3b1bd4031e70e7a",
+  "date": "2026-12-21",
+  "event": "",
+  "guid": "88e0aad773382dc92e6332f3",
+  "models": [],
+  "stage": "launch",
+  "keys": [
+   "7d3194f79e645c42",
+   "e6e62ee55819cdc1"
+  ],
+  "words": [
+   "7d3194f79e64",
+   "8d55a46bf05a",
+   "e6e62ee55819"
+  ],
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "3d873dd5b56d4fc92de6d807",
+  "date": "2026-12-20",
+  "event": "",
+  "guid": "17b95348f62d6a8f11a98ce0",
+  "models": [],
+  "stage": "",
+  "keys": [
+   "6ca5cab77e702c78",
+   "875b9380866e9d56",
+   "c6c1c9a9c8543f1e",
+   "e661f4c935e8a5a8"
+  ],
+  "words": [
+   "6ca5cab77e70",
+   "875b9380866e",
+   "c6c1c9a9c854",
+   "e661f4c935e8"
+  ],
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "e0b1b9fb0053500cf9aa8b5f",
+  "date": "2026-12-20",
+  "event": "",
+  "guid": "67851e683cdab800d7d7d8c3",
+  "models": [
+   "4febfd6a3a48ac5d"
+  ],
+  "stage": "launch",
+  "keys": [
+   "053ea4804ef1bb33",
+   "b4bf5d7e5fcf89ef",
+   "bfba7033571d606f",
+   "d64d7197dff23532"
+  ],
+  "words": [
+   "8d55a46bf05a",
+   "9372c470eead",
+   "b4bf5d7e5fcf",
+   "bfba7033571d",
+   "c72517581bdb",
+   "d64d7197dff2"
+  ],
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "344f5284db03552a2a8980c2",
+  "date": "2026-12-20",
+  "event": "",
+  "guid": "93bec3c6ee8dbca65c5a2c24",
+  "models": [],
+  "stage": "",
+  "keys": [
+   "0fcd568a5cb9bdb4",
+   "259864d70a8a989c",
+   "556972429c265aab",
+   "d46aee08cc49f6d1",
+   "d7cea7305a333d5c"
+  ],
+  "words": [
+   "0fcd568a5cb9",
+   "259864d70a8a",
+   "556972429c26",
+   "d46aee08cc49",
+   "d7cea7305a33"
+  ],
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "c7fed56e5966ad5b9150978b",
+  "date": "2026-12-15",
+  "event": "",
+  "guid": "4b4194c88cabf3412b5fe4a4",
+  "models": [],
+  "stage": "",
+  "keys": [
+   "151014a3ae7fe440",
+   "27e96ccf355461cc",
+   "48bf9b4f142ab45c",
+   "6105d6cc76af4003",
+   "6929adae851d8522",
+   "8bf9fd4be091a1ba"
+  ],
+  "words": [
+   "151014a3ae7f",
+   "27e96ccf3554",
+   "48bf9b4f142a",
+   "6105d6cc76af",
+   "6929adae851d",
+   "8bf9fd4be091",
+   "9372c470eead"
+  ],
+  "firstSeen": "2026-12-21"
+ },
+ {
+  "id": "03eb84fdf38d125d3c305f19",
+  "date": "2026-12-15",
+  "event": "",
+  "guid": "514a1413389c7c4779f0e3fe",
+  "models": [],
+  "stage": "fix",
+  "keys": [
+   "32ceacc06e8970a0",
+   "52a6efefa2bf8bb9",
+   "5d58d41913d9fea4",
+   "6ec14a106fa8650a",
+   "a24e10fde71a121a",
+   "b4def8217cadae26",
+   "bd5a946796ac5137",
+   "c7dbbdcbaef4eef6",
+   "d8864644c15d33be"
+  ],
+  "words": [
+   "32ceacc06e89",
+   "52a6efefa2bf",
+   "5d58d41913d9",
+   "6ec14a106fa8",
+   "9372c470eead",
+   "a24e10fde71a",
+   "b4def8217cad",
+   "bd5a946796ac",
+   "c7dbbdcbaef4",
+   "d8864644c15d"
+  ],
+  "firstSeen": "2026-12-21"
+ }
+]
