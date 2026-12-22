@@ -5,7 +5,7 @@
    "day": "2026-12-22",
    "policy": 2,
    "reader": 1,
-   "builtAt": "2026-12-22T17:57:34+00:00",
+   "builtAt": "2026-12-22T18:13:31+00:00",
    "releaseAt": "2026-12-22T12:00:00+00:00",
    "checked": {
     "usm": "2026-12-22",
@@ -45,6 +45,7 @@
     "python",
     "quanta",
     "rust",
+    "stennis",
     "tc",
     "tr",
     "usm",
@@ -52,6 +53,27 @@
     "wired"
    ],
    "stories": [
+    {
+     "id": "655cbc003b0300f63480cf99",
+     "source": "wired",
+     "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+     "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+     "date": "2026-12-22",
+     "image": "",
+     "publishedAt": "2026-12-22T18:00:43+00:00",
+     "guid": "af5a2f90bb4362e7a6177f7b",
+     "topic": "Software engineering",
+     "brief": {
+      "paragraphs": [
+       "Anthropic announced that its OSS Scanner tool has successfully identified and proposed patches for thousands of software flaws between October and December.",
+       "Anthropic stated that 21,337 of the total vulnerability reports were patched by maintainers participating in the program."
+      ],
+      "takeaways": [
+       "Ben Mann noted that models are improving at finding vulnerabilities and writing patches to help defenders keep up with attackers.",
+       "A third-party spot check found that 99 percent of critical and high-severity discoveries made by the tool were valid."
+      ]
+     }
+    },
     {
      "id": "6f364fd29e0e6f3c7b8ec8ee",
      "source": "wired",
@@ -159,6 +181,28 @@
      }
     },
     {
+     "id": "411c9b0d40633826aaac6871",
+     "source": "ieee",
+     "title": "AI’s Next New Thing Could Be an Old Idea",
+     "url": "https://spectrum.ieee.org/recurrent-neural-network",
+     "date": "2026-12-22",
+     "image": "https://spectrum.ieee.org/media-library/diagram-of-neural-network-layers-and-attention-matrix-with-colored-shapes-and-squares.png?id=68941140&width=980",
+     "publishedAt": "2026-12-22T14:00:01+00:00",
+     "guid": "32bc4d6788b0e501cbe9bfaa",
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "In 2027, recurrent neural networks are returning as state-space models to compete with transformers. Albert Gu from Carnegie Mellon University predicts hybrid models will dominate future AI development.",
+       "Transformers process data in parallel but require massive resources and suffer from quadratic memory growth. Recurrent methods were the standard before 2017 when transformers replaced them entirely.",
+       "State-space models maintain a fixed-size memory that updates linearly as new tokens arrive. An SSM summarizes information like a reader forming an impression rather than memorizing every word."
+      ],
+      "takeaways": [
+       "SSMs scale computation only linearly, whereas transformers require resources proportional to the square of context length.",
+       "Current state-space models perform nearly as well as transformers on many tasks despite using fewer resources."
+      ]
+     }
+    },
+    {
      "id": "ee26ff9b0e82a6c434617724",
      "source": "tc",
      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
@@ -220,28 +264,6 @@
       "takeaways": [
        "The new approach reduced material degradation by about 60 percent compared to models that only factored in electricity cost alone.",
        "Ju Li described the system as a custom software brain that balances competing demands without starting or stopping equipment too quickly."
-      ]
-     }
-    },
-    {
-     "id": "b2fa99b40d2984cd575b893f",
-     "source": "bair",
-     "title": "Hardening Neural Networks for Space",
-     "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-     "date": "2026-12-21",
-     "image": "https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg",
-     "publishedAt": "2026-12-21T21:30:00+00:00",
-     "guid": "95b64f6306789cb86d4fd075",
-     "topic": "AI & ML",
-     "brief": {
-      "paragraphs": [
-       "A single high-energy particle can change a bit in a computer’s memory. On a spacecraft, that could quietly alter one of the numbers a neural network uses to make a prediction. Researchers writing on the Berkeley AI Research blog describe a way for the network to detect and repair some of that damage as it runs.",
-       "Their method, called Projection Healing, looks for numbers that break the usual patterns in a group of related values. If the discrepancy is large and concentrated in a few places, the system uses the remaining values to estimate what belongs in those positions. It leaves the rest alone.",
-       "That approach addresses a problem with ordinary memory protection. A particle passing through stacked layers of memory can affect several bits at once. The researchers designed the repair process to work without having to store a second copy of the entire network."
-      ],
-      "takeaways": [
-       "The method checks both stored model weights and intermediate values produced during calculations.",
-       "The researchers report roughly twice the survivability in tests on standard hardware."
       ]
      }
     },
