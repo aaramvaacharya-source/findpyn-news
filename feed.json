@@ -5,7 +5,7 @@
    "day": "2026-12-24",
    "policy": 2,
    "reader": 1,
-   "builtAt": "2026-12-24T17:54:30+00:00",
+   "builtAt": "2026-12-24T18:39:04+00:00",
    "releaseAt": "2026-12-24T12:00:00+00:00",
    "checked": {
     "usm": "2026-12-24",
@@ -45,7 +45,6 @@
     "python",
     "quanta",
     "rust",
-    "stennis",
     "tc",
     "tr",
     "usm",
@@ -118,26 +117,6 @@
      }
     },
     {
-     "id": "c82d96edf403541d8e150ae5",
-     "source": "wired",
-     "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-     "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-     "date": "2026-12-24",
-     "image": "",
-     "publishedAt": "2026-12-24T11:00:00+00:00",
-     "guid": "68d4691648c167c3d03149f2",
-     "topic": "AI & ML",
-     "brief": {
-      "paragraphs": [
-       "About 70 people gathered at a community center in Oakland, California, on a hot Sunday evening in August to read passages from Pope Leo XIV's encyclical. Attendees listened to the text for 57 minutes before some hosted a dance party afterward. Tech leaders in Silicon Valley have previously published their own lengthy documents regarding artificial intelligence and societal values.",
-       "Pope Leo XIV warned that AI systems could reduce humans to mere cogs within a system driven toward ever greater efficiency. Meghan Sullivan noted that loneliness and grief are problems that cannot be fixed by software or purchased solutions."
-      ],
-      "takeaways": [
-       "Some prominent figures like Peter Thiel criticized the Pope for allegedly serving as a useful idiot for the Communist Party of China."
-      ]
-     }
-    },
-    {
      "id": "aa931ae82f37e9f101afe7c6",
      "source": "wired",
      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
@@ -154,6 +133,26 @@
       ],
       "takeaways": [
        "Interest in the meme spiked again in mid-November after crypto accounts shared it widely on X."
+      ]
+     }
+    },
+    {
+     "id": "c82d96edf403541d8e150ae5",
+     "source": "wired",
+     "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+     "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+     "date": "2026-12-24",
+     "image": "",
+     "publishedAt": "2026-12-24T11:00:00+00:00",
+     "guid": "68d4691648c167c3d03149f2",
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "About 70 people gathered at a community center in Oakland, California, on a hot Sunday evening in August to read passages from Pope Leo XIV's encyclical. Attendees listened to the text for 57 minutes before some hosted a dance party afterward. Tech leaders in Silicon Valley have previously published their own lengthy documents regarding artificial intelligence and societal values.",
+       "Pope Leo XIV warned that AI systems could reduce humans to mere cogs within a system driven toward ever greater efficiency. Meghan Sullivan noted that loneliness and grief are problems that cannot be fixed by software or purchased solutions."
+      ],
+      "takeaways": [
+       "Some prominent figures like Peter Thiel criticized the Pope for allegedly serving as a useful idiot for the Communist Party of China."
       ]
      }
     },
