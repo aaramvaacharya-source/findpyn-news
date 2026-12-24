@@ -5,7 +5,7 @@
    "day": "2026-12-24",
    "policy": 2,
    "reader": 1,
-   "builtAt": "2026-12-24T17:41:51+00:00",
+   "builtAt": "2026-12-24T17:54:30+00:00",
    "releaseAt": "2026-12-24T12:00:00+00:00",
    "checked": {
     "usm": "2026-12-24",
@@ -134,6 +134,26 @@
       ],
       "takeaways": [
        "Some prominent figures like Peter Thiel criticized the Pope for allegedly serving as a useful idiot for the Communist Party of China."
+      ]
+     }
+    },
+    {
+     "id": "aa931ae82f37e9f101afe7c6",
+     "source": "wired",
+     "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+     "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+     "date": "2026-12-24",
+     "image": "",
+     "publishedAt": "2026-12-24T11:00:00+00:00",
+     "guid": "c65f172ae3ad324b3e34388b",
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "A TikTok video featuring an AI-generated Rumpelstiltskin dance went viral after being mistaken for a vintage film clip. The Jacksonville Jaguars performed the same dance moves during an October game following the clip's initial spread. The creator Tatyana Tereshchenko posted the video to promote her $260 course on using Higgsfield AI software.",
+       "Her Instagram bio describes her as an AI artist and filmmaker who teaches next-generation content production techniques. The specific Rumpelstiltskin clip has accumulated 4.5 million views on the creator's personal page alone."
+      ],
+      "takeaways": [
+       "Interest in the meme spiked again in mid-November after crypto accounts shared it widely on X."
       ]
      }
     },
