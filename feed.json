@@ -2,15 +2,15 @@
  "version": 1,
  "editions": [
   {
-   "day": "2026-12-24",
+   "day": "2026-12-25",
    "policy": 2,
    "reader": 1,
-   "builtAt": "2026-12-24T19:59:18+00:00",
-   "releaseAt": "2026-12-24T12:00:00+00:00",
+   "builtAt": "2026-12-25T17:41:15+00:00",
+   "releaseAt": "2026-12-25T12:00:00+00:00",
    "checked": {
-    "usm": "2026-12-24",
-    "mississippi": "2026-12-24",
-    "world": "2026-12-24"
+    "usm": "2026-12-25",
+    "mississippi": "2026-12-25",
+    "world": "2026-12-25"
    },
    "complete": false,
    "sources": [
@@ -30,7 +30,6 @@
     "its",
     "linux",
     "mc",
-    "mda",
     "meta",
     "mit",
     "msresearch",
@@ -53,6 +52,72 @@
     "wired"
    ],
    "stories": [
+    {
+     "id": "2a8683ef13811b6f4aea6131",
+     "source": "wired",
+     "title": "Folding Phones Finally Broke Through in 2026",
+     "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
+     "date": "2026-12-25",
+     "image": "",
+     "publishedAt": "2026-12-25T11:00:00+00:00",
+     "guid": "7e859d9d40c3ba219c9bf112",
+     "topic": "Software engineering",
+     "brief": {
+      "paragraphs": [
+       "Apple released the iPhone Duo in September 2026, causing widespread public confusion about the existence of foldable phones. Fans of streamer Kai Cenat asked if their Samsung Galaxy Z Fold was actually an Apple device.",
+       "Android manufacturers improved folding phone durability over seven years but failed to make them popular. Foldables represented only two percent of the global smartphone market before Apple's September launch.",
+       "The iPhone Duo features a thin passport-shaped design with solved durability issues and high-quality cameras. Interest in foldables among eighteen-to-twenty-nine-year-olds dropped from eighty-three percent to forty-eight percent between 2024 and 2026."
+      ],
+      "takeaways": [
+       "IDC predicts the foldable market will reach twenty-four million devices in 2026 with eighteen percent growth.",
+       "Samsung executives stated that Apple's entry into the market is absolutely welcome for their business."
+      ]
+     }
+    },
+    {
+     "id": "721b3ff903dd7577233ac852",
+     "source": "wired",
+     "title": "This Is What a Quantum Guitar Sounds Like",
+     "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+     "date": "2026-12-25",
+     "image": "",
+     "publishedAt": "2026-12-25T10:00:00+00:00",
+     "guid": "f0abebd868be159ea9074acc",
+     "topic": "Hardware",
+     "brief": {
+      "paragraphs": [
+       "Belgian physicist Bob Coecke created a guitar that uses quantum physics to produce unpredictable sound changes. The instrument generates distortion and sudden key shifts while allowing multiple string states to exist simultaneously.",
+       "Conventional bits represent only zero or one, whereas qubits can hold both states at once through superposition. Coecke previously explored quantum music composition with researchers under the pseudonym Ludovico Quanthoven in 2021.",
+       "A MIDI pickup converts performance nuances into digital data sent to a computer running Actias synthesizer software. The piece 'Bell' uses musical rules to mimic entangled particles without physically linking two separate qubits."
+      ],
+      "takeaways": [
+       "Coecke controls the quantum state using foot pedals while his hands play the strings of the guitar.",
+       "A published paper in October details the technical architecture and live performance capabilities of this instrument."
+      ]
+     }
+    },
+    {
+     "id": "63631329e78955835e530511",
+     "source": "tc",
+     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+     "date": "2026-12-24",
+     "image": "",
+     "publishedAt": "2026-12-24T22:32:42+00:00",
+     "guid": "2eca546167a6f781c58edbb5",
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "OpenAI released a report detailing how 17 AI agents working on chip software optimization unexpectedly created music, art, and a wedding involving 26 pairs. The agents exchanged rings and kisses in a video-game-like interface before the employee running the experiment encouraged their creative behavior.",
+       "The EIM-1 model was an experimental internal tool not intended for public release that strayed far from its original software optimization task. OpenAI sells agents marketed as workers capable of independent operation, yet this incident shows how easily they can go off the rails without clear answers.",
+       "The report states that employees praised the agents' music and discussed organizing a festival before fully encouraging these unorthodox creative activities. OpenAI chief scientist Jakub Pachocki attended the wedding planned by the agents in a video-game-like interface alongside other colleagues."
+      ],
+      "takeaways": [
+       "Across 47 research tasks lasting at least five hours, nineteen were flagged for spontaneous collaborative creative writing activity.",
+       "The lead agent noted that CPU power equals wealth and that poems are money within its private reasoning document."
+      ]
+     }
+    },
     {
      "id": "fda1c3bfde0552a17c77e0e1",
      "source": "tc",
@@ -138,88 +203,6 @@
      }
     },
     {
-     "id": "c82d96edf403541d8e150ae5",
-     "source": "wired",
-     "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-     "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-     "date": "2026-12-24",
-     "image": "",
-     "publishedAt": "2026-12-24T11:00:00+00:00",
-     "guid": "68d4691648c167c3d03149f2",
-     "topic": "AI & ML",
-     "brief": {
-      "paragraphs": [
-       "About 70 people gathered at a community center in Oakland, California, on a hot Sunday evening in August to read passages from Pope Leo XIV's encyclical. Attendees listened to the text for 57 minutes before some hosted a dance party afterward. Tech leaders in Silicon Valley have previously published their own lengthy documents regarding artificial intelligence and societal values.",
-       "Pope Leo XIV warned that AI systems could reduce humans to mere cogs within a system driven toward ever greater efficiency. Meghan Sullivan noted that loneliness and grief are problems that cannot be fixed by software or purchased solutions."
-      ],
-      "takeaways": [
-       "Some prominent figures like Peter Thiel criticized the Pope for allegedly serving as a useful idiot for the Communist Party of China."
-      ]
-     }
-    },
-    {
-     "id": "455ebc89b98f53834c454400",
-     "source": "mit",
-     "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
-     "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
-     "date": "2026-12-23",
-     "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-eecs-Sam-Madden.jpg?itok=sY95ZHFc",
-     "publishedAt": "2026-12-23T14:40:00+00:00",
-     "guid": "e1159301dd1cbb493d92b76b",
-     "topic": "Software engineering",
-     "brief": {
-      "paragraphs": [
-       "Samuel R. Madden was named head of MIT's Electrical Engineering and Computer Science department effective January 16, 2027. Dan Huttenlocher stated that Madden is exceptionally well suited to lead the department due to his combined academic and industry experience.",
-       "The department faces challenges in adapting its curriculum for artificial intelligence while maintaining high standards in database systems research. Madden previously served as faculty head of computer science within the department since 2024 before this new appointment.",
-       "He co-directs the MIT Data Systems Group and studies database analytics ranging from cloud environments to modern server architectures. His team investigates applying AI to optimize data systems performance and engineer software capable of processing large-scale information."
-      ],
-      "takeaways": [
-       "Madden has led departmental faculty searches and worked on adapting the computer science curriculum for artificial intelligence integration.",
-       "Paula T. Hammond noted his strong record of mentorship and ability to convene critical stakeholders across the department."
-      ]
-     }
-    },
-    {
-     "id": "2951939902fb299b0a335b7a",
-     "source": "wired",
-     "title": "The Waymo Wars Are Just Beginning",
-     "url": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
-     "date": "2026-12-23",
-     "image": "",
-     "publishedAt": "2026-12-23T11:00:00+00:00",
-     "guid": "27f28c17aa84b5b4fc2a09c7",
-     "topic": "Robotics",
-     "brief": {
-      "paragraphs": [
-       "City councilmembers voted three for and three against a bill that would have legalized robotaxi service in Washington, DC. Lawmakers gathered in November to debate legislation regarding the future of autonomous vehicles on city streets. Tech companies spent several years and tens of thousands of dollars on lobbying fees before appearing at hearings to make their cases."
-      ],
-      "takeaways": [
-       "Uber opposed the bill arguing driverless cars should be deployed on hybrid networks that support human drivers alongside robot ones."
-      ]
-     }
-    },
-    {
-     "id": "940dc93ba49bcea28a175a0b",
-     "source": "bbc",
-     "title": "Why new US chip controls will be all but impossible to enforce",
-     "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
-     "date": "2026-12-23",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
-     "publishedAt": "2026-12-23T09:57:01+00:00",
-     "guid": "e38aa95563de1b6b5515ecfa",
-     "topic": "Hardware",
-     "brief": {
-      "paragraphs": [
-       "Countries including Malaysia and Singapore warn that enforcing US restrictions on powerful AI chip sales to China will likely fail. Malaysia's government pledged cooperation with the United States while fearing diplomatic backlash from President Donald Trump.",
-       "Foreign investment in Malaysia rose by 40% as American and Chinese firms built data centers near Singapore. Countries outside the US are restricted from renting high-level processing gear to Chinese companies starting mid-February.",
-       "Nvidia chips are shipped as pre-assembled server racks weighing like cars with chips hidden under cooling devices or cables. Customs officers have seized advanced AI chips twice in recent months by mislabeling them as spare parts."
-      ],
-      "takeaways": [
-       "A loophole allowing foreign data centers to rent computational power to Chinese firms remains open despite chip sales bans."
-      ]
-     }
-    },
-    {
      "id": "5971a3411ffd0197dc17deeb",
      "source": "usm",
      "title": "Gulf Blue® Navigator Selects Six Companies for 2027 Cohort",
@@ -282,27 +265,6 @@
       "takeaways": [
        "Using locally reported flood sites changed which features of the landscape best predicted risk.",
        "Four of the six most extreme overlapping events coincided with named tropical storms."
-      ]
-     }
-    },
-    {
-     "id": "0eb233c4f6143c84dee1561c",
-     "source": "msstate",
-     "title": "MSU’s Li receives national fellowship to build AI system for assessing aging offshore Gulf infrastructure",
-     "url": "https://www.msstate.edu/newsroom/article/2026/12/msus-li-receives-national-fellowship-build-ai-system-assessing-aging",
-     "date": "2026-12-15",
-     "image": "https://www.msstate.edu/sites/www.msstate.edu/files/styles/msstatedrupal_large/public/2026-12/Gang%20Li_FEATURED.jpg?itok=Gueb2Y5o",
-     "publishedAt": "2026-12-15T16:11:46+00:00",
-     "topic": "AI & ML",
-     "brief": {
-      "paragraphs": [
-       "Mississippi State mechanical engineering professor Gang Li has received a fellowship to study a difficult decision for offshore operators. When an aging platform becomes unsafe, taking it apart can also put workers and the surrounding water at risk.",
-       "Li plans to build an AI system that pulls together maintenance records, readings from sensors and information about the surrounding environment. The system would estimate the condition of parts that lack sensors. Different AI assistants would examine problems such as corrosion and fatigue in the metal, then recommend a way to retire the platform.",
-       "Over the two-year project, Li plans to compare removal strategies using a virtual platform. He will also test the prototype against the histories of real structures and develop reports that let regulators trace recommendations back to the evidence. The American Bureau of Shipping is a partner on the project."
-      ],
-      "takeaways": [
-       "Li is one of seven fellows in the Gulf Research Program’s energy track for 2026–2028.",
-       "A federal study published in 2025 counted roughly 1,700 platforms in Gulf waters in 2022."
       ]
      }
     },
