@@ -5,7 +5,7 @@
    "day": "2026-12-25",
    "policy": 2,
    "reader": 1,
-   "builtAt": "2026-12-25T18:39:22+00:00",
+   "builtAt": "2026-12-25T19:50:56+00:00",
    "releaseAt": "2026-12-25T12:00:00+00:00",
    "checked": {
     "usm": "2026-12-25",
@@ -45,7 +45,6 @@
     "python",
     "quanta",
     "rust",
-    "stennis",
     "tc",
     "tr",
     "usm",
