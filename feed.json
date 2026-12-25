@@ -5,7 +5,7 @@
    "day": "2026-12-25",
    "policy": 2,
    "reader": 1,
-   "builtAt": "2026-12-25T17:41:15+00:00",
+   "builtAt": "2026-12-25T17:54:52+00:00",
    "releaseAt": "2026-12-25T12:00:00+00:00",
    "checked": {
     "usm": "2026-12-25",
@@ -30,6 +30,7 @@
     "its",
     "linux",
     "mc",
+    "mda",
     "meta",
     "mit",
     "msresearch",
@@ -52,6 +53,27 @@
     "wired"
    ],
    "stories": [
+    {
+     "id": "2eaa5b52ebe66af97213bb0c",
+     "source": "bbc",
+     "title": "China warns of global economic chaos over US chip law",
+     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+     "date": "2026-12-25",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+     "publishedAt": "2026-12-25T12:50:42+00:00",
+     "guid": "68d22f982869d714d134f5af",
+     "topic": "Hardware",
+     "brief": {
+      "paragraphs": [
+       "President Trump signed US legislation restricting advanced chip exports to China after Congress passed it earlier in the week. The Chinese Commerce Ministry stated that implementing these controls would cause massive disruption and chaos in international supply chains.",
+       "Global trade relies heavily on rare earth materials, which Beijing controls with approximately 90% of refining capacity worldwide.",
+       "The new law requires tighter licensing conditions and mandates tracking the locations of chip exports and equipment."
+      ],
+      "takeaways": [
+       "Tech analyst Dan Ives suggested that in a worst case scenario, 15%-20% of Nvidia's chip sales could be affected."
+      ]
+     }
+    },
     {
      "id": "2a8683ef13811b6f4aea6131",
      "source": "wired",
