@@ -2,14 +2,9 @@ name: FindPYN morning edition
 on:
   workflow_dispatch:
   schedule:
-    - cron: '9 5 * * *'
-      timezone: America/Chicago
-    - cron: '37 5 * * *'
-      timezone: America/Chicago
-    - cron: '7,39 6 * * *'
-      timezone: America/Chicago
-    - cron: '17 8 * * *'
-      timezone: America/Chicago
+    # Repeated UTC checks avoid relying on a single local-time schedule.
+    # The publisher handles America/Chicago and the 6 AM release year-round.
+    - cron: '23 * * * *'
   push:
     branches: [main]
     paths:
@@ -45,7 +40,9 @@ jobs:
       - name: Collect, verify and validate
         env:
           EVENT: ${{ github.event_name }}
+          TRIGGER: ${{ github.event.schedule }}
         run: |
+          echo "Event: $EVENT ($TRIGGER). Starting at $(TZ=America/Chicago date -Is)"
           if [ "$EVENT" = schedule ]; then
             python news.py --prepare --backup
           else
