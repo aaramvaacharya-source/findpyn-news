@@ -6,47 +6,53 @@ This independent, noncommercial student project publishes short, attributed news
 
 ## Daily operation
 
-GitHub Actions uses the standard public Ubuntu runner on the default branch, main. The first preparation is scheduled for 5:09 AM in America/Chicago. Recovery checks run at 5:37, 6:07, 6:39 and 8:17 AM. A complete edition skips recollection. The first successful check after release removes the prior edition from the delivery file. Pushes that change the publisher and manual dispatches rebuild the edition. A pre-6 AM run keeps the previous eligible edition available.
+FindPYN releases the morning edition at **6 AM in America/Chicago**. On main, GitHub Actions requests a collection at minute 23 of every UTC hour. Overnight runs prepare today's edition and retain yesterday's eligible cards until the release. The website applies the release time locally, including on daylight saving transitions. Further collections can add new articles throughout the day. If healthy runs arrive within 35 minutes of each other, the later one skips duplicate work. Manual runs and publisher changes always refresh the feed.
 
-The JSON file may contain tomorrow's prepared headlines before the cutoff. These are public source links. FindPYN displays the latest eligible edition at 6 AM Mississippi time. This is a display rule, not a confidentiality control. Visitors' device clocks, sleeping browser tabs, network failures, upstream caches and late or dropped scheduled runs can delay changes. No visitor, open browser or Firebase deployment is required to collect the next edition.
+The previous file stays available if collection or validation fails. Git publishes the feed and its history together. A scheduled event can arrive late or be dropped, so there are several opportunities before breakfast. No scheduler can promise a new article from every publisher. A reader's device clock, connection and browser cache can affect when the page changes.
+
+In each edition, `day` and `releaseAt` describe the release. `builtAt` is when the current set of recent cards was collected. `lastCheckedAt` also records successful rechecks with no visible changes. Original source dates never change to fill a new edition. Open the run summary to see `recent_world`, `recent_usm`, `recent_mississippi`, `new_ids` and `regional_highlights`. The published totals include older regional coverage.
 
 ## Reading on FindPYN
 
-Story cards on the homepage and in each news section open a reader on the current page. Readers can close it to return to the same place. Each item contains the publisher, date, headline, available image link, short paragraphs and key takeaways. **Read original article** is an optional external link. The publisher remains the source of record.
+The current site shows attributed, dated headlines that open the original publisher. Each story must pass the source and editorial checks, including duplicates. No morning job waits on a model. Previously validated briefs stay attached to matching articles. The publisher can add optional summaries in scheduled runs starting during the 10 AM, 4 PM and 9 PM Central hours with a separate three-minute budget. The feed sets `reader` to 1 only if every story has a validated brief. Clients must handle individual stories without a brief by linking to the original. A missing brief does not make the collection incomplete.
 
-New editions require a validated brief for each story. The launch edition includes individually reviewed summaries. Subsequent summaries are generated automatically. They can contain errors, miss context or lag corrections. They aim for 150–250 words including takeaways and can run shorter for limited reporting or if details fail checks. Staged stories and their summaries are public in the feed before the website's display time.
-
-When a code push finds every brief already cached, the workflow tests generation on a verified story without replacing the reviewed text. The publisher reads a bounded portion of a verified public article in memory. After duplicate and expiration checks it reuses an existing brief for the same story, date and headline. For new stories it downloads the pinned [Qwen3.5-4B GGUF](https://huggingface.co/unsloth/Qwen3.5-4B-GGUF) and [llama.cpp CPU runtime](https://github.com/ggml-org/llama.cpp/releases/tag/b13597) into a temporary directory on the standard Ubuntu runner. Both downloads must pass SHA-256 checks. The model runs offline on the runner. Article text, the runtime and model weights stay out of Git. No hosted inference API or paid plan is used.
-
-The updater rejects unsafe text, checks numeric details against the source and filters repeated or copied passages. These are automated checks and cannot guarantee accuracy. When a brief fails checks, has insufficient source text or cannot be generated within the job budget, the story is deferred for a later attempt. If no verified stories with briefs remain, the last published file stays intact. Missing briefs are counted in the run log. An incomplete run triggers the existing recovery schedule. If downloads fail repeatedly, check the pinned upstream artifacts and their checksums.
+For summaries only, the publisher reads a bounded part of a verified public article in memory. It downloads the pinned [Qwen3.5-4B GGUF](https://huggingface.co/unsloth/Qwen3.5-4B-GGUF) and [llama.cpp CPU runtime](https://github.com/ggml-org/llama.cpp/releases/tag/b13597) into a temporary directory on the Ubuntu runner. Both downloads must pass SHA-256 checks. The model runs offline. Article bodies, runtime and model weights stay out of Git. Generated summaries can contain errors. Check the original source for corrections.
 
 To correct a summary, update its brief in feed.json on main, including its paragraphs and takeaways. Keep its identity, headline and dates intact. For withdrawal use blocked.json as described below.
 
 ## Editorial policy
 
-| Section | Maximum | Expiration |
-| --- | ---: | --- |
-| USM | 15 | 45 Central calendar days |
-| Mississippi | 20 | 10 Central calendar days |
-| World | 30 | 48 hours from the publication instant |
+| Section | Total limit | Recent stories | Earlier coverage |
+| --- | ---: | --- | --- |
+| USM | 15 | Days 1–45 | Days 46–180 |
+| Mississippi | 20 | Days 1–10 | Days 11–90 |
+| World | 30 | 48 hours from publication | None |
+
+Each edition keeps timely headlines under `stories` and older local work under `highlights`. Old clients can continue to read the first list. A site with the regional update installed shows both lists, separated by an **Earlier coverage** heading. The homepage uses only recent stories. A section can show fewer than the limit when there are fewer eligible reports.
+
+To keep regional reporting available after temporary omissions, a reverified local item may return only with the same URL fingerprint, publication date, normalized headline terms and any stored feed identifier. Separate reports of the same event still compete for a single spot. Blocked links and expired records stay out. Updates preserve dates when moving stories into earlier coverage.
+
+The World selection first spreads coverage across publishers, topics and companies. If fewer than 20 slots are filled, the collector can add other distinct verified reports, up to seven per publication and five per named company. The 48-hour cutoff and duplicate checks apply to both passes.
+
+The USM collector scans nine pages of releases and selected topic indexes. Research presentations and relevant educational programs are considered if the body mentions computing. The Aquila check looks farther into the abstract for specific machine learning methods. Mississippi Today supplies original reporting through its own RSS channels. For full-text items, the collector checks the byline, URL date, GUID, location, computing relevance and article length, then applies the editorial checks to that text in memory. A teaser alone cannot pass this check. A 404 or 410 during a later check removes an item. A crawler-only 403 on an item published through the full RSS channel does not establish that it was withdrawn.
 
 For campus and state news the publication day counts as day one. A date without a time uses the start of that day in Mississippi. World articles require an explicit timezone. The edition date, the collection timestamp, the release gate and the original publication timestamps have distinct meanings. The Aquila feed identifies a USM research deposit. Its date is the public posting date, not the degree award date. Company accounts are labeled on the site. No click tracking or popularity claims are involved.
 
-The [source registry](sources.json) lists every approved entry point, article path and eligible image host. Sources use RSS, Atom or structured public indexes. Each request checks HTTPS, host restrictions, publisher crawler rules and redirects. Sources can decline requests. The collector checks the page heading, date, location and computing context. It drops flagged uncertain secondary reports rather than treating repeated headlines as independent evidence. It can still miss misleading statements or reject legitimate stories. It does not independently fact-check each claim. Linked publisher images can disappear, leaving the same cards with just text. Follow the links to review the original context.
+The [source registry](sources.json) lists every approved entry point, article path and eligible image host. Sources use RSS, Atom or structured public indexes. Each request checks HTTPS, host restrictions, publisher crawler rules and redirects. Sources can decline requests. For page-based sources the collector checks the page heading, date, location and computing context. It drops flagged sensitive secondary reports that lack primary confirmation. It can still miss misleading statements or reject legitimate stories. It does not independently fact-check each claim.  Follow the links to review the original context.
 
 The publisher groups canonical URLs, feed IDs, similar headlines, versioned announcements and selected advisory identifiers. It favors original publishers within a collection and allows distinct developments. History retains fingerprints for 365 days independent of visible expiration. Older Git revisions remain public. The publisher preserves the original publication date of retained stories. Full collection failure leaves the last commit intact. Old links still expire on the site.
 
 ## Check, refresh or correct an edition
 
 1. Open **Actions → FindPYN morning edition**. Inspect the most recent run, its event type, step summary and collection logs. A schedule entry is different from a manual run.
-2. To run again, choose **Run workflow → main → Run workflow**. Wait for a green result. Verify the newest day, builtAt, checked and stories in [feed.json](feed.json). A successful recovery check can skip an already healthy edition.
+2. To run again, choose **Run workflow → main → Run workflow**. Wait for a green result. Verify the newest day, builtAt, checked, stories and highlights in [feed.json](feed.json). Scheduled runs can skip a healthy edition checked in the past 35 minutes.
 3. If a story needs removing, add its exact canonical URL to [blocked.json](blocked.json) and commit to main. Keep existing entries. Do not erase history. Verify the next successful feed. If adding a publisher, update the identical website allowlist in the same release.
 4. Check **Settings → Actions** and any rules on main if a push fails. The job needs contents write permission for the built-in token. No Firebase secrets are needed. Only feed.json and history.json are staged for automatic commits. Do not force-push.
 5. Inspect failed-run alerts in GitHub notifications. Scheduled failures go to the last schedule editor according to their notification preferences. If Actions has been disabled after 60 days without repository activity, open the workflow and select **Enable workflow**, then dispatch a manual run. A disabled workflow cannot monitor itself. Review the last run periodically, especially after an extended outage. No artificial activity is generated.
 
 ## Local verification
 
-For a full collection allow at least 4 GB of temporary disk space for model assets and a working curl installation. Offline tests need no model downloads. On Python 3.12 on Linux x86-64 use a virtual environment and run the following from this folder. The pinned hashes correspond to the CI wheels.
+Only optional summary generation needs curl and 4 GB of temporary space. Offline tests need no model downloads. On Python 3.12 on Linux x86-64 use a virtual environment and run the following from this folder. The pinned hashes correspond to the CI wheels.
  
 ```sh
 python -m pip install --only-binary=:all: --require-hashes -r requirements.txt

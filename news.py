@@ -34,7 +34,10 @@ from protego import Protego
 ROOT = Path(__file__).resolve().parent
 CENTRAL = ZoneInfo("America/Chicago")
 SOURCES = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
-KEEP = {"usm": 45, "mississippi": 10, "world": 2}
+# The original website rejects an entire update if any story is past
+# its short window. Put older regional coverage in a separate, optional list.
+RECENT = {"usm": 45, "mississippi": 10, "world": 2}
+KEEP = {"usm": 180, "mississippi": 90, "world": 2}
 LIMIT = {"usm": 15, "mississippi": 20, "world": 30}
 HISTORY_DAYS = 365
 UA = "FindPYNNews/2.0 (+https://findpyn.web.app/)"
@@ -279,7 +282,7 @@ def instant(when):
     return datetime.combine(when, datetime.min.time(), tzinfo=CENTRAL).astimezone(timezone.utc)
 
 
-def live(row, section, when):
+def live(row, section, when, windows=KEEP):
     try:
         d = date.fromisoformat(row["date"])
         ts = parse_time(row.get("publishedAt")) or instant(d)
@@ -287,12 +290,27 @@ def live(row, section, when):
         if ts.astimezone(CENTRAL).date() != d or ts > now:
             return False
         return (
-            now < min(ts + timedelta(days=KEEP[section]), instant(d + timedelta(days=KEEP[section])))
+            now < min(ts + timedelta(days=windows[section]), instant(d + timedelta(days=windows[section])))
             if section != "world"
             else now - ts < timedelta(hours=48)
         )
     except (KeyError, ValueError, TypeError, OverflowError):
         return False
+
+
+def all_stories(edition):
+    return edition.get("stories", []) + edition.get("highlights", [])
+
+
+def split_coverage(rows, when):
+    recent, highlights = [], []
+    for row in rows:
+        section = SOURCES[row["source"]]["section"]
+        if live(row, section, when, RECENT):
+            recent.append(row)
+        elif section != "world" and live(row, section, when):
+            highlights.append(row)
+    return {"stories": recent, "highlights": highlights}
 
 
 def release_day(now, prepare=False):
@@ -347,7 +365,7 @@ def read_xml(key, body):
         urls = item.xpath(
             './*[local-name()="content" or local-name()="thumbnail" or local-name()="enclosure"]/@url'
         )
-        yield candidate(
+        row = candidate(
             key,
             flat(item.findtext("title")),
             item.findtext("link"),
@@ -356,6 +374,14 @@ def read_xml(key, body):
             item.findtext("description"),
             item.findtext("guid"),
         )
+        if key == "mstoday":
+            # This publisher supplies full reporting in its own RSS. Never use
+            # a teaser alone and never pass publisher markup to the website.
+            raw = item.findtext("{http://purl.org/rss/1.0/modules/content/}encoded", "")
+            author = item.findtext("{http://purl.org/dc/elements/1.1/}creator", "")
+            if norm(author) and 400 <= len(raw) <= 200000:
+                row["_report"] = raw
+        yield row
 
 
 def first(root, path):
@@ -443,7 +469,7 @@ def read_feed(pair):
 TOPICS = [
     (
         "Cybersecurity",
-        r"cyber(?:security|attacks?|crime|defen[sc]e|threats?|[ -](?:attacks?|defen[sc]e|security|threats?|resilience))|information security|digital forensics|malware|ransomware|security (?:flaw|update|incident|patch|advisory|research|breach)|vulnerabilit(?:y|ies)|data breach|hacker[s]?|cryptography|encryption|spyware|phishing|skimming attacks|zero.day|deepfakes?|privacy framework|code scanning|privacy.preserving",
+        r"cyber(?:security| initiative|attacks?|crime|defen[sc]e|threats?|[ -](?:attacks?|defen[sc]e|security|threats?|resilience))|information security|digital forensics|malware|ransomware|security (?:flaw|update|incident|patch|advisory|research|breach)|vulnerabilit(?:y|ies)|data breach|hacker[s]?|cryptography|encryption|spyware|phishing|skimming attacks|zero.day|deepfakes?|cyber[ -]attacks?|passkeys?|two.factor authentication|digital surveillance|end.to.end encryption|security keys?|biometric authentication|online privacy|facial recognition (?:technology|software|system|algorithm)s?|privacy framework|code scanning|privacy.preserving",
     ),
     (
         "Robotics",
@@ -451,19 +477,19 @@ TOPICS = [
     ),
     (
         "Hardware",
-        r"chip(?:s|set|maker[s]?)?|asic|graphics cards?|nvidia|microprocessor[s]?|microchip[s]?|semiconductor[s]?|silicon photonics|gpu[s]?|cpu[s]?|processor[s]?|computer architecture|microcontroller[s]?|embedded systems?|memory.chips?|quantum (?:comput\w*|sensor\w*|processor\w*|information)|qubits?|accelerator chips?",
+        r"chip(?:s|set|maker[s]?)?|asic|graphics cards?|nvidia|microprocessor[s]?|microchip[s]?|semiconductor[s]?|silicon photonics|gpu[s]?|cpu[s]?|processor[s]?|computer architecture|microcontroller[s]?|embedded systems?|memory.chips?|quantum (?:comput\w*|sensor\w*|processor\w*|information)|qubits?|accelerator chips?|smart glasses|wearable computers?|folding phones?|oled displays?|graphics processors?|laptops?|solid.state drives?|computer memory|ram prices|dram|gaming pcs?|motherboards?|server farms?",
     ),
     (
         "Software engineering",
-        r"software (?:engineering|engineers?|development|developers?|updates?|systems?)|coding agent[s]?|open.source|developer tools?|programming|debugging|codeql|coding|comput(?:er|ing) sciences?|computer engineering|hackathon|hatchathon|github|copilot|linux|javascript|python|kubernetes|software|risc-v|android|macos|windows 1[01]|ios [12]\d|operating systems?|rust compiler|api[s]?|compiler[s]?|cse|csce|devops|web development|\.net framework",
+        r"software (?:engineering|engineers?|development|developers?|updates?|systems?)|coding agent[s]?|open.source|developer tools?|programming|debugging|codeql|coding|comput(?:er|ing) sciences?|computer engineering|hackathon|hatchathon|github|copilot|linux|javascript|python|kubernetes|software|risc-v|android|macos|windows 1[01]|ios [12]\d|operating systems?|rust compiler|api[s]?|compiler[s]?|cse|csce|devops|web development|web browsers?|webassembly|typescript|ai coding|software supply chain|app stores?|messaging apps?|cloud services?|open standards?|app development|code editors?|ios apps?|distributed version control|\.net framework",
     ),
     (
         "AI & ML",
-        r"ai|claude|a\.i\.|artificial intelligence|deep learning|machine learning|chatgpt|openai|anthropic|chatbots?|gpt[- ]?\d+|generative models?|transformer models?|large language model[s]?|llms?|gemini|neural net\w*|computer vision|reinforcement learning|diffusion models?|foundation models?|agentic|model training|natural language processing|tensorflows?|super intelligence",
+        r"ai|claude|a\.i\.|artificial intelligence|deep learning|machine learning|finbert|xgboost|lstm|random forests?|sentiment analysis|chatgpt|openai|anthropic|chatbots?|gpt[- ]?\d+|generative models?|transformer models?|large language model[s]?|llms?|gemini|neural net\w*|computer vision|reinforcement learning|diffusion models?|foundation models?|agentic|model training|voice cloning|synthetic media|language models?|ai agents?|deepfake detection|natural language processing|tensorflows?|super intelligence",
     ),
     (
         "Data & systems",
-        r"computer science research|distributed computing|rate limiting|networking protocols?|bgp|coreweave|block storage|internet routing|human.computer interaction|computer scientists?|cyber innovation|data (?:scien\w*|analytics|cent(?:er|re)s?|privacy|security|storage|infrastructure|sharing|processing|engineering|protection)|database[s]?|high.performance comput\w*|advanced analytics|cloud[ -](?:comput\w*|based|infrastructure|platform|services?)|edge (?:processing|computing)|supercomput\w*|algorithms?|computer networks?|computer systems?|internet infrastructure|distributed systems?|network (?:design|protocols?|infrastructure)|digital (?:government|identity)|broadband|wi.fi|5g|6g|internet of things|bioinformatics|informatics|computational (?:biology|science)|virtual reality|augmented reality|game development",
+        r"computer science research|distributed computing|rate limiting|networking protocols?|bgp|coreweave|block storage|internet routing|human.computer interaction|computer scientists?|cyber innovation|computing infrastructure|advanced computing|data (?:scien\w*|analytics|cent(?:er|re)s?|privacy|security|storage|infrastructure|sharing|processing|engineering|protection)|database[s]?|high.performance comput\w*|advanced analytics|cloud[ -](?:comput\w*|based|infrastructure|platform|services?)|edge (?:processing|computing)|supercomput\w*|algorithms?|computer networks?|computer systems?|internet infrastructure|distributed systems?|network (?:design|protocols?|infrastructure)|digital (?:government|identity)|broadband|wi.fi|5g|6g|internet of things|bioinformatics|informatics|computational (?:biology|science)|virtual reality|augmented reality|mixed reality|game development|computer graphics|data mining|data visualization|spatial computing|geospatial analytics|internet access|network security|wireless networks?|satellite internet|fiber.optic networks?|computational modeling|image processing|quantum networks?|computer simulation|computational models?|digital twins?",
     ),
 ]
 TOPICS = [(name, re.compile(r"\b(?:" + pattern + r")\b", re.I)) for name, pattern in TOPICS]
@@ -487,7 +513,7 @@ def blocked(r):
 
 def excluded(t):
     if re.search(
-        r"^I (?:saw|let|used|asked|tried)|(?:^| )roasts |screen-free digital camera|skills .* use every day|gift ideas|shopping|picks for|should you buy|how we use|astrology apps|dating apps|SNL|in the film|own existence|movie|entertainment|AI employee leaves|why people hate|AI reckoning|you.ll need to use Alexa|blind spots|just might",
+        r"^I (?:saw|let|used|asked|tried)|(?:^| )roasts |screen-free digital camera|skills .* use every day|gift ideas|shopping|buying a new|buyers? guide|picks for|should you buy|how we use|astrology apps|dating apps|SNL|in the film|own existence|movie|entertainment|AI employee leaves|why people hate|AI reckoning|you.ll need to use Alexa|blind spots|just might",
         t,
         re.I,
     ):
@@ -517,12 +543,12 @@ def initial(row, day):
             return False
     if excluded(t):
         return False
-    if topic(t) or topic(row["desc"][:250]):
+    if topic(t) or topic(row["desc"][:500 if key == "aquila" else 250]):
         return True
     if key == "usm":
         return bool(
             re.search(
-                r"Gulf Blue|Research Day|Innovation|Computing|Research Showcase|Technology|Robo|Cyber|Analytics|Hatchathon|marine autonomy",
+                r"Gulf Blue|Research Day|Innovation|Computing|Research Showcase|Showcase Research|Three Minute Thesis|3MT|Coursera|Technology|Robo|Cyber|Analytics|Hatchathon|marine autonomy",
                 t,
                 re.I,
             )
@@ -690,6 +716,33 @@ class Checks(set):
         self.temporary = set()
 
 
+def verify_report(r, when):
+    """Verify an original Mississippi Today article supplied directly via RSS."""
+    key, url = r["source"], r["url"]
+    if key != "mstoday" or not r.get("_report") or not r.get("guid"):
+        return None
+    if not initial(r, when) or article_url(key, url) != url or not r.get("publishedAt"):
+        return None
+    path = urlsplit(url).path
+    if not re.fullmatch("/" + r["date"].replace("-", "/") + r"/[a-z0-9-]+/", path):
+        return None
+    title = r["title"]
+    if len(title) > 195 or CONTROL.search(title) or INJECTION.search(title):
+        return None
+    doc = html.fromstring("<article>" + r["_report"] + "</article>")
+    body = prose(doc, key)
+    if len(body.split()) < 120 or not geo(key, "", body) or PROMO.search(body[:550]):
+        return None
+    category = topic(title) or topic(body[:500])
+    if not category or not topic(body[:1500]) or RISK.search(title + " " + body[:150]):
+        return None
+    pic = image_url(key, r.get("picture", ""), url)
+    row = dict(id=identity(url), source=key, title=title, url=url, date=r["date"],
+               publishedAt=r["publishedAt"], guid=r["guid"], topic=category,
+               image=good_pic(key, [pic]) if pic else "", _prose=body, fullFeed=True)
+    return None if blocked(row) else row
+
+
 def verify(r, day, withdrawn=None):
     """Verify both the index and the destination. Fail closed on ambiguous identity."""
     key = r["source"]
@@ -699,6 +752,8 @@ def verify(r, day, withdrawn=None):
     try:
         if url != article_url(key, url) or url in BLOCKED:
             return None
+        if key == "mstoday" and r.get("_report"):
+            return verify_report(r, day)
         content, resolved = fetch(key, url)
         url = article_url(key, resolved)
         if not url or url in BLOCKED:
@@ -826,10 +881,18 @@ def verify(r, day, withdrawn=None):
         if not geo(key, title, lead):
             return None
         category = topic(title) or topic(desc[:280]) or topic(text[:500])
+        if key == "aquila":
+            category = category or topic(desc[:1400]) or topic(text[:1400])
+            if category == "Data & systems" and re.search(r"\bvirtual reality\b", text, re.I):
+                category = "Virtual reality"
         if key == "usm":
+            # Campus announcements also use programming for events and outreach.
+            text = re.sub(r"(?<!computer )(?<!software )\bprogramming\b(?! (?:languages?|tools?|skills?|courses?|competitions?|interfaces?))", "", text, flags=re.I)
             if not topic(text):
                 return None
             category = category or topic(text)
+            if category == "Data & systems" and re.search(r"\bvirtual reality\b", text, re.I):
+                category = "Virtual reality"
         if not category:
             category = {
                 "rust": "Software engineering",
@@ -1020,8 +1083,9 @@ def merge(day, old, items, history, stats=None):
     known = {r["id"]: r for r in old}
     latest = {r["id"] for r in items}
     pool = [r for r in items] + [r for r in old if r["id"] not in latest]
-    # Only already-visible stories are eligible to retain their position. A new URL
-    # must beat the current report and must not revive a retired event.
+    # A temporary omission must not permanently hide a verified campus or
+    # state story. Restore only its original URL, headline and publication day.
+    # Changed dates, alternate links and previous World stories stay retired.
     unseen = [m for i, m in past.items() if i not in known]
     chosen = []
     for row in sorted(pool, key=lambda r: (authority(r), r["id"] in known, rank(r)), reverse=True):
@@ -1033,7 +1097,15 @@ def merge(day, old, items, history, stats=None):
             stats["expired_or_invalid"] += 1
             continue
         fp = mark(row)
-        if (row["id"] not in known and any(duplicate(fp, m) for m in unseen)) or any(
+        record = past.get(row["id"])
+        restored = (
+            record and SOURCES[row["source"]]["section"] != "world"
+            and record["date"] == row["date"] and record["words"] == fp["words"]
+            and (not record.get("guid") or record["guid"] == fp["guid"])
+        )
+        if (row["id"] not in known and any(
+            duplicate(fp, m) and not (restored and m["id"] == row["id"]) for m in unseen
+        )) or any(
             duplicate(fp, m) for _, m in chosen
         ):
             stats["duplicates"] += 1
@@ -1042,6 +1114,8 @@ def merge(day, old, items, history, stats=None):
     amounts, per_source, topics, companies = Counter(), Counter(), Counter(), Counter()
     rows = []
     images = set()
+
+    overflow = []
 
     def ai_report(r):
         return r["topic"] == "AI & ML" or bool(
@@ -1080,7 +1154,10 @@ def merge(day, old, items, history, stats=None):
                 and companies[company] >= 3
             )
         ):
-            stats["diversity_or_capacity"] += 1
+            if sec == "world" and amounts[sec] < LIMIT[sec]:
+                overflow.append((row, fp, company))
+            else:
+                stats["diversity_or_capacity"] += 1
             continue
         if row["image"] in images or "HO_previewImage1" in row["image"]:
             row = {**row, "image": ""}
@@ -1093,6 +1170,25 @@ def merge(day, old, items, history, stats=None):
         prev = past.get(row["id"], {})
         fp["firstSeen"] = prev.get("firstSeen", today.isoformat())
         past[row["id"]] = fp
+    # Keep the diverse first pass. On a quiet day fill remaining space with
+    # distinct, verified reports before giving up slots to the soft caps.
+    for row, fp, company in overflow:
+        key = row["source"]
+        if (amounts["world"] >= 20 or per_source[key] >= 7
+                or (company and companies[company] >= 5)):
+            stats["diversity_or_capacity"] += 1
+            continue
+        if row["image"] in images or "HO_previewImage1" in row["image"]:
+            row = {**row, "image": ""}
+        rows.append(row)
+        images.add(row["image"])
+        amounts["world"] += 1
+        per_source[key] += 1
+        companies[company] += 1
+        fp["firstSeen"] = past.get(row["id"], {}).get("firstSeen", today.isoformat())
+        past[row["id"]] = fp
+        stats["additional_world"] += 1
+    rows.sort(key=rank, reverse=True)
     return rows, list(past.values())
 
 
@@ -1117,6 +1213,10 @@ def retired(row):
         ):
             return True
     except HTTPError as e:
+        # A crawler restriction on the article URL does not retract an
+        # item supplied through the publisher's own full-text RSS channel.
+        if row.get("fullFeed") and row["source"] == "mstoday" and e.code == 403:
+            return False
         return e.code in (401, 403, 404, 410)
     except (PermissionError, ValueError):
         return True
@@ -1438,7 +1538,7 @@ def make_brief(result, title, body):
     return b if valid_brief(b) and len(" ".join(b["paragraphs"]).split()) >= 30 else None
 
 
-def add_briefs(rows, previous, materials, metrics, deadline):
+def add_briefs(rows, previous, materials, metrics, deadline, generate=True):
     prior = {r["id"]: r for r in previous}
     pending = []
     for r in rows:
@@ -1454,12 +1554,8 @@ def add_briefs(rows, previous, materials, metrics, deadline):
             metrics["reused_briefs"] += 1
         elif len(materials.get(r["id"], "").split()) >= 45:
             pending.append(r)
-    # Check the full model path after changes to the updater even when all of
-    # today's briefs have been reviewed. A check never replaces an existing brief.
-    probe = not pending and os.getenv("EVENT") == "push" and os.getenv("GITHUB_ACTIONS") == "true"
-    if probe:
-        pending = [dict(r) for r in rows if len(materials.get(r["id"], "").split()) >= 160][:2]
-    if pending:
+    # A summary is optional. Never wait for the model during morning collection.
+    if pending and generate:
         with tempfile.TemporaryDirectory(prefix="findpyn-") as tmp:
             work = Path(tmp).resolve()
             try:
@@ -1474,9 +1570,6 @@ def add_briefs(rows, previous, materials, metrics, deadline):
                         result = run_model(work, r["title"], body, remaining)
                         brief = make_brief(result, r["title"], body)
                         if brief:
-                            if probe:
-                                metrics["model_check_passed"] += 1
-                                break
                             r["brief"] = brief
                             metrics["generated_briefs"] += 1
                         else:
@@ -1485,13 +1578,11 @@ def add_briefs(rows, previous, materials, metrics, deadline):
                         log("Brief unavailable", r["id"], type(exc).__name__)
             except (OSError, ValueError, tarfile.TarError, subprocess.SubprocessError) as exc:
                 log("::warning::Local summary engine unavailable", type(exc).__name__)
-    if probe and pending and not metrics["model_check_passed"]:
-        raise RuntimeError(
-            "Could not validate the summary engine on this push. Published briefs retained."
-        )
-    ready = [r for r in rows if valid_brief(r.get("brief"))]
-    metrics["missing_briefs"] = len(rows) - len(ready)
-    return ready
+    for row in rows:
+        if not valid_brief(row.get("brief")):
+            row.pop("brief", None)
+            metrics["missing_briefs"] += 1
+    return rows
 
 
 def validate(data, history):
@@ -1514,12 +1605,17 @@ def validate(data, history):
     for e in data["editions"]:
         d = date.fromisoformat(e["day"])
         stamp = parse_time(e["builtAt"])
-        if not stamp or not e["stories"] or len(e["stories"]) > sum(LIMIT.values()):
+        if not stamp or not e["stories"] or len(all_stories(e)) > sum(LIMIT.values()):
             raise ValueError("bad edition")
         counts = Counter()
         seen = set()
-        for r in e["stories"]:
+        for r in all_stories(e):
             sec = SOURCES[r["source"]]["section"]
+            if r in e.get("highlights", []):
+                if sec == "world":
+                    raise ValueError("World stories cannot enter the regional archive")
+            elif not live(r, sec, stamp, RECENT):
+                raise ValueError("archive item in the current edition")
             counts[sec] += 1
             if (
                 counts[sec] > LIMIT[sec]
@@ -1550,7 +1646,7 @@ def summarize(metrics):
 def build(out, now, prepare=False, backup=False):
     # An early manual run must never replace the currently released edition
     # or discard an already staged one. All morning writes target today's gate.
-    deadline = time.monotonic() + 915
+    local_hour = now.astimezone(CENTRAL).hour
     materials = {}
     day = release_day(now, True)
     gate = datetime.combine(day, datetime.min.time(), tzinfo=CENTRAL).replace(hour=6)
@@ -1561,12 +1657,16 @@ def build(out, now, prepare=False, backup=False):
     if last and last["day"] > day.isoformat():
         raise ValueError("Refusing to move the feed backwards")
     history = read_json(out / "history.json", [])
-    if backup and last.get("day") == day.isoformat() and last.get("complete"):
+    # Delayed schedules sometimes arrive together. Debounce those only, so a
+    # successful overnight edition can still receive freshly published stories.
+    last_check = parse_time(last.get("lastCheckedAt") or last.get("builtAt"))
+    if (backup and last.get("day") == day.isoformat() and last.get("complete")
+            and last_check and timedelta(0) <= now - last_check < timedelta(minutes=35)):
         if now >= gate and len(previous) > 1:
             data = {"version": 1, "editions": [last]}
             validate(data, history)
             write_json(out / "feed.json", data)
-        log("Healthy edition already available for", day)
+        log("Recent collection already available for", day)
         return
     inputs = [(k, f) for k, v in SOURCES.items() for f in v["feeds"]]
     found = {}
@@ -1631,11 +1731,12 @@ def build(out, now, prepare=False, backup=False):
             approved.append(verified)
             if verified["id"] != identity(r["url"]):
                 withdrawn.add(identity(r["url"]))
+        attempted = {identity(item["url"]) for item in shortlist}
         older = [
             r
-            for r in last.get("stories", [])
+            for r in all_stories(last)
             if eligible(r, cutoff)
-            and r["id"] not in found
+            and r["id"] not in attempted
             and r.get("source") not in ("usmvideo", "bagley")
         ]
         for row, remove in zip(older, pool.map(retired, older)):
@@ -1648,7 +1749,7 @@ def build(out, now, prepare=False, backup=False):
         summarize(metrics)
         raise RuntimeError("All candidates failed verification. Previous feed preserved.")
     # If a new policy rejects a headline, do not retain its older copy.
-    for r in last.get("stories", []):
+    for r in all_stories(last):
         if (
             r["source"] not in SOURCES
             or SKIP.search(r["title"])
@@ -1658,21 +1759,22 @@ def build(out, now, prepare=False, backup=False):
     # A legacy seed has not passed the new checks. Only keep reverified copies.
     old = [
         r
-        for r in last.get("stories", [])
+        for r in all_stories(last)
         if r["id"] not in withdrawn
         and (
-            (last.get("policy") == 2 and (r["id"] not in found or r["id"] in withdrawn.temporary))
+            (last.get("policy") == 2 and (r["id"] not in attempted or r["id"] in withdrawn.temporary))
             or any(a["id"] == r["id"] for a in approved)
         )
     ]
     rows, updated = merge(cutoff, old, approved, history, metrics)
-    rows = add_briefs(rows, old, materials, metrics, deadline)
-    # Never mark a deferred story as previously published.
-    retain = {item["id"] for item in history} | {r["id"] for r in rows}
-    history = [item for item in updated if item["id"] in retain]
+    # Keep cached summaries and use a short, off-peak budget for new ones.
+    # Headline, publisher, topic, original URL and date are verified separately.
+    enrich = backup and local_hour in (10, 16, 21)
+    rows = add_briefs(rows, old, materials, metrics, time.monotonic() + 180, generate=enrich)
+    history = updated
     if not rows or not {r["id"] for r in rows}.intersection(a["id"] for a in approved):
         summarize(metrics)
-        raise RuntimeError("No verified eligible articles to publish. Feed retained.")
+        raise RuntimeError("No eligible articles to publish. Feed retained.")
     by_section = Counter(SOURCES[r["source"]]["section"] for r in rows)
     checked = dict(last.get("checked", {})) if last.get("policy") == 2 else {}
     good = set()
@@ -1689,34 +1791,48 @@ def build(out, now, prepare=False, backup=False):
         and len(available) >= 0.85 * len(SOURCES)
         and counts["usm"] > 0
         and counts["msstate"] > 0
-        and not metrics["missing_briefs"]
     )
     stamp = now.astimezone(timezone.utc).isoformat(timespec="seconds")
+    coverage = split_coverage(rows, cutoff)
+    if not coverage["stories"]:
+        raise RuntimeError("Only archived links available. Retaining the previous edition.")
+    # The existing site shows builtAt as Collected. Keep that time when a
+    # later check has the very same visible cards. Record the check separately.
+    def cards(items):
+        return [{k: v for k, v in row.items() if k != "brief"} for row in items]
+
+    unchanged = (last.get("day") == day.isoformat()
+                 and cards(last.get("stories", [])) == cards(coverage["stories"]))
     edition = dict(
         day=day.isoformat(),
         policy=2,
-        reader=1,
-        builtAt=stamp,
+        reader=int(not metrics["missing_briefs"]),
+        builtAt=last["builtAt"] if unchanged else stamp,
+        lastCheckedAt=stamp,
         releaseAt=gate.astimezone(timezone.utc).isoformat(),
         checked=checked,
         complete=bool(complete),
         sources=sorted(available),
-        stories=rows,
+        **coverage,
     )
     editions = [edition]
     prior = next((e for e in previous if e["day"] < day.isoformat()), None)
     if prior and now < gate:
         unblocked = [
             r
-            for r in prior["stories"]
+            for r in all_stories(prior)
             if r["id"] not in withdrawn and eligible(r, now) and r["id"] in {m["id"] for m in history}
         ]
-        if unblocked:
-            editions.append({**prior, "stories": unblocked})
+        prior_coverage = split_coverage(unblocked, now)
+        if prior_coverage["stories"]:
+            editions.append({**prior, **prior_coverage})
     data = {"version": 1, "editions": editions}
     validate(json.loads(json.dumps(data, allow_nan=False)), history)
+    metrics["regional_highlights"] = len(edition["highlights"])
+    recent_counts = Counter(SOURCES[r["source"]]["section"] for r in edition["stories"])
+    metrics.update({"recent_" + sec: recent_counts[sec] for sec in KEEP})
     metrics.update({"published_" + sec: by_section[sec] for sec in KEEP})
-    metrics["new_ids"] = len({r["id"] for r in rows} - {r["id"] for r in last.get("stories", [])})
+    metrics["new_ids"] = len({r["id"] for r in rows} - {r["id"] for r in all_stories(last)})
     metrics["images"] = sum(bool(r["image"]) for r in rows)
     summarize(metrics)
     log("Edition", day, "| effective", gate.isoformat(), "| checked", stamp)
@@ -1736,7 +1852,7 @@ def main():
     cli.add_argument(
         "--prepare", action="store_true", help="Build today in advance. The site hides it until 06:00 CT."
     )
-    cli.add_argument("--backup", action="store_true", help="Skip when today is already complete.")
+    cli.add_argument("--backup", action="store_true", help="Scheduled run. Skip closely spaced retries of a healthy collection.")
     args = cli.parse_args()
     build(args.out, datetime.now(timezone.utc), args.prepare, args.backup)
 

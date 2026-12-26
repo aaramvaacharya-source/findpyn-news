@@ -334,7 +334,8 @@ class Reliability(TestCase):
 
     def test_capacity(self):
         self.assertEqual(n.LIMIT, {"usm": 15, "mississippi": 20, "world": 30})
-        self.assertEqual(n.KEEP, {"usm": 45, "mississippi": 10, "world": 2})
+        self.assertEqual(n.KEEP, {"usm": 180, "mississippi": 90, "world": 2})
+        self.assertEqual(n.RECENT, {"usm": 45, "mississippi": 10, "world": 2})
         self.assertGreaterEqual(n.HISTORY_DAYS, 180)
 
     def test_one_source_then_recovery(self):
@@ -434,11 +435,13 @@ class Reliability(TestCase):
         with patch.object(n, "get_assets", side_effect=TimeoutError) as download:
             self.assertEqual(n.add_briefs([row.copy()], [old], inputs, stats, 1), [old])
             download.assert_not_called()
-            self.assertFalse(n.add_briefs([dict(row, title="A changed story")], [old], inputs, stats, 1))
+            changed = dict(row, title="A changed story")
+            self.assertEqual(n.add_briefs([changed], [old], inputs, stats, 1), [changed])
+            self.assertNotIn("brief", changed)
             download.assert_called_once()
         self.assertEqual(stats["missing_briefs"], 1)
 
-    def test_skip_does_not_retire(self):
+    def test_verified_headline_survives_missing_summary(self):
         first = story("first")
         other = story("next", "Southern Miss expands AI research fellowships")
         other.pop("brief")
@@ -458,8 +461,137 @@ class Reliability(TestCase):
             out = Path(td)
             result = n.build(out, datetime.fromisoformat("2026-12-21T06:00:00-06:00"))
             self.assertEqual(result["missing_briefs"], 1)
-            self.assertEqual([r["id"] for r in n.read_json(out / "history.json", [])], [first["id"]])
-            self.assertFalse(n.read_json(out / "feed.json", {})["editions"][0]["complete"])
+            self.assertEqual({r["id"] for r in n.read_json(out / "history.json", [])}, {first["id"], other["id"]})
+            edition = n.read_json(out / "feed.json", {})["editions"][0]
+            self.assertEqual(edition["reader"], 0)
+            self.assertEqual(len(edition["stories"]), 2)
+            self.assertNotIn("brief", next(r for r in edition["stories"] if r["id"] == other["id"]))
+
+    def test_regional_recovery_does_not_revive_duplicates_or_redate(self):
+        a = story()
+        _, h = n.merge(DAY, [], [a], [])
+        self.assertEqual(n.merge(DAY, [], [a], h)[0], [a])
+        for changed in [dict(a, date=DAY.isoformat()), dict(a, title="USM AI project under way"),
+                        story("another", a["title"])]:
+            self.assertFalse(n.merge(DAY, [], [changed], h)[0])
+        with patch.object(n, "BLOCKED", {a["url"]}):
+            self.assertFalse(n.merge(DAY, [], [a], h)[0])
+        b = story("global", key="mit")
+        self.assertFalse(n.merge(DAY, [], [b], [n.mark(b)])[0])
+
+    def test_older_local_coverage_is_separate(self):
+        for section, key in [("usm", "usm"), ("mississippi", "msstate")]:
+            for age, want in [(0, "stories"), (n.RECENT[section]-1, "stories"),
+                              (n.RECENT[section], "highlights"), (n.KEEP[section]-1, "highlights"),
+                              (n.KEEP[section], None), (-1, None)]:
+                r = story("a", key=key, day=(DAY-n.timedelta(days=age)).isoformat())
+                coverage = n.split_coverage([r], DAY)
+                self.assertEqual([k for k in coverage if coverage[k]], [want] if want else [])
+        r = story("global", key="mit", day="2026-12-19")
+        self.assertFalse(n.all_stories(n.split_coverage([r], DAY)))
+
+    def test_authoritative_publisher_rss(self):
+        link = "https://mississippitoday.org/2026/12/20/robotics-lab/"
+        text = "Mississippi State researchers tested their new robotics platform on a campus field. " * 14
+        xml = f"""<rss xmlns:content="http://purl.org/rss/1.0/modules/content/"
+          xmlns:dc="http://purl.org/dc/elements/1.1/"><channel><item>
+          <title>Mississippi State unveils robotics lab</title><link>{link}</link>
+          <pubDate>Sun, 20 Dec 2026 15:45:00 +0000</pubDate>
+          <dc:creator>Local reporter</dc:creator><guid>publisher-123</guid>
+          <content:encoded><![CDATA[<p>{text}</p>]]></content:encoded>
+          </item></channel></rss>""".encode()
+        item = next(n.read_xml("mstoday", xml))
+        with patch.object(n, "fetch", side_effect=AssertionError("RSS should be sufficient")):
+            row = n.verify(item, DAY)
+        self.assertTrue(row["fullFeed"])
+        self.assertNotIn("_report", row)
+        for bad in [dict(item, _report="<p>A short teaser.</p>"), dict(item, guid=""),
+                    dict(item, url=link.replace("/20/", "/19/")),
+                    dict(item, url="https://untrusted.invalid/2026/12/20/robotics-lab/"),
+                    dict(item, title="Sponsored content on robotics in Mississippi"),
+                    dict(item, _report="<p>" + text.replace("Mississippi State", "California") + "</p>")]:
+            self.assertIsNone(n.verify_report(bad, DAY))
+        with patch.object(n, "BLOCKED", {link}):
+            self.assertIsNone(n.verify(item, DAY))
+        with patch.object(n, "fetch", side_effect=HTTPError(link, 410, "Gone", None, None)):
+            self.assertTrue(n.retired(row))
+
+    def test_full_feed_input_never_published(self):
+        r = dict(story(), _report="<p>unfiltered publisher material</p>")
+        with self.assertRaises(ValueError):
+            n.validate({"version": 1, "editions": [{"day": DAY.isoformat(),
+                "builtAt": "2026-12-21T15:00:00Z", "stories": [], "highlights": [r]}]}, [n.mark(r)])
+
+    def test_aquila_methods(self):
+        item = n.candidate("aquila", "Predicting a change from data",
+                           "https://aquila.usm.edu/masters_theses/1234/", "2026-12-20",
+                           desc="Background. " * 23 + "The team evaluated FinBERT and XGBoost.")
+        self.assertTrue(n.initial(item, DAY))
+        self.assertFalse(n.initial(dict(item, desc="A general science project"), DAY))
+
+    def test_morning_checks_continue_after_success(self):
+        a = story()
+        a.pop("brief")
+        a["_prose"] = "A verified story about computing and education. " * 20
+        b = story("new", "Southern Miss launches a cybersecurity course", day="2026-12-21")
+        items = [a]
+        def source(pair):
+            k = pair[0]
+            return k, [dict(item, desc="") for item in items] if k == "usm" else [], True
+
+        with (TemporaryDirectory() as folder,
+              patch.object(n, "read_feed", side_effect=source) as read,
+              patch.object(n, "verify", side_effect=lambda row, *args: dict(row)),
+              patch.object(n, "get_assets", side_effect=AssertionError("delayed by summary"))):
+            out = Path(folder)
+            first = datetime.fromisoformat("2026-12-21T01:20:00-06:00")
+            run = lambda m: n.build(out, first + n.timedelta(minutes=m), True, True)
+            edition = lambda: n.read_json(out / "feed.json", {})["editions"][0]
+            self.assertEqual(run(0)["new_ids"], 1)
+            self.assertTrue(edition()["complete"])
+            self.assertEqual(edition()["releaseAt"], "2026-12-21T12:00:00+00:00")
+            count = read.call_count
+            self.assertIsNone(run(10))
+            self.assertEqual(read.call_count, count)
+            items.append(b)
+            self.assertEqual(run(140)["new_ids"], 1)
+            at = edition()["builtAt"]
+            self.assertEqual(run(300)["new_ids"], 0)
+            self.assertEqual(edition()["builtAt"], at)
+            self.assertNotEqual(edition()["lastCheckedAt"], at)
+            self.assertEqual(len(edition()["stories"]), 2)
+
+    def test_soft_limits_fill_quiet_days_but_never_duplicate(self):
+        names = ["Compilers", "Training", "Robotics", "Graph", "Clustering",
+                 "Scheduling", "Phones", "Networks", "Search"]
+        rows = [dict(story(str(i), name + " applications in computing", "mit"), topic="AI & ML")
+                for i, name in enumerate(names)]
+        for i, r in enumerate(rows):
+            r["title"] = names[i] + " developments " + str(i) + " " + names[-1-i]
+        stats = n.Counter()
+        result, _ = n.merge(DAY, [], rows + [rows[0]], [], stats)
+        self.assertGreater(len(result), 4)
+        self.assertLessEqual(len(result), 7)
+        self.assertEqual(len(result), len({r["id"] for r in result}))
+        self.assertGreater(stats["additional_world"], 0)
+
+    def test_browser_requires_current_items(self):
+        row = story(day="2026-10-01")
+        archive = dict(day="2026-12-21", builtAt="2026-12-21T13:00:00Z",
+                       stories=[], highlights=[row])
+        with self.assertRaises(ValueError):
+            n.validate({"version": 1, "editions": [archive]}, [n.mark(row)])
+
+    def test_human_recognition_is_not_a_security_article(self):
+        self.assertFalse(n.topic("Reading acquisition and facial recognition are complex neural processes"))
+        self.assertEqual(n.topic("An audit of facial recognition software"), "Cybersecurity")
+
+    def test_expansion_keeps_advertising_out(self):
+        for title in ("College opens a digital twins lab", "New passkeys for mobile devices",
+                      "Advances in computer graphics", "Wireless networks use less power"):
+            self.assertTrue(n.topic(title))
+        for title in ("Sponsored content about smart glasses", "Discounts on laptops"):
+            self.assertFalse(n.initial(n.candidate("mit", title, story(key="mit")["url"], DAY.isoformat()), DAY))
 
     def test_whole_edition_rejected(self):
         with self.assertRaises(ValueError):
@@ -486,8 +618,8 @@ class Snapshot(TestCase):
             titles = set()
             images = set()
             advisories = set()
-            self.assertTrue(entry["stories"])
-            for r in entry["stories"]:
+            self.assertTrue(n.all_stories(entry))
+            for r in n.all_stories(entry):
                 if entry.get("reader"):
                     self.assertTrue(n.valid_brief(r["brief"]))
                 self.assertTrue(n.eligible(r, d) or r["url"] in n.BLOCKED, r)

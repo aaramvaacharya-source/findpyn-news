@@ -11,6 +11,9 @@
       "https://www.usm.edu/news/?page=4",
       "https://www.usm.edu/news/?page=5",
       "https://www.usm.edu/news/?page=6",
+      "https://www.usm.edu/news/?page=7",
+      "https://www.usm.edu/news/?page=8",
+      "https://www.usm.edu/news/?page=9",
       "https://www.usm.edu/news/?tags=Research",
       "https://www.usm.edu/news/?tags=Arts%20and%20Sciences",
       "https://www.usm.edu/news/?tags=Coastal%20USM"
@@ -103,7 +106,9 @@
       "https://mississippitoday.org/topic/artificial-intelligence/feed/",
       "https://mississippitoday.org/topic/cybersecurity/feed/",
       "https://mississippitoday.org/topic/data-centers/feed/",
-      "https://mississippitoday.org/feed/"
+      "https://mississippitoday.org/feed/",
+      "https://mississippitoday.org/category/education/feed/",
+      "https://mississippitoday.org/category/environment/feed/"
     ],
     "articles": [
       "mississippitoday.org/20"
@@ -181,7 +186,8 @@
     "home": "https://news.mit.edu/topic/computers",
     "feeds": [
       "https://news.mit.edu/rss/topic/computers",
-      "https://news.mit.edu/rss/topic/machine-learning"
+      "https://news.mit.edu/rss/topic/machine-learning",
+      "https://news.mit.edu/rss/topic/artificial-intelligence2"
     ],
     "articles": [
       "news.mit.edu/20"
@@ -204,7 +210,9 @@
     "name": "BBC News",
     "home": "https://www.bbc.com/news/technology",
     "feeds": [
-      "https://feeds.bbci.co.uk/news/technology/rss.xml"
+      "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
     ],
     "articles": [
       "www.bbc.co.uk/news/",
@@ -222,7 +230,9 @@
     "name": "Ars Technica",
     "home": "https://arstechnica.com/",
     "feeds": [
-      "https://feeds.arstechnica.com/arstechnica/technology-lab"
+      "https://feeds.arstechnica.com/arstechnica/technology-lab",
+      "https://feeds.arstechnica.com/arstechnica/index",
+      "https://feeds.arstechnica.com/arstechnica/gadgets"
     ],
     "articles": [
       "arstechnica.com/"
@@ -489,7 +499,12 @@
     "name": "TechCrunch",
     "home": "https://techcrunch.com/",
     "feeds": [
-      "https://techcrunch.com/feed/"
+      "https://techcrunch.com/feed/",
+      "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "https://techcrunch.com/category/security/feed/",
+      "https://techcrunch.com/category/robotics/feed/",
+      "https://techcrunch.com/category/hardware/feed/",
+      "https://techcrunch.com/category/apps/feed/"
     ],
     "articles": [
       "techcrunch.com/20"
@@ -503,7 +518,9 @@
     "name": "The Verge",
     "home": "https://www.theverge.com/",
     "feeds": [
-      "https://www.theverge.com/rss/index.xml"
+      "https://www.theverge.com/rss/index.xml",
+      "https://www.theverge.com/rss/tech/index.xml",
+      "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
     ],
     "articles": [
       "www.theverge.com/news/",
@@ -523,7 +540,11 @@
     "name": "WIRED",
     "home": "https://www.wired.com/",
     "feeds": [
-      "https://www.wired.com/feed/rss"
+      "https://www.wired.com/feed/rss",
+      "https://www.wired.com/feed/category/security/latest/rss",
+      "https://www.wired.com/feed/category/business/latest/rss",
+      "https://www.wired.com/feed/category/science/latest/rss",
+      "https://www.wired.com/feed/category/gear/latest/rss"
     ],
     "articles": [
       "www.wired.com/story/"
