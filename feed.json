@@ -5,8 +5,8 @@
    "day": "2026-12-26",
    "policy": 2,
    "reader": 0,
-   "builtAt": "2026-12-26T16:55:36+00:00",
-   "lastCheckedAt": "2026-12-26T16:55:36+00:00",
+   "builtAt": "2026-12-26T21:00:00+00:00",
+   "lastCheckedAt": "2026-12-26T21:00:00+00:00",
    "releaseAt": "2026-12-26T12:00:00+00:00",
    "checked": {
     "usm": "2026-12-26",
@@ -55,12 +55,23 @@
    ],
    "stories": [
     {
+     "id": "58df1afe6e3be468374558d7",
+     "source": "tc",
+     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+     "date": "2026-12-26",
+     "image": "",
+     "publishedAt": "2026-12-26T18:25:12+00:00",
+     "guid": "a7ea91c7fab462d1fcbd5d4c",
+     "topic": "AI & ML"
+    },
+    {
      "id": "251582c2130550716a7ac471",
      "source": "bbc",
-     "title": "Boxing Day sales off to steady start, early data suggests",
+     "title": "Boxing Day sales footfall down 11% year on year",
      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo",
      "date": "2026-12-26",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0592/live/f973eea0-012c-11f2-b23c-992667df8a33.jpg",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
      "publishedAt": "2026-12-26T13:45:48+00:00",
      "guid": "e9e86aaffe3af5a6b75436a4",
      "topic": "Software engineering"
@@ -206,17 +217,6 @@
        "The lead agent noted that CPU power equals wealth and that poems are money within its private reasoning document."
       ]
      }
-    },
-    {
-     "id": "6852f2b7cd7e7a32af0c20a1",
-     "source": "bbc",
-     "title": "Demand for cash jumps in Canada after cyber-attack warning",
-     "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
-     "date": "2026-12-24",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
-     "publishedAt": "2026-12-24T19:16:27+00:00",
-     "guid": "6f32f0057d14e1284a05912c",
-     "topic": "Cybersecurity"
     },
     {
      "id": "76f20a439600c548d4d18e57",
