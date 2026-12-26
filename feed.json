@@ -4,15 +4,16 @@
   {
    "day": "2026-12-25",
    "policy": 2,
-   "reader": 1,
-   "builtAt": "2026-12-25T19:50:56+00:00",
+   "reader": 0,
+   "builtAt": "2026-12-26T03:09:21+00:00",
+   "lastCheckedAt": "2026-12-26T03:09:21+00:00",
    "releaseAt": "2026-12-25T12:00:00+00:00",
    "checked": {
     "usm": "2026-12-25",
     "mississippi": "2026-12-25",
     "world": "2026-12-25"
    },
-   "complete": false,
+   "complete": true,
    "sources": [
     "aquila",
     "ars",
@@ -45,6 +46,7 @@
     "python",
     "quanta",
     "rust",
+    "stennis",
     "tc",
     "tr",
     "usm",
@@ -52,6 +54,28 @@
     "wired"
    ],
    "stories": [
+    {
+     "id": "fafaf8cd7f8fdd6ab2885b8c",
+     "source": "bbc",
+     "title": "German voice actors who fear being dubbed out of existence by AI",
+     "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+     "date": "2026-12-25",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
+     "publishedAt": "2026-12-26T00:15:05+00:00",
+     "guid": "a33354735456b08eef84fb03",
+     "topic": "AI & ML"
+    },
+    {
+     "id": "cc01c77e04ba4d5077cfc181",
+     "source": "tc",
+     "title": "2026 was the year AI pace-quitting became a thing",
+     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "date": "2026-12-25",
+     "image": "",
+     "publishedAt": "2026-12-25T23:25:29+00:00",
+     "guid": "160b12cb7423c9da15348e9b",
+     "topic": "AI & ML"
+    },
     {
      "id": "2eaa5b52ebe66af97213bb0c",
      "source": "bbc",
@@ -82,7 +106,7 @@
      "image": "",
      "publishedAt": "2026-12-25T11:00:00+00:00",
      "guid": "7e859d9d40c3ba219c9bf112",
-     "topic": "Software engineering",
+     "topic": "Hardware",
      "brief": {
       "paragraphs": [
        "Apple released the iPhone Duo in September 2026, causing widespread public confusion about the existence of foldable phones. Fans of streamer Kai Cenat asked if their Samsung Galaxy Z Fold was actually an Apple device.",
@@ -140,6 +164,17 @@
      }
     },
     {
+     "id": "6852f2b7cd7e7a32af0c20a1",
+     "source": "bbc",
+     "title": "Demand for cash jumps in Canada after cyber-attack warning",
+     "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+     "date": "2026-12-24",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+     "publishedAt": "2026-12-24T19:16:27+00:00",
+     "guid": "6f32f0057d14e1284a05912c",
+     "topic": "Cybersecurity"
+    },
+    {
      "id": "fda1c3bfde0552a17c77e0e1",
      "source": "tc",
      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
@@ -159,6 +194,17 @@
        "The AI chatbot Companion sometimes hallucinates dates and forgets previous queries when users ask about past health events."
       ]
      }
+    },
+    {
+     "id": "6334f4a34cb4c181422aa2e2",
+     "source": "tc",
+     "title": "Why tech made us feel insane this year",
+     "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+     "date": "2026-12-24",
+     "image": "",
+     "publishedAt": "2026-12-24T16:01:28+00:00",
+     "guid": "c6e2d85a7296bb52e4716145",
+     "topic": "AI & ML"
     },
     {
      "id": "74049cd3f658034b4d93bf13",
@@ -224,6 +270,28 @@
      }
     },
     {
+     "id": "76f20a439600c548d4d18e57",
+     "source": "mstoday",
+     "title": "Mississippi State’s AI-powered, cotton-picking robot gins up big questions",
+     "url": "https://mississippitoday.org/2026/12/23/mississippi-state-ai-powered-cotton-picking-robots/",
+     "date": "2026-12-23",
+     "publishedAt": "2026-12-23T17:00:00+00:00",
+     "guid": "ab3d7bff70ddf3633a690ee7",
+     "topic": "Robotics",
+     "image": "",
+     "fullFeed": true
+    },
+    {
+     "id": "bbb1f7dafe4d138f0425818b",
+     "source": "mda",
+     "title": "CoreWeave plans more than $6.1 billion multiyear investment in Ellisville",
+     "url": "https://mississippi.org/news/coreweave-plans-more-than-6-1-billion-investment-in-ellisville/",
+     "date": "2026-12-21",
+     "image": "https://mississippi.org/wp-content/uploads/MDA-MSORG-Coreweave.jpg",
+     "publishedAt": "2026-12-21T19:30:38+00:00",
+     "topic": "Data & systems"
+    },
+    {
      "id": "5971a3411ffd0197dc17deeb",
      "source": "usm",
      "title": "Gulf Blue® Navigator Selects Six Companies for 2027 Cohort",
@@ -242,6 +310,30 @@
        "Gulf Blue says 17 of the 24 companies it previously supported established a presence in Mississippi."
       ]
      }
+    },
+    {
+     "id": "922bffab3b202df66ec89ee5",
+     "source": "mstoday",
+     "title": "AI is here. Are Mississippi teachers and students ready?",
+     "url": "https://mississippitoday.org/2026/12/16/ai-mississippi-k12-teachers/",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T14:00:00+00:00",
+     "guid": "a2edc44e9a5dcc7f5e797bdd",
+     "topic": "AI & ML",
+     "image": "",
+     "fullFeed": true
+    },
+    {
+     "id": "ad473f0d66c388cda036d0c8",
+     "source": "aquila",
+     "title": "How Do Perceptual Exploration and Body Size Influence the Affordances of Stepping Over and Ducking Under Obstacles?",
+     "url": "https://aquila.usm.edu/masters_theses/1222/",
+     "date": "2026-12-15",
+     "image": "",
+     "publishedAt": "2026-12-15T17:34:26+00:00",
+     "guid": "3068f13a6e37be6d3f7c5b37",
+     "dateKind": "deposit",
+     "topic": "Virtual reality"
     },
     {
      "id": "c7fed56e5966ad5b9150978b",
@@ -267,6 +359,18 @@
      }
     },
     {
+     "id": "f49e0a3ca78b2dc8b0b12834",
+     "source": "aquila",
+     "title": "Integrating Sentiment and Technical Signals for Short-Term Stock Direction Prediction",
+     "url": "https://aquila.usm.edu/masters_theses/1220/",
+     "date": "2026-12-15",
+     "image": "",
+     "publishedAt": "2026-12-15T17:34:16+00:00",
+     "guid": "98c10d2ac8d1bac8111628e1",
+     "dateKind": "deposit",
+     "topic": "AI & ML"
+    },
+    {
      "id": "03eb84fdf38d125d3c305f19",
      "source": "aquila",
      "title": "Flood Driver Dependence and Vulnerability-informed Mitigation Prioritization Using Machine Learning Models",
@@ -290,6 +394,15 @@
      }
     },
     {
+     "id": "e4b4e8f621869f4a8874103b",
+     "source": "usm",
+     "title": "Graduate Students Showcase Research at 3MT® Competition",
+     "url": "https://www.usm.edu/news/2026/releases/graduate-students-3mt-competition2026.php",
+     "date": "2026-12-14",
+     "image": "https://www.usm.edu/news/2026/_images/3mt-winners-pres-dean.jpg",
+     "topic": "Virtual reality"
+    },
+    {
      "id": "e3edb73870a519e926d40e4e",
      "source": "usm",
      "title": "Southern Miss Students Turn Ideas into Innovation at Record-Breaking Hatchathon 2026",
@@ -310,6 +423,15 @@
      }
     },
     {
+     "id": "f3508d74a969569290043c19",
+     "source": "usm",
+     "title": "Huntington Bank Invests in Center for Entrepreneurship to Expand Innovation Opportunities at Southern Miss",
+     "url": "https://www.usm.edu/news/2026/releases/center-for-entrepreneurship-huntington-bank-donation.php",
+     "date": "2026-11-17",
+     "image": "https://www.usm.edu/news/2026/_images/huntington-bank-release.jpg",
+     "topic": "Software engineering"
+    },
+    {
      "id": "a3d245f80994f06bbed1b173",
      "source": "usm",
      "title": "Southern Miss Research Day Highlights University Scholarship and Collaboration",
@@ -328,6 +450,159 @@
        "Tours included the university’s aquaculture center and aquatic toxicology lab."
       ]
      }
+    }
+   ],
+   "highlights": [
+    {
+     "id": "0eb233c4f6143c84dee1561c",
+     "source": "msstate",
+     "title": "MSU’s Li receives national fellowship to build AI system for assessing aging offshore Gulf infrastructure",
+     "url": "https://www.msstate.edu/newsroom/article/2026/12/msus-li-receives-national-fellowship-build-ai-system-assessing-aging",
+     "date": "2026-12-15",
+     "image": "https://www.msstate.edu/sites/www.msstate.edu/files/styles/msstatedrupal_large/public/2026-12/Gang%20Li_FEATURED.jpg?itok=Gueb2Y5o",
+     "publishedAt": "2026-12-15T16:11:46+00:00",
+     "topic": "AI & ML"
+    },
+    {
+     "id": "cb14a9210d9ce6c9a45a2b86",
+     "source": "mstoday",
+     "title": "Hattiesburg mayor voices opposition to data center for industrial park",
+     "url": "https://mississippitoday.org/2026/12/10/hattiesburg-data-center-mayor-barker/",
+     "date": "2026-12-10",
+     "publishedAt": "2026-12-10T21:08:44+00:00",
+     "guid": "bd7bdbc7a7580ddb798e6002",
+     "topic": "Data & systems",
+     "image": "",
+     "fullFeed": true
+    },
+    {
+     "id": "693fee052029c89c323b1a81",
+     "source": "mstoday",
+     "title": "Prado submits MDEQ application for Chickasaw County data center",
+     "url": "https://mississippitoday.org/2026/12/03/prado-data-center-chickasaw-county/",
+     "date": "2026-12-03",
+     "publishedAt": "2026-12-03T20:51:25+00:00",
+     "guid": "068900a9511e40ac4c4e6fb4",
+     "topic": "Data & systems",
+     "image": "",
+     "fullFeed": true
+    },
+    {
+     "id": "0ad4d12b2708562e5f244131",
+     "source": "mstoday",
+     "title": "Crews are cleaning SpaceXSI chemical spill in Southaven as data center company faces another environmental issue",
+     "url": "https://mississippitoday.org/2026/11/16/spacexsi-chemical-spill-southaven-data-center/",
+     "date": "2026-11-16",
+     "publishedAt": "2026-11-16T22:03:29+00:00",
+     "guid": "5a199bb09eac588b9ae8d135",
+     "topic": "Data & systems",
+     "image": "",
+     "fullFeed": true
+    },
+    {
+     "id": "45327f28ea32fdb8e1f3cbb5",
+     "source": "mstoday",
+     "title": "State permit board rejects appeal of SpaceXAI air permits in Southaven",
+     "url": "https://mississippitoday.org/2026/11/12/spacexai-air-permits-data-center-southaven/",
+     "date": "2026-11-12",
+     "publishedAt": "2026-11-12T17:00:00+00:00",
+     "guid": "7933c6589e85af455eae5e6b",
+     "topic": "Data & systems",
+     "image": "",
+     "fullFeed": true
+    },
+    {
+     "id": "8b7597ce1115bf7438aa7e84",
+     "source": "mstoday",
+     "title": "Entergy argues data centers are net positive for Mississippi electric customers",
+     "url": "https://mississippitoday.org/2026/11/03/data-centers-entergy-rates-planning/",
+     "date": "2026-11-03",
+     "publishedAt": "2026-11-03T17:51:03+00:00",
+     "guid": "cc2667d74c0a842a4c800aec",
+     "topic": "Data & systems",
+     "image": "",
+     "fullFeed": true
+    },
+    {
+     "id": "99dfd07d9a8aa493becbcdcb",
+     "source": "mstoday",
+     "title": "Jackson business leaders urged to base data center opinions ‘on the facts’",
+     "url": "https://mississippitoday.org/2026/10/28/jackson-business-leaders-urged-to-base-data-center-opinions-on-the-facts/",
+     "date": "2026-10-28",
+     "publishedAt": "2026-10-28T19:43:48+00:00",
+     "guid": "47d6dbad3f13d400763c10c7",
+     "topic": "Data & systems",
+     "image": "",
+     "fullFeed": true
+    },
+    {
+     "id": "c499a2cab8fdb4bca335aced",
+     "source": "its",
+     "title": "Mississippi Announces Partnership with InnovateUS to Bring Responsible AI Training to All State Employees",
+     "url": "https://www.its.ms.gov/node/1132",
+     "date": "2026-10-19",
+     "image": "",
+     "publishedAt": "2026-10-20T02:09:38+00:00",
+     "topic": "AI & ML"
+    },
+    {
+     "id": "5cddc890d8e37171464fd5c9",
+     "source": "its",
+     "title": "Governor Reeves Proclaims October 2026 as Cybersecurity Awareness Month",
+     "url": "https://www.its.ms.gov/node/1131",
+     "date": "2026-10-19",
+     "image": "",
+     "publishedAt": "2026-10-19T18:14:14+00:00",
+     "topic": "Cybersecurity"
+    },
+    {
+     "id": "9bc5b7e53e5f9122c2d1cb4c",
+     "source": "mstoday",
+     "title": "Under attack: State looks to harden cybersecurity as AI changes the game",
+     "url": "https://mississippitoday.org/2026/10/14/under-attack-state-looks-to-harden-cybersecurity-as-ai-changes-the-game/",
+     "date": "2026-10-14",
+     "publishedAt": "2026-10-14T11:00:00+00:00",
+     "guid": "915bdadeb9199b6a75d3501c",
+     "topic": "Cybersecurity",
+     "image": "",
+     "fullFeed": true
+    },
+    {
+     "id": "0c8e7adcfbe6e9d75308618d",
+     "source": "its",
+     "title": "Mississippi is Recognized as a Top-Performing State in the 2026 Digital States Survey by the Center for Digital Government",
+     "url": "https://www.its.ms.gov/node/1129",
+     "date": "2026-09-30",
+     "image": "",
+     "publishedAt": "2026-09-30T22:58:30+00:00",
+     "topic": "Data & systems"
+    },
+    {
+     "id": "c3f923e73e77ea07253f1931",
+     "source": "usm",
+     "title": "Southern Miss Receives Coursera Engagement Excellence Award",
+     "url": "https://www.usm.edu/news/2026/releases/coursera-engagement-excellence-award.php",
+     "date": "2026-09-29",
+     "image": "https://www.usm.edu/news/2026/_images/coursera-regional-winner-engagement-excellence.jpg",
+     "topic": "Software engineering"
+    },
+    {
+     "id": "57f0b6487aa0b8348a90fee0",
+     "source": "usm",
+     "title": "Southern Miss Students Earn National Recognition at 2026 RoboSub Competition",
+     "url": "https://www.usm.edu/news/2026/releases/robosub-competition.php",
+     "date": "2026-08-03",
+     "image": "https://www.usm.edu/news/2026/_images/robo-competition.jpeg",
+     "topic": "Robotics"
+    },
+    {
+     "id": "ba5cc0c74bdf4cbf39adb6c5",
+     "source": "usm",
+     "title": "Southern Miss Online Cybersecurity Program Recognized by Forbes Advisor",
+     "url": "https://www.usm.edu/news/2026/releases/cybersecurity-program.php",
+     "date": "2026-07-07",
+     "image": "https://www.usm.edu/news/2026/_images/admin-building.jpeg",
+     "topic": "Cybersecurity"
     }
    ]
   }
