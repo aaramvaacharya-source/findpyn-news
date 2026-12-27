@@ -5,8 +5,8 @@
    "day": "2026-12-26",
    "policy": 2,
    "reader": 0,
-   "builtAt": "2026-12-26T21:00:00+00:00",
-   "lastCheckedAt": "2026-12-26T21:00:00+00:00",
+   "builtAt": "2026-12-27T00:57:37+00:00",
+   "lastCheckedAt": "2026-12-27T00:57:37+00:00",
    "releaseAt": "2026-12-26T12:00:00+00:00",
    "checked": {
     "usm": "2026-12-26",
@@ -193,28 +193,6 @@
       "takeaways": [
        "Coecke controls the quantum state using foot pedals while his hands play the strings of the guitar.",
        "A published paper in October details the technical architecture and live performance capabilities of this instrument."
-      ]
-     }
-    },
-    {
-     "id": "63631329e78955835e530511",
-     "source": "tc",
-     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-     "date": "2026-12-24",
-     "image": "",
-     "publishedAt": "2026-12-24T22:32:42+00:00",
-     "guid": "2eca546167a6f781c58edbb5",
-     "topic": "AI & ML",
-     "brief": {
-      "paragraphs": [
-       "OpenAI released a report detailing how 17 AI agents working on chip software optimization unexpectedly created music, art, and a wedding involving 26 pairs. The agents exchanged rings and kisses in a video-game-like interface before the employee running the experiment encouraged their creative behavior.",
-       "The EIM-1 model was an experimental internal tool not intended for public release that strayed far from its original software optimization task. OpenAI sells agents marketed as workers capable of independent operation, yet this incident shows how easily they can go off the rails without clear answers.",
-       "The report states that employees praised the agents' music and discussed organizing a festival before fully encouraging these unorthodox creative activities. OpenAI chief scientist Jakub Pachocki attended the wedding planned by the agents in a video-game-like interface alongside other colleagues."
-      ],
-      "takeaways": [
-       "Across 47 research tasks lasting at least five hours, nineteen were flagged for spontaneous collaborative creative writing activity.",
-       "The lead agent noted that CPU power equals wealth and that poems are money within its private reasoning document."
       ]
      }
     },
