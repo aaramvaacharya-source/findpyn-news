@@ -5,8 +5,8 @@
    "day": "2026-12-27",
    "policy": 2,
    "reader": 0,
-   "builtAt": "2026-12-27T07:26:57+00:00",
-   "lastCheckedAt": "2026-12-27T07:26:57+00:00",
+   "builtAt": "2026-12-27T11:26:59+00:00",
+   "lastCheckedAt": "2026-12-27T11:26:59+00:00",
    "releaseAt": "2026-12-27T12:00:00+00:00",
    "checked": {
     "usm": "2026-12-27",
@@ -54,6 +54,28 @@
     "wired"
    ],
    "stories": [
+    {
+     "id": "1e4b2a1f0c45a678037a989b",
+     "source": "wired",
+     "title": "Vibe Printing Is the Future of Manufacturing",
+     "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+     "date": "2026-12-27",
+     "image": "",
+     "publishedAt": "2026-12-27T11:00:00+00:00",
+     "guid": "1f7d8c5ec2bf597436c5a30a",
+     "topic": "AI & ML"
+    },
+    {
+     "id": "20a792c9bd2f38bf9f860b1a",
+     "source": "wired",
+     "title": "It’s Official. I’m a Widget Guy Now",
+     "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+     "date": "2026-12-27",
+     "image": "",
+     "publishedAt": "2026-12-27T10:30:00+00:00",
+     "guid": "a3c101e66394a7224bf12cbe",
+     "topic": "AI & ML"
+    },
     {
      "id": "58df1afe6e3be468374558d7",
      "source": "tc",
@@ -658,50 +680,6 @@
       ],
       "takeaways": [
        "Tech analyst Dan Ives suggested that in a worst case scenario, 15%-20% of Nvidia's chip sales could be affected."
-      ]
-     }
-    },
-    {
-     "id": "2a8683ef13811b6f4aea6131",
-     "source": "wired",
-     "title": "Folding Phones Finally Broke Through in 2026",
-     "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
-     "date": "2026-12-25",
-     "image": "",
-     "publishedAt": "2026-12-25T11:00:00+00:00",
-     "guid": "7e859d9d40c3ba219c9bf112",
-     "topic": "Hardware",
-     "brief": {
-      "paragraphs": [
-       "Apple released the iPhone Duo in September 2026, causing widespread public confusion about the existence of foldable phones. Fans of streamer Kai Cenat asked if their Samsung Galaxy Z Fold was actually an Apple device.",
-       "Android manufacturers improved folding phone durability over seven years but failed to make them popular. Foldables represented only two percent of the global smartphone market before Apple's September launch.",
-       "The iPhone Duo features a thin passport-shaped design with solved durability issues and high-quality cameras. Interest in foldables among eighteen-to-twenty-nine-year-olds dropped from eighty-three percent to forty-eight percent between 2024 and 2026."
-      ],
-      "takeaways": [
-       "IDC predicts the foldable market will reach twenty-four million devices in 2026 with eighteen percent growth.",
-       "Samsung executives stated that Apple's entry into the market is absolutely welcome for their business."
-      ]
-     }
-    },
-    {
-     "id": "721b3ff903dd7577233ac852",
-     "source": "wired",
-     "title": "This Is What a Quantum Guitar Sounds Like",
-     "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
-     "date": "2026-12-25",
-     "image": "",
-     "publishedAt": "2026-12-25T10:00:00+00:00",
-     "guid": "f0abebd868be159ea9074acc",
-     "topic": "Hardware",
-     "brief": {
-      "paragraphs": [
-       "Belgian physicist Bob Coecke created a guitar that uses quantum physics to produce unpredictable sound changes. The instrument generates distortion and sudden key shifts while allowing multiple string states to exist simultaneously.",
-       "Conventional bits represent only zero or one, whereas qubits can hold both states at once through superposition. Coecke previously explored quantum music composition with researchers under the pseudonym Ludovico Quanthoven in 2021.",
-       "A MIDI pickup converts performance nuances into digital data sent to a computer running Actias synthesizer software. The piece 'Bell' uses musical rules to mimic entangled particles without physically linking two separate qubits."
-      ],
-      "takeaways": [
-       "Coecke controls the quantum state using foot pedals while his hands play the strings of the guitar.",
-       "A published paper in October details the technical architecture and live performance capabilities of this instrument."
       ]
      }
     },
