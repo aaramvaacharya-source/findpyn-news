@@ -5,8 +5,8 @@
    "day": "2026-12-28",
    "policy": 2,
    "reader": 0,
-   "builtAt": "2026-12-28T10:00:18+00:00",
-   "lastCheckedAt": "2026-12-28T10:00:18+00:00",
+   "builtAt": "2026-12-28T20:56:50+00:00",
+   "lastCheckedAt": "2026-12-28T20:56:50+00:00",
    "releaseAt": "2026-12-28T12:00:00+00:00",
    "checked": {
     "usm": "2026-12-28",
@@ -54,537 +54,137 @@
    ],
    "stories": [
     {
-     "id": "d3b691e6aeca8e1c76c0355f",
-     "source": "bbc",
-     "title": "Indian courts have more than 50 million pending cases - can AI help?",
-     "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro",
-     "date": "2026-12-27",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
-     "publishedAt": "2026-12-28T00:20:31+00:00",
-     "guid": "0d5f15d4aeb4f80cad478899",
+     "id": "a66954c91b745ed2d30fbcee",
+     "source": "tc",
+     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+     "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+     "date": "2026-12-28",
+     "image": "",
+     "publishedAt": "2026-12-28T20:33:01+00:00",
+     "guid": "6671fd5762138160e9e3a11d",
      "topic": "AI & ML"
     },
     {
-     "id": "4d1c6e8a2822b475e403fa47",
+     "id": "0b04da3f09221c859bdfc71f",
      "source": "tc",
-     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-     "date": "2026-12-27",
+     "title": "How Hinge is courting an AI-wary Gen Z",
+     "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+     "date": "2026-12-28",
      "image": "",
-     "publishedAt": "2026-12-27T22:15:00+00:00",
-     "guid": "f06b139d5290f4d68b04e21d",
-     "topic": "Hardware"
-    },
-    {
-     "id": "3a4b06ec4c6c96ad1f94ba35",
-     "source": "bbc",
-     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-     "date": "2026-12-27",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-     "publishedAt": "2026-12-27T21:55:02+00:00",
-     "guid": "fb12cc2a1c60507f2e386d76",
-     "topic": "Hardware"
-    },
-    {
-     "id": "e2462f65d381094975ba2074",
-     "source": "tc",
-     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-     "date": "2026-12-27",
-     "image": "",
-     "publishedAt": "2026-12-27T19:32:22+00:00",
-     "guid": "ad56f1cd2d2bf8de449db650",
-     "topic": "Cybersecurity"
-    },
-    {
-     "id": "65e5496cc420a21ce93630d3",
-     "source": "tc",
-     "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-     "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-     "date": "2026-12-27",
-     "image": "",
-     "publishedAt": "2026-12-27T17:18:49+00:00",
-     "guid": "26c2b6a373d03feb6a1ecaf9",
-     "topic": "Cybersecurity"
-    },
-    {
-     "id": "cf4cc7519daf43ea2b3bd31c",
-     "source": "deepmind",
-     "title": "Dedicated cryptanalysis safeguards for Gemini",
-     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-     "date": "2026-12-27",
-     "image": "",
-     "publishedAt": "2026-12-27T14:50:31+00:00",
-     "guid": "5dcc74c6c0af0ebb695a9a67",
+     "publishedAt": "2026-12-28T19:08:14+00:00",
+     "guid": "89c60a5dc7aa4c7431dbc29e",
      "topic": "AI & ML"
     },
     {
-     "id": "1e4b2a1f0c45a678037a989b",
+     "id": "484afce357f16fd0a3ddebf2",
+     "source": "meta",
+     "title": "Astryx: Building a Design System With the Community",
+     "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+     "date": "2026-12-28",
+     "image": "https://engineering.fb.com/wp-content/uploads/2026/12/Astryx-Building-a-Design-System-With-the-Community-hero.png",
+     "publishedAt": "2026-12-28T17:00:17+00:00",
+     "guid": "12ed11b848ff9b1721001ce6",
+     "topic": "AI & ML"
+    },
+    {
+     "id": "565fbfc182149fdd52443372",
+     "source": "github",
+     "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+     "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+     "date": "2026-12-28",
+     "image": "https://blog.github.com/media/blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/header.png",
+     "publishedAt": "2026-12-28T16:00:00+00:00",
+     "guid": "073692d0439a156ff2c10938",
+     "topic": "Software engineering"
+    },
+    {
+     "id": "94942e810193ae95d80ff081",
+     "source": "ars",
+     "title": "Big scientific publisher down for five days due to cybersecurity incident",
+     "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+     "date": "2026-12-28",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg",
+     "publishedAt": "2026-12-28T15:13:05+00:00",
+     "guid": "6945fb15116420725c4529ad",
+     "topic": "Cybersecurity"
+    },
+    {
+     "id": "43df7272ba344cd0e4518e77",
+     "source": "tc",
+     "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+     "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+     "date": "2026-12-28",
+     "image": "",
+     "publishedAt": "2026-12-28T15:00:00+00:00",
+     "guid": "8f248b762d0e2e3dfa4028f7",
+     "topic": "Cybersecurity"
+    },
+    {
+     "id": "e6dde0f045f23d857ad6ed44",
+     "source": "ars",
+     "title": "2026 was the year that AI changed security forever",
+     "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+     "date": "2026-12-28",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
+     "publishedAt": "2026-12-28T13:00:38+00:00",
+     "guid": "8dbb3a01ce6ee378f0adbac7",
+     "topic": "AI & ML"
+    },
+    {
+     "id": "7b2d62a206b196cf7c81f24d",
      "source": "wired",
-     "title": "Vibe Printing Is the Future of Manufacturing",
-     "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-     "date": "2026-12-27",
+     "title": "Math Drama Is Officially the Sexiest Drama",
+     "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+     "date": "2026-12-28",
      "image": "",
-     "publishedAt": "2026-12-27T11:00:00+00:00",
-     "guid": "1f7d8c5ec2bf597436c5a30a",
+     "publishedAt": "2026-12-28T11:00:00+00:00",
+     "guid": "f7847e80f3f5d1472ea2db3a",
      "topic": "AI & ML"
     },
     {
-     "id": "20a792c9bd2f38bf9f860b1a",
+     "id": "3c32d3c94479d48287090fcd",
      "source": "wired",
-     "title": "It’s Official. I’m a Widget Guy Now",
-     "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-     "date": "2026-12-27",
+     "title": "Carbon Removal’s New Hero? Big Oil",
+     "url": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
+     "date": "2026-12-28",
      "image": "",
-     "publishedAt": "2026-12-27T10:30:00+00:00",
-     "guid": "a3c101e66394a7224bf12cbe",
+     "publishedAt": "2026-12-28T11:00:00+00:00",
+     "guid": "fcc21c5dc241fe6c443ce233",
      "topic": "AI & ML"
     },
     {
-     "id": "fd16249d8def3f7a0624c34f",
-     "source": "python",
-     "title": "Modernising speed.python.org",
-     "url": "https://blog.python.org/2026/12/spe-refresh/",
-     "date": "2026-12-26",
-     "image": "https://blog.python.org/og/spe-refresh.png",
-     "publishedAt": "2026-12-27T00:00:00+00:00",
-     "guid": "c77a548ccaf8550ce079b5ec",
-     "topic": "Software engineering"
-    },
-    {
-     "id": "58df1afe6e3be468374558d7",
-     "source": "tc",
-     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-     "date": "2026-12-26",
+     "id": "8feb66e9416ea553b14ebeb8",
+     "source": "wired",
+     "title": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station",
+     "url": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/",
+     "date": "2026-12-28",
      "image": "",
-     "publishedAt": "2026-12-26T18:25:12+00:00",
-     "guid": "a7ea91c7fab462d1fcbd5d4c",
-     "topic": "AI & ML"
-    },
-    {
-     "id": "5fd4f95d2347bd6fbd0e529d",
-     "source": "ieee",
-     "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-     "url": "https://spectrum.ieee.org/analog-ai-chips",
-     "date": "2026-12-26",
-     "image": "https://spectrum.ieee.org/media-library/abstract-colored-waves-and-translucent-rectangles-on-a-dark-textured-background.png?id=68935925&width=980",
-     "publishedAt": "2026-12-26T15:00:02+00:00",
-     "guid": "7d3d80ad45da7904596b950d",
-     "topic": "Hardware"
-    },
-    {
-     "id": "251582c2130550716a7ac471",
-     "source": "bbc",
-     "title": "Boxing Day sales footfall down 11% year on year",
-     "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo",
-     "date": "2026-12-26",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
-     "publishedAt": "2026-12-26T13:45:48+00:00",
-     "guid": "e9e86aaffe3af5a6b75436a4",
-     "topic": "Software engineering"
-    },
-    {
-     "id": "76f20a439600c548d4d18e57",
-     "source": "mstoday",
-     "title": "Mississippi State’s AI-powered, cotton-picking robot gins up big questions",
-     "url": "https://mississippitoday.org/2026/12/23/mississippi-state-ai-powered-cotton-picking-robots/",
-     "date": "2026-12-23",
-     "publishedAt": "2026-12-23T17:00:00+00:00",
-     "guid": "ab3d7bff70ddf3633a690ee7",
-     "topic": "Robotics",
-     "image": "",
-     "fullFeed": true,
-     "brief": {
-      "paragraphs": [
-       "Mississippi State University engineers are developing an autonomous robot to harvest cotton without using traditional gins. The machine uses metal fingers and AI memory to identify, grab, and retract bolls from open plants in fields.",
-       "Separating seeds from cotton manually is difficult, yet the specific system for handling harvested bolls remains undeveloped.",
-       "Professor Alex Thomasson taught the robot to recognize cotton bolls using pictures and an open source AI tool called YOLO. The device could potentially operate in small plots in Uzbekistan or India where workers still pick most cotton by hand."
-      ],
-      "takeaways": [
-       "Human harvesters can collect one hundred thousand bolls in eight seconds, while the robot picks only a single boll.",
-       "Economic margins for farmers are slim, making it unlikely that robots will replace human workers anytime soon."
-      ]
-     }
-    },
-    {
-     "id": "5971a3411ffd0197dc17deeb",
-     "source": "usm",
-     "title": "Gulf Blue® Navigator Selects Six Companies for 2027 Cohort",
-     "url": "https://www.usm.edu/news/2026/releases/gulf-blue-announces-fifth-cohort.php",
-     "date": "2026-12-18",
-     "image": "https://www.usm.edu/news/2026/_images/gulf-blue-vector-from-brittney.jpg",
-     "topic": "Robotics",
-     "brief": {
-      "paragraphs": [
-       "Six maritime technology companies will come to the Mississippi Gulf Coast in 2027 for the fifth Gulf Blue Navigator program. The accelerator works with businesses that already have technology in development and need a place to demonstrate it to potential customers.",
-       "This group will focus on the stretch of water closest to shore. A navigation system that works in open water can face very different conditions there. Waves break, the shape of the bottom changes, and suspended material can make it difficult for a camera to see. Equipment can also lose its connection to operators on land.",
-       "The program will give companies access to researchers, facilities and testing opportunities through Southern Miss and its partners. The U.S. Army Engineer Research and Development Center is helping support the effort. The companies will have opportunities to show how their equipment performs under coastal conditions and get feedback from people who might use it."
-      ],
-      "takeaways": [
-       "The program focuses on navigation, sensing and autonomous maritime systems.",
-       "Gulf Blue says 17 of the 24 companies it previously supported established a presence in Mississippi."
-      ]
-     }
-    },
-    {
-     "id": "ad473f0d66c388cda036d0c8",
-     "source": "aquila",
-     "title": "How Do Perceptual Exploration and Body Size Influence the Affordances of Stepping Over and Ducking Under Obstacles?",
-     "url": "https://aquila.usm.edu/masters_theses/1222/",
-     "date": "2026-12-15",
-     "image": "",
-     "publishedAt": "2026-12-15T17:34:26+00:00",
-     "guid": "3068f13a6e37be6d3f7c5b37",
-     "dateKind": "deposit",
-     "topic": "Virtual reality"
-    },
-    {
-     "id": "c7fed56e5966ad5b9150978b",
-     "source": "aquila",
-     "title": "Mask-Aware Conditional Diffusion Models for Image Inpainting",
-     "url": "https://aquila.usm.edu/masters_theses/1221/",
-     "date": "2026-12-15",
-     "image": "",
-     "publishedAt": "2026-12-15T17:34:21+00:00",
-     "guid": "4b4194c88cabf3412b5fe4a4",
-     "dateKind": "deposit",
-     "topic": "AI & ML",
-     "brief": {
-      "paragraphs": [
-       "How can a computer fill a hole in a picture more accurately? A Southern Miss thesis tested a change to the way an image model learns. During training, the model received a larger penalty for errors in the missing area of a picture.",
-       "The researcher held the model design and training schedule constant, then compared results on two sets of small images. Giving the missing area more attention helped in both tests, but by different amounts. The effect was much larger on the MNIST dataset than on CIFAR-10.",
-       "The comparison measured how closely reconstructed pixels matched the original. The results suggest the choice of weight needs to be tested for the particular images being restored."
-      ],
-      "takeaways": [
-       "The average squared error in the missing area fell by 39% in the reported MNIST tests.",
-       "On CIFAR-10, the reported improvement on that measure was 8.21%."
-      ]
-     }
-    },
-    {
-     "id": "f49e0a3ca78b2dc8b0b12834",
-     "source": "aquila",
-     "title": "Integrating Sentiment and Technical Signals for Short-Term Stock Direction Prediction",
-     "url": "https://aquila.usm.edu/masters_theses/1220/",
-     "date": "2026-12-15",
-     "image": "",
-     "publishedAt": "2026-12-15T17:34:16+00:00",
-     "guid": "98c10d2ac8d1bac8111628e1",
-     "dateKind": "deposit",
-     "topic": "AI & ML"
-    },
-    {
-     "id": "03eb84fdf38d125d3c305f19",
-     "source": "aquila",
-     "title": "Flood Driver Dependence and Vulnerability-informed Mitigation Prioritization Using Machine Learning Models",
-     "url": "https://aquila.usm.edu/masters_theses/1215/",
-     "date": "2026-12-15",
-     "image": "",
-     "publishedAt": "2026-12-15T17:33:50+00:00",
-     "guid": "514a1413389c7c4779f0e3fe",
-     "dateKind": "deposit",
-     "topic": "AI & ML",
-     "brief": {
-      "paragraphs": [
-       "A Southern Miss study of Moss Point, Mississippi, asked which neighborhoods should be first in line for flood prevention work. The federal map the city uses leaves out many places that residents say flood repeatedly. The researcher compared that map with a second picture of flooding built from 158 locations identified by local participants.",
-       "The study examined decades of rainfall, river flow and storm surge records. Heavy rain and elevated coastal water were the most important combination. They tended to occur together in summer and fall, when tropical weather affects the Gulf Coast.",
-       "Three machine learning methods helped identify places where flooding was more likely. The researcher then combined those estimates with seven measures of how vulnerable residents were to the effects of a flood. Ward 4 emerged as the highest priority under the main calculation. Changing the importance assigned to individual factors changed the ordering of the wards."
-      ],
-      "takeaways": [
-       "Using locally reported flood sites changed which features of the landscape best predicted risk.",
-       "Four of the six most extreme overlapping events coincided with named tropical storms."
-      ]
-     }
-    },
-    {
-     "id": "e4b4e8f621869f4a8874103b",
-     "source": "usm",
-     "title": "Graduate Students Showcase Research at 3MT® Competition",
-     "url": "https://www.usm.edu/news/2026/releases/graduate-students-3mt-competition2026.php",
-     "date": "2026-12-14",
-     "image": "https://www.usm.edu/news/2026/_images/3mt-winners-pres-dean.jpg",
-     "topic": "Virtual reality"
-    },
-    {
-     "id": "e3edb73870a519e926d40e4e",
-     "source": "usm",
-     "title": "Southern Miss Students Turn Ideas into Innovation at Record-Breaking Hatchathon 2026",
-     "url": "https://www.usm.edu/news/2026/releases/hatchathon-2026.php",
-     "date": "2026-11-23",
-     "image": "https://www.usm.edu/news/2026/_images/2026-hatchathon.jpeg",
-     "topic": "Software engineering",
-     "brief": {
-      "paragraphs": [
-       "Three Southern Miss students won the $3,000 grand prize at Hatchathon 2026 with GG, a rehabilitation system that uses sensors to help physical therapists follow a patient’s recovery at home. Sakshyam Sigdel, Aayusha Niroula and Prasant Koirala developed the project during a weeklong competition.",
-       "Teams had seven days to turn an idea into a working prototype they could demonstrate to judges. Industry mentors helped participants test their assumptions and work through technical problems before the final demonstrations. The two strongest teams in each of four categories then advanced to a live final.",
-       "The categories gave students several ways to apply computing skills. One focused on using AI and data analysis in health and biology. Others asked students to address Gulf Coast industry needs, update older technology or solve everyday problems for people on campus. The Southern Miss Center for Entrepreneurship and VOXO organized the competition together."
-      ],
-      "takeaways": [
-       "Participation rose from 26 teams in 2025 to 48 in 2026.",
-       "Eight teams advanced to compete for the overall prize."
-      ]
-     }
-    },
-    {
-     "id": "f3508d74a969569290043c19",
-     "source": "usm",
-     "title": "Huntington Bank Invests in Center for Entrepreneurship to Expand Innovation Opportunities at Southern Miss",
-     "url": "https://www.usm.edu/news/2026/releases/center-for-entrepreneurship-huntington-bank-donation.php",
-     "date": "2026-11-17",
-     "image": "https://www.usm.edu/news/2026/_images/huntington-bank-release.jpg",
-     "topic": "Software engineering"
-    },
-    {
-     "id": "a3d245f80994f06bbed1b173",
-     "source": "usm",
-     "title": "Southern Miss Research Day Highlights University Scholarship and Collaboration",
-     "url": "https://www.usm.edu/news/2026/releases/research-day-2026.php",
-     "date": "2026-11-16",
-     "image": "https://www.usm.edu/news/2026/_images/research-day-2.jpg",
-     "topic": "Robotics",
-     "brief": {
-      "paragraphs": [
-       "A camera that can work underwater gives researchers a way to observe the Gulf from a different perspective. Underwater video was among the technologies Southern Miss demonstrated during its annual Research Day on November 6. The gathering took place in Ocean Springs at the Marine Education Center.",
-       "The event connected people who work on problems ranging from computer engineering to coastal science and crowd safety. Jose Martinez, a computer science and computer engineering professor, joined Kelly Darnell of the Gulf Coast Research Laboratory and Stacey Hall of the university’s sports safety center for a panel moderated by Leila Hamdan.",
-       "Later sessions covered how researchers move ideas into practice and collaborate across departments. The afternoon showcase gave participants a closer look at that work through research posters, live demonstrations, exhibits and visits to university laboratories. Projects included engineering, health, education and marine science."
-      ],
-      "takeaways": [
-       "Coastal demonstrations included uncrewed maritime systems and the operation of research vessels.",
-       "Tours included the university’s aquaculture center and aquatic toxicology lab."
-      ]
-     }
-    }
-   ],
-   "highlights": [
-    {
-     "id": "922bffab3b202df66ec89ee5",
-     "source": "mstoday",
-     "title": "AI is here. Are Mississippi teachers and students ready?",
-     "url": "https://mississippitoday.org/2026/12/16/ai-mississippi-k12-teachers/",
-     "date": "2026-12-16",
-     "publishedAt": "2026-12-16T14:00:00+00:00",
-     "guid": "a2edc44e9a5dcc7f5e797bdd",
-     "topic": "AI & ML",
-     "image": "",
-     "fullFeed": true,
-     "brief": {
-      "paragraphs": [
-       "Superintendent Chris Chism asked Claude to generate a coordinate graph for students at Pearl Public School District on December 7. Governor Tate Reeves established a taskforce in May that created a statewide framework for AI implementation.",
-       "Chism allows teachers to decide how to implement tools while encouraging them to assist with lesson planning and grading. The district maintains its own private server so teachers can upload student information without fearing privacy compromises."
-      ],
-      "takeaways": [
-       "Chism created AI models that reduced a ten-day contract bidding process down to just ten minutes.",
-       "Students now write three times more in class because they receive instant feedback instead of waiting a week."
-      ]
-     }
-    },
-    {
-     "id": "0eb233c4f6143c84dee1561c",
-     "source": "msstate",
-     "title": "MSU’s Li receives national fellowship to build AI system for assessing aging offshore Gulf infrastructure",
-     "url": "https://www.msstate.edu/newsroom/article/2026/12/msus-li-receives-national-fellowship-build-ai-system-assessing-aging",
-     "date": "2026-12-15",
-     "image": "https://www.msstate.edu/sites/www.msstate.edu/files/styles/msstatedrupal_large/public/2026-12/Gang%20Li_FEATURED.jpg?itok=Gueb2Y5o",
-     "publishedAt": "2026-12-15T16:11:46+00:00",
-     "topic": "AI & ML"
-    },
-    {
-     "id": "cb14a9210d9ce6c9a45a2b86",
-     "source": "mstoday",
-     "title": "Hattiesburg mayor voices opposition to data center for industrial park",
-     "url": "https://mississippitoday.org/2026/12/10/hattiesburg-data-center-mayor-barker/",
-     "date": "2026-12-10",
-     "publishedAt": "2026-12-10T21:08:44+00:00",
-     "guid": "bd7bdbc7a7580ddb798e6002",
-     "topic": "Data & systems",
-     "image": "",
-     "fullFeed": true
-    },
-    {
-     "id": "693fee052029c89c323b1a81",
-     "source": "mstoday",
-     "title": "Prado submits MDEQ application for Chickasaw County data center",
-     "url": "https://mississippitoday.org/2026/12/03/prado-data-center-chickasaw-county/",
-     "date": "2026-12-03",
-     "publishedAt": "2026-12-03T20:51:25+00:00",
-     "guid": "068900a9511e40ac4c4e6fb4",
-     "topic": "Data & systems",
-     "image": "",
-     "fullFeed": true
-    },
-    {
-     "id": "0ad4d12b2708562e5f244131",
-     "source": "mstoday",
-     "title": "Crews are cleaning SpaceXSI chemical spill in Southaven as data center company faces another environmental issue",
-     "url": "https://mississippitoday.org/2026/11/16/spacexsi-chemical-spill-southaven-data-center/",
-     "date": "2026-11-16",
-     "publishedAt": "2026-11-16T22:03:29+00:00",
-     "guid": "5a199bb09eac588b9ae8d135",
-     "topic": "Data & systems",
-     "image": "",
-     "fullFeed": true
-    },
-    {
-     "id": "45327f28ea32fdb8e1f3cbb5",
-     "source": "mstoday",
-     "title": "State permit board rejects appeal of SpaceXAI air permits in Southaven",
-     "url": "https://mississippitoday.org/2026/11/12/spacexai-air-permits-data-center-southaven/",
-     "date": "2026-11-12",
-     "publishedAt": "2026-11-12T17:00:00+00:00",
-     "guid": "7933c6589e85af455eae5e6b",
-     "topic": "Data & systems",
-     "image": "",
-     "fullFeed": true
-    },
-    {
-     "id": "8b7597ce1115bf7438aa7e84",
-     "source": "mstoday",
-     "title": "Entergy argues data centers are net positive for Mississippi electric customers",
-     "url": "https://mississippitoday.org/2026/11/03/data-centers-entergy-rates-planning/",
-     "date": "2026-11-03",
-     "publishedAt": "2026-11-03T17:51:03+00:00",
-     "guid": "cc2667d74c0a842a4c800aec",
-     "topic": "Data & systems",
-     "image": "",
-     "fullFeed": true
-    },
-    {
-     "id": "99dfd07d9a8aa493becbcdcb",
-     "source": "mstoday",
-     "title": "Jackson business leaders urged to base data center opinions ‘on the facts’",
-     "url": "https://mississippitoday.org/2026/10/28/jackson-business-leaders-urged-to-base-data-center-opinions-on-the-facts/",
-     "date": "2026-10-28",
-     "publishedAt": "2026-10-28T19:43:48+00:00",
-     "guid": "47d6dbad3f13d400763c10c7",
-     "topic": "Data & systems",
-     "image": "",
-     "fullFeed": true
-    },
-    {
-     "id": "c499a2cab8fdb4bca335aced",
-     "source": "its",
-     "title": "Mississippi Announces Partnership with InnovateUS to Bring Responsible AI Training to All State Employees",
-     "url": "https://www.its.ms.gov/node/1132",
-     "date": "2026-10-19",
-     "image": "",
-     "publishedAt": "2026-10-20T02:09:38+00:00",
-     "topic": "AI & ML"
-    },
-    {
-     "id": "5cddc890d8e37171464fd5c9",
-     "source": "its",
-     "title": "Governor Reeves Proclaims October 2026 as Cybersecurity Awareness Month",
-     "url": "https://www.its.ms.gov/node/1131",
-     "date": "2026-10-19",
-     "image": "",
-     "publishedAt": "2026-10-19T18:14:14+00:00",
-     "topic": "Cybersecurity"
-    },
-    {
-     "id": "9bc5b7e53e5f9122c2d1cb4c",
-     "source": "mstoday",
-     "title": "Under attack: State looks to harden cybersecurity as AI changes the game",
-     "url": "https://mississippitoday.org/2026/10/14/under-attack-state-looks-to-harden-cybersecurity-as-ai-changes-the-game/",
-     "date": "2026-10-14",
-     "publishedAt": "2026-10-14T11:00:00+00:00",
-     "guid": "915bdadeb9199b6a75d3501c",
-     "topic": "Cybersecurity",
-     "image": "",
-     "fullFeed": true
-    },
-    {
-     "id": "0c8e7adcfbe6e9d75308618d",
-     "source": "its",
-     "title": "Mississippi is Recognized as a Top-Performing State in the 2026 Digital States Survey by the Center for Digital Government",
-     "url": "https://www.its.ms.gov/node/1129",
-     "date": "2026-09-30",
-     "image": "",
-     "publishedAt": "2026-09-30T22:58:30+00:00",
-     "topic": "Data & systems"
-    },
-    {
-     "id": "c3f923e73e77ea07253f1931",
-     "source": "usm",
-     "title": "Southern Miss Receives Coursera Engagement Excellence Award",
-     "url": "https://www.usm.edu/news/2026/releases/coursera-engagement-excellence-award.php",
-     "date": "2026-09-29",
-     "image": "https://www.usm.edu/news/2026/_images/coursera-regional-winner-engagement-excellence.jpg",
-     "topic": "Software engineering"
-    },
-    {
-     "id": "57f0b6487aa0b8348a90fee0",
-     "source": "usm",
-     "title": "Southern Miss Students Earn National Recognition at 2026 RoboSub Competition",
-     "url": "https://www.usm.edu/news/2026/releases/robosub-competition.php",
-     "date": "2026-08-03",
-     "image": "https://www.usm.edu/news/2026/_images/robo-competition.jpeg",
+     "publishedAt": "2026-12-28T10:30:00+00:00",
+     "guid": "60c40313831d35ef0ceee590",
      "topic": "Robotics"
     },
     {
-     "id": "ba5cc0c74bdf4cbf39adb6c5",
-     "source": "usm",
-     "title": "Southern Miss Online Cybersecurity Program Recognized by Forbes Advisor",
-     "url": "https://www.usm.edu/news/2026/releases/cybersecurity-program.php",
-     "date": "2026-07-07",
-     "image": "https://www.usm.edu/news/2026/_images/admin-building.jpeg",
+     "id": "3c05e7288c3d9199c714ec2a",
+     "source": "wired",
+     "title": "The Most Dangerous People on the Internet in 2026",
+     "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+     "date": "2026-12-28",
+     "image": "",
+     "publishedAt": "2026-12-28T10:00:00+00:00",
+     "guid": "e2d1a98a09e3cdcedfe31fa6",
      "topic": "Cybersecurity"
-    }
-   ]
-  },
-  {
-   "day": "2026-12-27",
-   "policy": 2,
-   "reader": 0,
-   "builtAt": "2026-12-28T01:25:34+00:00",
-   "lastCheckedAt": "2026-12-28T01:25:34+00:00",
-   "releaseAt": "2026-12-27T12:00:00+00:00",
-   "checked": {
-    "usm": "2026-12-27",
-    "mississippi": "2026-12-27",
-    "world": "2026-12-27"
-   },
-   "complete": true,
-   "sources": [
-    "aquila",
-    "ars",
-    "bair",
-    "bbc",
-    "cloudflare",
-    "cmu",
-    "deepmind",
-    "eth",
-    "github",
-    "google",
-    "governor",
-    "hpc",
-    "ieee",
-    "its",
-    "linux",
-    "mc",
-    "meta",
-    "mit",
-    "msresearch",
-    "msstate",
-    "mstoday",
-    "muw",
-    "ncs4",
-    "ncsc",
-    "nist",
-    "nvidia",
-    "openai",
-    "python",
-    "quanta",
-    "rust",
-    "stennis",
-    "tc",
-    "tr",
-    "usm",
-    "verge",
-    "wired"
-   ],
-   "stories": [
+    },
+    {
+     "id": "2ac6aae8756b171ad5f72a49",
+     "source": "tc",
+     "title": "Can a word-guessing game keep AI under control?",
+     "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+     "date": "2026-12-28",
+     "image": "",
+     "publishedAt": "2026-12-28T08:55:00+00:00",
+     "guid": "ed219541f220d17387388f6a",
+     "topic": "AI & ML"
+    },
     {
      "id": "d3b691e6aeca8e1c76c0355f",
      "source": "bbc",
@@ -663,17 +263,6 @@
      "topic": "AI & ML"
     },
     {
-     "id": "20a792c9bd2f38bf9f860b1a",
-     "source": "wired",
-     "title": "It’s Official. I’m a Widget Guy Now",
-     "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-     "date": "2026-12-27",
-     "image": "",
-     "publishedAt": "2026-12-27T10:30:00+00:00",
-     "guid": "a3c101e66394a7224bf12cbe",
-     "topic": "AI & ML"
-    },
-    {
      "id": "fd16249d8def3f7a0624c34f",
      "source": "python",
      "title": "Modernising speed.python.org",
@@ -683,61 +272,6 @@
      "publishedAt": "2026-12-27T00:00:00+00:00",
      "guid": "c77a548ccaf8550ce079b5ec",
      "topic": "Software engineering"
-    },
-    {
-     "id": "58df1afe6e3be468374558d7",
-     "source": "tc",
-     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-     "date": "2026-12-26",
-     "image": "",
-     "publishedAt": "2026-12-26T18:25:12+00:00",
-     "guid": "a7ea91c7fab462d1fcbd5d4c",
-     "topic": "AI & ML"
-    },
-    {
-     "id": "5fd4f95d2347bd6fbd0e529d",
-     "source": "ieee",
-     "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
-     "url": "https://spectrum.ieee.org/analog-ai-chips",
-     "date": "2026-12-26",
-     "image": "https://spectrum.ieee.org/media-library/abstract-colored-waves-and-translucent-rectangles-on-a-dark-textured-background.png?id=68935925&width=980",
-     "publishedAt": "2026-12-26T15:00:02+00:00",
-     "guid": "7d3d80ad45da7904596b950d",
-     "topic": "Hardware"
-    },
-    {
-     "id": "251582c2130550716a7ac471",
-     "source": "bbc",
-     "title": "Boxing Day sales footfall down 11% year on year",
-     "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo",
-     "date": "2026-12-26",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
-     "publishedAt": "2026-12-26T13:45:48+00:00",
-     "guid": "e9e86aaffe3af5a6b75436a4",
-     "topic": "Software engineering"
-    },
-    {
-     "id": "5e6cec6fe61847c22cf8dc3e",
-     "source": "wired",
-     "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
-     "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
-     "date": "2026-12-26",
-     "image": "",
-     "publishedAt": "2026-12-26T12:00:00+00:00",
-     "guid": "714a04e750d525ffa04e68c2",
-     "topic": "Hardware"
-    },
-    {
-     "id": "2bcc0f7ce8a00ef6b4e1f616",
-     "source": "wired",
-     "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-     "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-     "date": "2026-12-26",
-     "image": "",
-     "publishedAt": "2026-12-26T10:30:00+00:00",
-     "guid": "bd6409ef64c9082d453c13f6",
-     "topic": "AI & ML"
     },
     {
      "id": "76f20a439600c548d4d18e57",
@@ -1045,6 +579,18 @@
      "publishedAt": "2026-10-14T11:00:00+00:00",
      "guid": "915bdadeb9199b6a75d3501c",
      "topic": "Cybersecurity",
+     "image": "",
+     "fullFeed": true
+    },
+    {
+     "id": "883c4e1fd871b4c169a223f0",
+     "source": "mstoday",
+     "title": "Southaven Police Department took millions from Musk-backed companies. It wanted drones and Flock cameras.",
+     "url": "https://mississippitoday.org/2026/10/07/southaven-police-department-musk-flock-cameras-drones/",
+     "date": "2026-10-07",
+     "publishedAt": "2026-10-07T19:47:08+00:00",
+     "guid": "45532ef615efe68479b3a8d5",
+     "topic": "AI & ML",
      "image": "",
      "fullFeed": true
     },
