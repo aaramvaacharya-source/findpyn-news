@@ -5,8 +5,8 @@
    "day": "2026-12-29",
    "policy": 2,
    "reader": 0,
-   "builtAt": "2026-12-29T12:53:11+00:00",
-   "lastCheckedAt": "2026-12-29T12:53:11+00:00",
+   "builtAt": "2026-12-29T20:52:59+00:00",
+   "lastCheckedAt": "2026-12-29T20:52:59+00:00",
    "releaseAt": "2026-12-29T12:00:00+00:00",
    "checked": {
     "usm": "2026-12-29",
@@ -54,6 +54,50 @@
     "wired"
    ],
    "stories": [
+    {
+     "id": "f7dce330e94eb91cb345f899",
+     "source": "tc",
+     "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+     "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+     "date": "2026-12-29",
+     "image": "",
+     "publishedAt": "2026-12-29T20:15:00+00:00",
+     "guid": "473832bc3ec19659d5ad2fe0",
+     "topic": "Robotics"
+    },
+    {
+     "id": "3efabfa67510b5d0d49593fe",
+     "source": "tc",
+     "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+     "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+     "date": "2026-12-29",
+     "image": "",
+     "publishedAt": "2026-12-29T19:44:30+00:00",
+     "guid": "2269b87a69b256ef3900ad65",
+     "topic": "Hardware"
+    },
+    {
+     "id": "f5e9e9b24d141b7b3a72b91e",
+     "source": "tc",
+     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+     "date": "2026-12-29",
+     "image": "",
+     "publishedAt": "2026-12-29T16:05:00+00:00",
+     "guid": "98d2d055ef4272efbdb4694b",
+     "topic": "Robotics"
+    },
+    {
+     "id": "7a234d8e4e840197b0bd84dd",
+     "source": "tc",
+     "title": "AI will get cheaper to use, and pricier to build, in 2027",
+     "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+     "date": "2026-12-29",
+     "image": "",
+     "publishedAt": "2026-12-29T15:45:00+00:00",
+     "guid": "82b08d61c3a35c674b36d78b",
+     "topic": "AI & ML"
+    },
     {
      "id": "3d2ba9bb83ea111f12df8b04",
      "source": "wired",
@@ -154,17 +198,6 @@
      "topic": "Cybersecurity"
     },
     {
-     "id": "43df7272ba344cd0e4518e77",
-     "source": "tc",
-     "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-     "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
-     "date": "2026-12-28",
-     "image": "",
-     "publishedAt": "2026-12-28T15:00:00+00:00",
-     "guid": "8f248b762d0e2e3dfa4028f7",
-     "topic": "Cybersecurity"
-    },
-    {
      "id": "e6dde0f045f23d857ad6ed44",
      "source": "ars",
      "title": "2026 was the year that AI changed security forever",
@@ -220,17 +253,6 @@
      "topic": "Cybersecurity"
     },
     {
-     "id": "2ac6aae8756b171ad5f72a49",
-     "source": "tc",
-     "title": "Can a word-guessing game keep AI under control?",
-     "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-     "date": "2026-12-28",
-     "image": "",
-     "publishedAt": "2026-12-28T08:55:00+00:00",
-     "guid": "ed219541f220d17387388f6a",
-     "topic": "AI & ML"
-    },
-    {
      "id": "d3b691e6aeca8e1c76c0355f",
      "source": "bbc",
      "title": "Indian courts have more than 50 million pending cases - can AI help?",
@@ -242,17 +264,6 @@
      "topic": "AI & ML"
     },
     {
-     "id": "4d1c6e8a2822b475e403fa47",
-     "source": "tc",
-     "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-     "date": "2026-12-27",
-     "image": "",
-     "publishedAt": "2026-12-27T22:15:00+00:00",
-     "guid": "f06b139d5290f4d68b04e21d",
-     "topic": "Hardware"
-    },
-    {
      "id": "3a4b06ec4c6c96ad1f94ba35",
      "source": "bbc",
      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
@@ -262,17 +273,6 @@
      "publishedAt": "2026-12-27T21:55:02+00:00",
      "guid": "fb12cc2a1c60507f2e386d76",
      "topic": "Hardware"
-    },
-    {
-     "id": "e2462f65d381094975ba2074",
-     "source": "tc",
-     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-     "date": "2026-12-27",
-     "image": "",
-     "publishedAt": "2026-12-27T19:32:22+00:00",
-     "guid": "ad56f1cd2d2bf8de449db650",
-     "topic": "Cybersecurity"
     },
     {
      "id": "76f20a439600c548d4d18e57",
