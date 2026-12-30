@@ -5,8 +5,8 @@
    "day": "2026-12-30",
    "policy": 2,
    "reader": 0,
-   "builtAt": "2026-12-30T17:51:19+00:00",
-   "lastCheckedAt": "2026-12-30T17:51:19+00:00",
+   "builtAt": "2026-12-30T23:50:22+00:00",
+   "lastCheckedAt": "2026-12-30T23:50:22+00:00",
    "releaseAt": "2026-12-30T12:00:00+00:00",
    "checked": {
     "usm": "2026-12-30",
@@ -85,6 +85,17 @@
      "publishedAt": "2026-12-30T13:00:27+00:00",
      "guid": "b8b667d26a1214ca519c8ba8",
      "topic": "Software engineering"
+    },
+    {
+     "id": "097efb9d640c9bf55a070ea2",
+     "source": "ncsc",
+     "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+     "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+     "date": "2026-12-30",
+     "image": "",
+     "publishedAt": "2026-12-30T12:00:00+00:00",
+     "guid": "9659a2fdd904ce578d768710",
+     "topic": "Cybersecurity"
     },
     {
      "id": "b036429202ece5acd17ca316",
@@ -206,17 +217,6 @@
      "publishedAt": "2026-12-29T10:00:00+00:00",
      "guid": "f035bc2f3bf76ebbe17a9205",
      "topic": "Cybersecurity"
-    },
-    {
-     "id": "b04f35e8d56b0d896b931bc7",
-     "source": "tc",
-     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-     "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-     "date": "2026-12-28",
-     "image": "",
-     "publishedAt": "2026-12-28T22:30:28+00:00",
-     "guid": "f433a22456765f2738bc582e",
-     "topic": "AI & ML"
     },
     {
      "id": "76f20a439600c548d4d18e57",
