@@ -5,8 +5,8 @@
    "day": "2026-12-29",
    "policy": 2,
    "reader": 0,
-   "builtAt": "2026-12-29T20:52:59+00:00",
-   "lastCheckedAt": "2026-12-29T20:52:59+00:00",
+   "builtAt": "2026-12-30T01:59:33+00:00",
+   "lastCheckedAt": "2026-12-30T01:59:33+00:00",
    "releaseAt": "2026-12-29T12:00:00+00:00",
    "checked": {
     "usm": "2026-12-29",
@@ -54,6 +54,28 @@
     "wired"
    ],
    "stories": [
+    {
+     "id": "4c4342721f9b8cb0ecc8d263",
+     "source": "tc",
+     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+     "date": "2026-12-29",
+     "image": "",
+     "publishedAt": "2026-12-30T00:02:26+00:00",
+     "guid": "50304a584804ad5b9b434aeb",
+     "topic": "AI & ML"
+    },
+    {
+     "id": "048fb5afdeea23ac46e66ea1",
+     "source": "tc",
+     "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+     "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+     "date": "2026-12-29",
+     "image": "",
+     "publishedAt": "2026-12-29T23:23:56+00:00",
+     "guid": "b3e26e2101cac3aa1ffc264e",
+     "topic": "Cybersecurity"
+    },
     {
      "id": "f7dce330e94eb91cb345f899",
      "source": "tc",
@@ -143,28 +165,6 @@
      "topic": "AI & ML"
     },
     {
-     "id": "a66954c91b745ed2d30fbcee",
-     "source": "tc",
-     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-     "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-     "date": "2026-12-28",
-     "image": "",
-     "publishedAt": "2026-12-28T20:33:01+00:00",
-     "guid": "6671fd5762138160e9e3a11d",
-     "topic": "AI & ML"
-    },
-    {
-     "id": "0b04da3f09221c859bdfc71f",
-     "source": "tc",
-     "title": "How Hinge is courting an AI-wary Gen Z",
-     "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-     "date": "2026-12-28",
-     "image": "",
-     "publishedAt": "2026-12-28T19:08:14+00:00",
-     "guid": "89c60a5dc7aa4c7431dbc29e",
-     "topic": "AI & ML"
-    },
-    {
      "id": "484afce357f16fd0a3ddebf2",
      "source": "meta",
      "title": "Astryx: Building a Design System With the Community",
@@ -251,28 +251,6 @@
      "publishedAt": "2026-12-28T10:00:00+00:00",
      "guid": "e2d1a98a09e3cdcedfe31fa6",
      "topic": "Cybersecurity"
-    },
-    {
-     "id": "d3b691e6aeca8e1c76c0355f",
-     "source": "bbc",
-     "title": "Indian courts have more than 50 million pending cases - can AI help?",
-     "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro",
-     "date": "2026-12-27",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5028/live/08dc2880-ec79-11f1-b727-2d378a913087.jpg",
-     "publishedAt": "2026-12-28T00:20:31+00:00",
-     "guid": "0d5f15d4aeb4f80cad478899",
-     "topic": "AI & ML"
-    },
-    {
-     "id": "3a4b06ec4c6c96ad1f94ba35",
-     "source": "bbc",
-     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-     "date": "2026-12-27",
-     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-     "publishedAt": "2026-12-27T21:55:02+00:00",
-     "guid": "fb12cc2a1c60507f2e386d76",
-     "topic": "Hardware"
     },
     {
      "id": "76f20a439600c548d4d18e57",
