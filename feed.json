@@ -2,6 +2,712 @@
  "version": 1,
  "editions": [
   {
+   "day": "2026-12-31",
+   "policy": 2,
+   "reader": 0,
+   "builtAt": "2026-12-31T06:57:33+00:00",
+   "lastCheckedAt": "2026-12-31T06:57:33+00:00",
+   "releaseAt": "2026-12-31T12:00:00+00:00",
+   "checked": {
+    "usm": "2026-12-31",
+    "mississippi": "2026-12-31",
+    "world": "2026-12-31"
+   },
+   "complete": true,
+   "sources": [
+    "aquila",
+    "ars",
+    "bair",
+    "bbc",
+    "cloudflare",
+    "cmu",
+    "deepmind",
+    "eth",
+    "github",
+    "google",
+    "governor",
+    "hpc",
+    "ieee",
+    "its",
+    "linux",
+    "mc",
+    "mda",
+    "meta",
+    "mit",
+    "msresearch",
+    "msstate",
+    "mstoday",
+    "muw",
+    "ncs4",
+    "ncsc",
+    "nist",
+    "nvidia",
+    "openai",
+    "python",
+    "quanta",
+    "rust",
+    "stennis",
+    "tc",
+    "tr",
+    "usm",
+    "verge",
+    "wired"
+   ],
+   "stories": [
+    {
+     "id": "ba84cdee5e88bea5f6136701",
+     "source": "github",
+     "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+     "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+     "date": "2026-12-30",
+     "image": "https://blog.github.com/media/blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/header.png",
+     "publishedAt": "2026-12-30T16:00:00+00:00",
+     "guid": "65133ad1a7f1db45f1f10557",
+     "topic": "Software engineering",
+     "summary": {
+      "kind": "brief",
+      "text": "GitHub’s most-read guides show how developers can run several coding agents in one repository, sort incoming issues and keep documentation up to date."
+     }
+    },
+    {
+     "id": "3e6b1d8bc0d5f94cf87d3c36",
+     "source": "ieee",
+     "title": "Top Tech 2027",
+     "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+     "date": "2026-12-30",
+     "image": "https://spectrum.ieee.org/media-library/colorful-tech-poster-reading-top-tech-2027-innovation-in-interesting-times.png?id=69049141&width=980",
+     "publishedAt": "2026-12-30T13:51:35+00:00",
+     "guid": "dfc027882e1e5bb82d981e4e",
+     "topic": "Data & systems",
+     "summary": {
+      "kind": "brief",
+      "text": "IEEE Spectrum looks ahead to robots that roll instead of walk, new designs for data centers and a proposal to tap energy from underwater volcanoes."
+     }
+    },
+    {
+     "id": "68e7d33af5491c196c92ee6b",
+     "source": "ars",
+     "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+     "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+     "date": "2026-12-30",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
+     "publishedAt": "2026-12-30T13:00:27+00:00",
+     "guid": "b8b667d26a1214ca519c8ba8",
+     "topic": "Software engineering",
+     "summary": {
+      "kind": "brief",
+      "text": "In this opinion piece, Ars Technica examines what happens when a software update leaves a household device unable to do its most basic job."
+     }
+    },
+    {
+     "id": "097efb9d640c9bf55a070ea2",
+     "source": "ncsc",
+     "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+     "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+     "date": "2026-12-30",
+     "image": "",
+     "publishedAt": "2026-12-30T12:00:00+00:00",
+     "guid": "9659a2fdd904ce578d768710",
+     "topic": "Cybersecurity",
+     "summary": {
+      "kind": "brief",
+      "text": "Following a U.S. advisory, Britain’s National Cyber Security Centre urged organizations to start planning their move to quantum-resistant encryption."
+     }
+    },
+    {
+     "id": "b036429202ece5acd17ca316",
+     "source": "wired",
+     "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+     "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
+     "date": "2026-12-30",
+     "image": "",
+     "publishedAt": "2026-12-30T11:30:00+00:00",
+     "guid": "db041bd075f7d3f9692d2679",
+     "topic": "Robotics",
+     "summary": {
+      "kind": "brief",
+      "text": "WIRED tested 17 vacuums to see which models could pick up stubborn pet fur, including short, coarse hairs that many machines struggle to remove."
+     }
+    },
+    {
+     "id": "ea0cbc26b9021e27952c0e9c",
+     "source": "wired",
+     "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+     "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+     "date": "2026-12-30",
+     "image": "",
+     "publishedAt": "2026-12-30T11:00:00+00:00",
+     "guid": "cfdc7f618a5ac1971e13226d",
+     "topic": "Cybersecurity",
+     "summary": {
+      "kind": "brief",
+      "text": "An AI assistant that works across several apps can combine details about your life that a tracker on a single website would never see."
+     }
+    },
+    {
+     "id": "4c4342721f9b8cb0ecc8d263",
+     "source": "tc",
+     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+     "date": "2026-12-29",
+     "image": "",
+     "publishedAt": "2026-12-30T00:02:26+00:00",
+     "guid": "50304a584804ad5b9b434aeb",
+     "topic": "AI & ML",
+     "summary": {
+      "kind": "brief",
+      "text": "TechCrunch reports that Meta’s Alexandr Wang privately predicted AI could outperform people at building businesses, even as Mark Zuckerberg emphasized helping workers."
+     }
+    },
+    {
+     "id": "048fb5afdeea23ac46e66ea1",
+     "source": "tc",
+     "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+     "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+     "date": "2026-12-29",
+     "image": "",
+     "publishedAt": "2026-12-29T23:23:56+00:00",
+     "guid": "b3e26e2101cac3aa1ffc264e",
+     "topic": "Cybersecurity",
+     "summary": {
+      "kind": "brief",
+      "text": "TechCrunch reporters revisit investigations into defense, AI and electric vehicles, explaining how public records and confidential sources helped uncover the stories."
+     }
+    },
+    {
+     "id": "f7dce330e94eb91cb345f899",
+     "source": "tc",
+     "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+     "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+     "date": "2026-12-29",
+     "image": "",
+     "publishedAt": "2026-12-29T20:15:00+00:00",
+     "guid": "473832bc3ec19659d5ad2fe0",
+     "topic": "Robotics",
+     "summary": {
+      "kind": "brief",
+      "text": "XPeng plans to start mass production of its IRON robot in January 2027. Its CEO expects robot profits to surpass car profits within four years."
+     }
+    },
+    {
+     "id": "3efabfa67510b5d0d49593fe",
+     "source": "tc",
+     "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+     "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+     "date": "2026-12-29",
+     "image": "",
+     "publishedAt": "2026-12-29T19:44:30+00:00",
+     "guid": "2269b87a69b256ef3900ad65",
+     "topic": "Hardware",
+     "summary": {
+      "kind": "brief",
+      "text": "Future Ventures raised $275 million for its fifth fund. Despite strong demand after its SpaceX investment, the firm turned down additional money."
+     }
+    },
+    {
+     "id": "f5e9e9b24d141b7b3a72b91e",
+     "source": "tc",
+     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+     "date": "2026-12-29",
+     "image": "",
+     "publishedAt": "2026-12-29T16:05:00+00:00",
+     "guid": "98d2d055ef4272efbdb4694b",
+     "topic": "Robotics",
+     "summary": {
+      "kind": "brief",
+      "text": "Nvidia has backed more than 100 AI startups. TechCrunch tracks its largest investments across AI labs, robotics companies and other businesses."
+     }
+    },
+    {
+     "id": "7a234d8e4e840197b0bd84dd",
+     "source": "tc",
+     "title": "AI will get cheaper to use, and pricier to build, in 2027",
+     "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+     "date": "2026-12-29",
+     "image": "",
+     "publishedAt": "2026-12-29T15:45:00+00:00",
+     "guid": "82b08d61c3a35c674b36d78b",
+     "topic": "AI & ML",
+     "summary": {
+      "kind": "brief",
+      "text": "Investors expect more efficient models to drive down the cost of running AI. That could make it harder for developers to recover their infrastructure spending."
+     }
+    },
+    {
+     "id": "76f20a439600c548d4d18e57",
+     "source": "mstoday",
+     "title": "Mississippi State’s AI-powered, cotton-picking robot gins up big questions",
+     "url": "https://mississippitoday.org/2026/12/23/mississippi-state-ai-powered-cotton-picking-robots/",
+     "date": "2026-12-23",
+     "publishedAt": "2026-12-23T17:00:00+00:00",
+     "guid": "ab3d7bff70ddf3633a690ee7",
+     "topic": "Robotics",
+     "image": "",
+     "fullFeed": true,
+     "brief": {
+      "paragraphs": [
+       "Mississippi State University engineers are developing an autonomous robot to harvest cotton without using traditional gins. The machine uses metal fingers and AI memory to identify, grab, and retract bolls from open plants in fields.",
+       "Separating seeds from cotton manually is difficult, yet the specific system for handling harvested bolls remains undeveloped.",
+       "Professor Alex Thomasson taught the robot to recognize cotton bolls using pictures and an open source AI tool called YOLO. The device could potentially operate in small plots in Uzbekistan or India where workers still pick most cotton by hand."
+      ],
+      "takeaways": [
+       "Human harvesters can collect one hundred thousand bolls in eight seconds, while the robot picks only a single boll.",
+       "Economic margins for farmers are slim, making it unlikely that robots will replace human workers anytime soon."
+      ]
+     },
+     "summary": {
+      "kind": "brief",
+      "text": "Mississippi State engineers trained a robot to spot cotton bolls in photos. In the field, it uses metal fingers to pick them."
+     }
+    },
+    {
+     "id": "5971a3411ffd0197dc17deeb",
+     "source": "usm",
+     "title": "Gulf Blue® Navigator Selects Six Companies for 2027 Cohort",
+     "url": "https://www.usm.edu/news/2026/releases/gulf-blue-announces-fifth-cohort.php",
+     "date": "2026-12-18",
+     "image": "https://www.usm.edu/news/2026/_images/gulf-blue-vector-from-brittney.jpg",
+     "topic": "Robotics",
+     "brief": {
+      "paragraphs": [
+       "Six maritime technology companies will come to the Mississippi Gulf Coast in 2027 for the fifth Gulf Blue Navigator program. The accelerator works with businesses that already have technology in development and need a place to demonstrate it to potential customers.",
+       "This group will focus on the stretch of water closest to shore. A navigation system that works in open water can face very different conditions there. Waves break, the shape of the bottom changes, and suspended material can make it difficult for a camera to see. Equipment can also lose its connection to operators on land.",
+       "The program will give companies access to researchers, facilities and testing opportunities through Southern Miss and its partners. The U.S. Army Engineer Research and Development Center is helping support the effort. The companies will have opportunities to show how their equipment performs under coastal conditions and get feedback from people who might use it."
+      ],
+      "takeaways": [
+       "The program focuses on navigation, sensing and autonomous maritime systems.",
+       "Gulf Blue says 17 of the 24 companies it previously supported established a presence in Mississippi."
+      ]
+     },
+     "summary": {
+      "kind": "brief",
+      "text": "Six companies will test maritime technologies on the Mississippi Gulf Coast, including tools for navigation, sensing and autonomous operations in challenging coastal waters."
+     }
+    },
+    {
+     "id": "ad473f0d66c388cda036d0c8",
+     "source": "aquila",
+     "title": "How Do Perceptual Exploration and Body Size Influence the Affordances of Stepping Over and Ducking Under Obstacles?",
+     "url": "https://aquila.usm.edu/masters_theses/1222/",
+     "date": "2026-12-15",
+     "image": "",
+     "publishedAt": "2026-12-15T17:34:26+00:00",
+     "guid": "3068f13a6e37be6d3f7c5b37",
+     "dateKind": "deposit",
+     "topic": "Virtual reality",
+     "summary": {
+      "kind": "brief",
+      "text": "A Southern Miss study found that head movements helped predict how quickly people decided whether to clear a barrier, more than which choice they made."
+     }
+    },
+    {
+     "id": "c7fed56e5966ad5b9150978b",
+     "source": "aquila",
+     "title": "Mask-Aware Conditional Diffusion Models for Image Inpainting",
+     "url": "https://aquila.usm.edu/masters_theses/1221/",
+     "date": "2026-12-15",
+     "image": "",
+     "publishedAt": "2026-12-15T17:34:21+00:00",
+     "guid": "4b4194c88cabf3412b5fe4a4",
+     "dateKind": "deposit",
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "How can a computer fill a hole in a picture more accurately? A Southern Miss thesis tested a change to the way an image model learns. During training, the model received a larger penalty for errors in the missing area of a picture.",
+       "The researcher held the model design and training schedule constant, then compared results on two sets of small images. Giving the missing area more attention helped in both tests, but by different amounts. The effect was much larger on the MNIST dataset than on CIFAR-10.",
+       "The comparison measured how closely reconstructed pixels matched the original. The results suggest the choice of weight needs to be tested for the particular images being restored."
+      ],
+      "takeaways": [
+       "The average squared error in the missing area fell by 39% in the reported MNIST tests.",
+       "On CIFAR-10, the reported improvement on that measure was 8.21%."
+      ]
+     },
+     "summary": {
+      "kind": "brief",
+      "text": "A Southern Miss researcher trained an AI model to pay closer attention to missing parts of pictures. It filled gaps more accurately on both test datasets."
+     }
+    },
+    {
+     "id": "f49e0a3ca78b2dc8b0b12834",
+     "source": "aquila",
+     "title": "Integrating Sentiment and Technical Signals for Short-Term Stock Direction Prediction",
+     "url": "https://aquila.usm.edu/masters_theses/1220/",
+     "date": "2026-12-15",
+     "image": "",
+     "publishedAt": "2026-12-15T17:34:16+00:00",
+     "guid": "98c10d2ac8d1bac8111628e1",
+     "dateKind": "deposit",
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "Researchers tested if combining financial news sentiment with technical signals improves short-term stock prediction accuracy for the Invesco QQQ fund.",
+       "Forecasting next-day market direction remains difficult, and the added value of sentiment beyond standard technical indicators is not firmly established. The team selected 36 candidate predictors derived from FinBERT sentiment measures and technical indicators before reducing them to 16 using consensus feature selection."
+      ],
+      "takeaways": [
+       "The statistical analysis did not establish significant improvement despite the 16-feature consensus representation showing better results than the complete feature set."
+      ]
+     },
+     "summary": {
+      "kind": "brief",
+      "text": "Adding the tone of financial news to market data improved some forecasts for the QQQ fund, but the study found no statistically significant improvement."
+     }
+    },
+    {
+     "id": "03eb84fdf38d125d3c305f19",
+     "source": "aquila",
+     "title": "Flood Driver Dependence and Vulnerability-informed Mitigation Prioritization Using Machine Learning Models",
+     "url": "https://aquila.usm.edu/masters_theses/1215/",
+     "date": "2026-12-15",
+     "image": "",
+     "publishedAt": "2026-12-15T17:33:50+00:00",
+     "guid": "514a1413389c7c4779f0e3fe",
+     "dateKind": "deposit",
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "A Southern Miss study of Moss Point, Mississippi, asked which neighborhoods should be first in line for flood prevention work. The federal map the city uses leaves out many places that residents say flood repeatedly. The researcher compared that map with a second picture of flooding built from 158 locations identified by local participants.",
+       "The study examined decades of rainfall, river flow and storm surge records. Heavy rain and elevated coastal water were the most important combination. They tended to occur together in summer and fall, when tropical weather affects the Gulf Coast.",
+       "Three machine learning methods helped identify places where flooding was more likely. The researcher then combined those estimates with seven measures of how vulnerable residents were to the effects of a flood. Ward 4 emerged as the highest priority under the main calculation. Changing the importance assigned to individual factors changed the ordering of the wards."
+      ],
+      "takeaways": [
+       "Using locally reported flood sites changed which features of the landscape best predicted risk.",
+       "Four of the six most extreme overlapping events coincided with named tropical storms."
+      ]
+     },
+     "summary": {
+      "kind": "brief",
+      "text": "Researchers combined flood patterns with neighborhood vulnerability to help Moss Point prioritize prevention work in areas that federal flood maps often miss."
+     }
+    },
+    {
+     "id": "e4b4e8f621869f4a8874103b",
+     "source": "usm",
+     "title": "Graduate Students Showcase Research at 3MT® Competition",
+     "url": "https://www.usm.edu/news/2026/releases/graduate-students-3mt-competition2026.php",
+     "date": "2026-12-14",
+     "image": "https://www.usm.edu/news/2026/_images/3mt-winners-pres-dean.jpg",
+     "topic": "Virtual reality",
+     "summary": {
+      "kind": "brief",
+      "text": "Nine Southern Miss finalists had three minutes and one slide to explain their research to a general audience. Polymer science student Sarah Crowsey won."
+     }
+    },
+    {
+     "id": "e3edb73870a519e926d40e4e",
+     "source": "usm",
+     "title": "Southern Miss Students Turn Ideas into Innovation at Record-Breaking Hatchathon 2026",
+     "url": "https://www.usm.edu/news/2026/releases/hatchathon-2026.php",
+     "date": "2026-11-23",
+     "image": "https://www.usm.edu/news/2026/_images/2026-hatchathon.jpeg",
+     "topic": "Software engineering",
+     "brief": {
+      "paragraphs": [
+       "Three Southern Miss students won the $3,000 grand prize at Hatchathon 2026 with GG, a rehabilitation system that uses sensors to help physical therapists follow a patient’s recovery at home. Sakshyam Sigdel, Aayusha Niroula and Prasant Koirala developed the project during a weeklong competition.",
+       "Teams had seven days to turn an idea into a working prototype they could demonstrate to judges. Industry mentors helped participants test their assumptions and work through technical problems before the final demonstrations. The two strongest teams in each of four categories then advanced to a live final.",
+       "The categories gave students several ways to apply computing skills. One focused on using AI and data analysis in health and biology. Others asked students to address Gulf Coast industry needs, update older technology or solve everyday problems for people on campus. The Southern Miss Center for Entrepreneurship and VOXO organized the competition together."
+      ],
+      "takeaways": [
+       "Participation rose from 26 teams in 2025 to 48 in 2026.",
+       "Eight teams advanced to compete for the overall prize."
+      ]
+     },
+     "summary": {
+      "kind": "brief",
+      "text": "Among 48 teams, three Southern Miss students won the $3,000 grand prize for a sensor system that helps physical therapists track patients recovering at home."
+     }
+    },
+    {
+     "id": "f3508d74a969569290043c19",
+     "source": "usm",
+     "title": "Huntington Bank Invests in Center for Entrepreneurship to Expand Innovation Opportunities at Southern Miss",
+     "url": "https://www.usm.edu/news/2026/releases/center-for-entrepreneurship-huntington-bank-donation.php",
+     "date": "2026-11-17",
+     "image": "https://www.usm.edu/news/2026/_images/huntington-bank-release.jpg",
+     "topic": "Software engineering",
+     "summary": {
+      "kind": "brief",
+      "text": "A $250,000 gift will help Southern Miss expand support for students and faculty who want to turn an idea into a business."
+     }
+    }
+   ],
+   "highlights": [
+    {
+     "id": "bbb1f7dafe4d138f0425818b",
+     "source": "mda",
+     "title": "CoreWeave plans more than $6.1 billion multiyear investment in Ellisville",
+     "url": "https://mississippi.org/news/coreweave-plans-more-than-6-1-billion-investment-in-ellisville/",
+     "date": "2026-12-21",
+     "image": "https://mississippi.org/wp-content/uploads/MDA-MSORG-Coreweave.jpg",
+     "publishedAt": "2026-12-21T19:30:38+00:00",
+     "topic": "Data & systems",
+     "summary": {
+      "kind": "excerpt",
+      "text": "Under its multiyear agreement with the state of Mississippi, CoreWeave plans to invest more than $6.1 billion in phases tied to key project milestones."
+     }
+    },
+    {
+     "id": "922bffab3b202df66ec89ee5",
+     "source": "mstoday",
+     "title": "AI is here. Are Mississippi teachers and students ready?",
+     "url": "https://mississippitoday.org/2026/12/16/ai-mississippi-k12-teachers/",
+     "date": "2026-12-16",
+     "publishedAt": "2026-12-16T14:00:00+00:00",
+     "guid": "a2edc44e9a5dcc7f5e797bdd",
+     "topic": "AI & ML",
+     "image": "",
+     "fullFeed": true,
+     "brief": {
+      "paragraphs": [
+       "Superintendent Chris Chism asked Claude to generate a coordinate graph for students at Pearl Public School District on December 7. Governor Tate Reeves established a taskforce in May that created a statewide framework for AI implementation.",
+       "Chism allows teachers to decide how to implement tools while encouraging them to assist with lesson planning and grading. The district maintains its own private server so teachers can upload student information without fearing privacy compromises."
+      ],
+      "takeaways": [
+       "Chism created AI models that reduced a ten-day contract bidding process down to just ten minutes.",
+       "Students now write three times more in class because they receive instant feedback instead of waiting a week."
+      ]
+     },
+     "summary": {
+      "kind": "brief",
+      "text": "In Pearl, a superintendent showed teachers how to use Claude to build an interactive graph. Mississippi schools are weighing how to bring similar tools into classrooms."
+     }
+    },
+    {
+     "id": "0eb233c4f6143c84dee1561c",
+     "source": "msstate",
+     "title": "MSU’s Li receives national fellowship to build AI system for assessing aging offshore Gulf infrastructure",
+     "url": "https://www.msstate.edu/newsroom/article/2026/12/msus-li-receives-national-fellowship-build-ai-system-assessing-aging",
+     "date": "2026-12-15",
+     "image": "https://www.msstate.edu/sites/www.msstate.edu/files/styles/msstatedrupal_large/public/2026-12/Gang%20Li_FEATURED.jpg?itok=Gueb2Y5o",
+     "publishedAt": "2026-12-15T16:11:46+00:00",
+     "topic": "AI & ML",
+     "summary": {
+      "kind": "brief",
+      "text": "Gang Li plans to combine sensor readings, maintenance histories and environmental data to help identify offshore platforms at risk and assess whether crews can safely remove them."
+     }
+    },
+    {
+     "id": "cb14a9210d9ce6c9a45a2b86",
+     "source": "mstoday",
+     "title": "Hattiesburg mayor voices opposition to data center for industrial park",
+     "url": "https://mississippitoday.org/2026/12/10/hattiesburg-data-center-mayor-barker/",
+     "date": "2026-12-10",
+     "publishedAt": "2026-12-10T21:08:44+00:00",
+     "guid": "bd7bdbc7a7580ddb798e6002",
+     "topic": "Data & systems",
+     "image": "",
+     "fullFeed": true,
+     "summary": {
+      "kind": "brief",
+      "text": "Mayor Toby Barker says a data center would leave fewer opportunities for long-term industrial development at the 2,100-acre Eagle One site."
+     }
+    },
+    {
+     "id": "693fee052029c89c323b1a81",
+     "source": "mstoday",
+     "title": "Prado submits MDEQ application for Chickasaw County data center",
+     "url": "https://mississippitoday.org/2026/12/03/prado-data-center-chickasaw-county/",
+     "date": "2026-12-03",
+     "publishedAt": "2026-12-03T20:51:25+00:00",
+     "guid": "068900a9511e40ac4c4e6fb4",
+     "topic": "Data & systems",
+     "image": "",
+     "fullFeed": true,
+     "summary": {
+      "kind": "brief",
+      "text": "Prado AI applied for a construction permit for a campus that would include its own power plant, support buildings and utilities."
+     }
+    },
+    {
+     "id": "0ad4d12b2708562e5f244131",
+     "source": "mstoday",
+     "title": "Crews are cleaning SpaceXSI chemical spill in Southaven as data center company faces another environmental issue",
+     "url": "https://mississippitoday.org/2026/11/16/spacexsi-chemical-spill-southaven-data-center/",
+     "date": "2026-11-16",
+     "publishedAt": "2026-11-16T22:03:29+00:00",
+     "guid": "5a199bb09eac588b9ae8d135",
+     "topic": "Data & systems",
+     "image": "",
+     "fullFeed": true,
+     "summary": {
+      "kind": "brief",
+      "text": "State officials told Mississippi Today that 5,000 to 6,000 gallons of a propylene glycol mixture spilled into a drainage ditch near the Southaven facility."
+     }
+    },
+    {
+     "id": "a3d245f80994f06bbed1b173",
+     "source": "usm",
+     "title": "Southern Miss Research Day Highlights University Scholarship and Collaboration",
+     "url": "https://www.usm.edu/news/2026/releases/research-day-2026.php",
+     "date": "2026-11-16",
+     "image": "https://www.usm.edu/news/2026/_images/research-day-2.jpg",
+     "topic": "Robotics",
+     "brief": {
+      "paragraphs": [
+       "A camera that can work underwater gives researchers a way to observe the Gulf from a different perspective. Underwater video was among the technologies Southern Miss demonstrated during its annual Research Day on November 6. The gathering took place in Ocean Springs at the Marine Education Center.",
+       "The event connected people who work on problems ranging from computer engineering to coastal science and crowd safety. Jose Martinez, a computer science and computer engineering professor, joined Kelly Darnell of the Gulf Coast Research Laboratory and Stacey Hall of the university’s sports safety center for a panel moderated by Leila Hamdan.",
+       "Later sessions covered how researchers move ideas into practice and collaborate across departments. The afternoon showcase gave participants a closer look at that work through research posters, live demonstrations, exhibits and visits to university laboratories. Projects included engineering, health, education and marine science."
+      ],
+      "takeaways": [
+       "Coastal demonstrations included uncrewed maritime systems and the operation of research vessels.",
+       "Tours included the university’s aquaculture center and aquatic toxicology lab."
+      ]
+     },
+     "summary": {
+      "kind": "brief",
+      "text": "In Ocean Springs, Southern Miss researchers demonstrated how they use underwater video and uncrewed vessels to study the Gulf."
+     }
+    },
+    {
+     "id": "45327f28ea32fdb8e1f3cbb5",
+     "source": "mstoday",
+     "title": "State permit board rejects appeal of SpaceXAI air permits in Southaven",
+     "url": "https://mississippitoday.org/2026/11/12/spacexai-air-permits-data-center-southaven/",
+     "date": "2026-11-12",
+     "publishedAt": "2026-11-12T17:00:00+00:00",
+     "guid": "7933c6589e85af455eae5e6b",
+     "topic": "Data & systems",
+     "image": "",
+     "fullFeed": true,
+     "summary": {
+      "kind": "brief",
+      "text": "After two days of testimony, the board upheld approval for 41 gas turbines to power data center operations near the Mississippi–Tennessee border."
+     }
+    },
+    {
+     "id": "8b7597ce1115bf7438aa7e84",
+     "source": "mstoday",
+     "title": "Entergy argues data centers are net positive for Mississippi electric customers",
+     "url": "https://mississippitoday.org/2026/11/03/data-centers-entergy-rates-planning/",
+     "date": "2026-11-03",
+     "publishedAt": "2026-11-03T17:51:03+00:00",
+     "guid": "cc2667d74c0a842a4c800aec",
+     "topic": "Data & systems",
+     "image": "",
+     "fullFeed": true,
+     "summary": {
+      "kind": "brief",
+      "text": "In a guest essay, Entergy projects that residential rates in 2030 could be 16% lower than they would be without data center growth."
+     }
+    },
+    {
+     "id": "99dfd07d9a8aa493becbcdcb",
+     "source": "mstoday",
+     "title": "Jackson business leaders urged to base data center opinions ‘on the facts’",
+     "url": "https://mississippitoday.org/2026/10/28/jackson-business-leaders-urged-to-base-data-center-opinions-on-the-facts/",
+     "date": "2026-10-28",
+     "publishedAt": "2026-10-28T19:43:48+00:00",
+     "guid": "47d6dbad3f13d400763c10c7",
+     "topic": "Data & systems",
+     "image": "",
+     "fullFeed": true,
+     "summary": {
+      "kind": "brief",
+      "text": "A Jackson panel asked business leaders to weigh potential economic benefits alongside the demands data centers place on local infrastructure and communities."
+     }
+    },
+    {
+     "id": "c499a2cab8fdb4bca335aced",
+     "source": "its",
+     "title": "Mississippi Announces Partnership with InnovateUS to Bring Responsible AI Training to All State Employees",
+     "url": "https://www.its.ms.gov/node/1132",
+     "date": "2026-10-19",
+     "image": "",
+     "publishedAt": "2026-10-20T02:09:38+00:00",
+     "topic": "AI & ML",
+     "summary": {
+      "kind": "brief",
+      "text": "Mississippi is offering state workers free training through InnovateUS on how to use artificial intelligence responsibly in their jobs."
+     }
+    },
+    {
+     "id": "5cddc890d8e37171464fd5c9",
+     "source": "its",
+     "title": "Governor Reeves Proclaims October 2026 as Cybersecurity Awareness Month",
+     "url": "https://www.its.ms.gov/node/1131",
+     "date": "2026-10-19",
+     "image": "",
+     "publishedAt": "2026-10-19T18:14:14+00:00",
+     "topic": "Cybersecurity",
+     "summary": {
+      "kind": "brief",
+      "text": "Mississippi’s October campaign brought government and industry together to help residents protect their personal information from online crime."
+     }
+    },
+    {
+     "id": "9bc5b7e53e5f9122c2d1cb4c",
+     "source": "mstoday",
+     "title": "Under attack: State looks to harden cybersecurity as AI changes the game",
+     "url": "https://mississippitoday.org/2026/10/14/under-attack-state-looks-to-harden-cybersecurity-as-ai-changes-the-game/",
+     "date": "2026-10-14",
+     "publishedAt": "2026-10-14T11:00:00+00:00",
+     "guid": "915bdadeb9199b6a75d3501c",
+     "topic": "Cybersecurity",
+     "image": "",
+     "fullFeed": true,
+     "summary": {
+      "kind": "brief",
+      "text": "After an attack forced the University of Mississippi Medical Center to cancel appointments and use paper charts, state senators asked experts how to protect public services."
+     }
+    },
+    {
+     "id": "883c4e1fd871b4c169a223f0",
+     "source": "mstoday",
+     "title": "Southaven Police Department took millions from Musk-backed companies. It wanted drones and Flock cameras.",
+     "url": "https://mississippitoday.org/2026/10/07/southaven-police-department-musk-flock-cameras-drones/",
+     "date": "2026-10-07",
+     "publishedAt": "2026-10-07T19:47:08+00:00",
+     "guid": "45532ef615efe68479b3a8d5",
+     "topic": "AI & ML",
+     "image": "",
+     "fullFeed": true,
+     "summary": {
+      "kind": "brief",
+      "text": "Mississippi Today reports that groups linked to Elon Musk donated over $3 million to Southaven police while SpaceXAI was seeking local approval for a data center."
+     }
+    },
+    {
+     "id": "c3f923e73e77ea07253f1931",
+     "source": "usm",
+     "title": "Southern Miss Receives Coursera Engagement Excellence Award",
+     "url": "https://www.usm.edu/news/2026/releases/coursera-engagement-excellence-award.php",
+     "date": "2026-09-29",
+     "image": "https://www.usm.edu/news/2026/_images/coursera-regional-winner-engagement-excellence.jpg",
+     "topic": "Software engineering",
+     "summary": {
+      "kind": "brief",
+      "text": "Southern Miss won Coursera’s North American award for keeping learners engaged. It was the university’s second consecutive year receiving a Coursera achievement award."
+     }
+    },
+    {
+     "id": "57f0b6487aa0b8348a90fee0",
+     "source": "usm",
+     "title": "Southern Miss Students Earn National Recognition at 2026 RoboSub Competition",
+     "url": "https://www.usm.edu/news/2026/releases/robosub-competition.php",
+     "date": "2026-08-03",
+     "image": "https://www.usm.edu/news/2026/_images/robo-competition.jpeg",
+     "topic": "Robotics",
+     "summary": {
+      "kind": "brief",
+      "text": "The Southern Miss team reached the semifinals and earned a design award for its autonomous underwater vehicle in a field of 58 teams from nine countries."
+     }
+    },
+    {
+     "id": "ba5cc0c74bdf4cbf39adb6c5",
+     "source": "usm",
+     "title": "Southern Miss Online Cybersecurity Program Recognized by Forbes Advisor",
+     "url": "https://www.usm.edu/news/2026/releases/cybersecurity-program.php",
+     "date": "2026-07-07",
+     "image": "https://www.usm.edu/news/2026/_images/admin-building.jpeg",
+     "topic": "Cybersecurity",
+     "summary": {
+      "kind": "brief",
+      "text": "Forbes Advisor highlighted Southern Miss for military students, citing tuition assistance, scholarships and the option to earn credit for military education."
+     }
+    }
+   ]
+  },
+  {
    "day": "2026-12-30",
    "policy": 2,
    "reader": 0,
@@ -473,7 +1179,9 @@
       "kind": "brief",
       "text": "A $250,000 gift will help Southern Miss expand support for students and faculty who want to turn an idea into a business."
      }
-    },
+    }
+   ],
+   "highlights": [
     {
      "id": "a3d245f80994f06bbed1b173",
      "source": "usm",
@@ -497,9 +1205,7 @@
       "kind": "brief",
       "text": "In Ocean Springs, Southern Miss researchers demonstrated how they use underwater video and uncrewed vessels to study the Gulf."
      }
-    }
-   ],
-   "highlights": [
+    },
     {
      "id": "922bffab3b202df66ec89ee5",
      "source": "mstoday",
