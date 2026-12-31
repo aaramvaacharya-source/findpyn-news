@@ -5,8 +5,8 @@
    "day": "2026-12-31",
    "policy": 2,
    "reader": 0,
-   "builtAt": "2026-12-31T06:57:33+00:00",
-   "lastCheckedAt": "2026-12-31T06:57:33+00:00",
+   "builtAt": "2026-12-31T11:26:54+00:00",
+   "lastCheckedAt": "2026-12-31T11:26:54+00:00",
    "releaseAt": "2026-12-31T12:00:00+00:00",
    "checked": {
     "usm": "2026-12-31",
@@ -54,6 +54,21 @@
     "wired"
    ],
    "stories": [
+    {
+     "id": "4e832ca53cd148d20631b360",
+     "source": "wired",
+     "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+     "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+     "date": "2026-12-31",
+     "image": "",
+     "publishedAt": "2026-12-31T11:00:00+00:00",
+     "guid": "517d15f50a44ae2e606d58ca",
+     "topic": "Robotics",
+     "summary": {
+      "kind": "excerpt",
+      "text": "Answer these 12 questions to find out."
+     }
+    },
     {
      "id": "ba84cdee5e88bea5f6136701",
      "source": "github",
@@ -952,36 +967,6 @@
      "summary": {
       "kind": "brief",
       "text": "WIRED found Dell’s compact design especially useful on airplane tray tables. The Surface offers a slightly larger screen in the same laptop category."
-     }
-    },
-    {
-     "id": "b3adef1d5f4b3161696a248f",
-     "source": "wired",
-     "title": "Get Ready for AI in Your Brain",
-     "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-     "date": "2026-12-29",
-     "image": "",
-     "publishedAt": "2026-12-29T11:00:00+00:00",
-     "guid": "778833864f6845a7cc36e3d9",
-     "topic": "AI & ML",
-     "summary": {
-      "kind": "brief",
-      "text": "Companies co-founded by Sam Altman and Elon Musk are studying brain-computer interfaces that could let people interact directly with AI assistants."
-     }
-    },
-    {
-     "id": "091248aaf8536b2659cb054d",
-     "source": "tr",
-     "title": "Four predictions for cybersecurity in 2027",
-     "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-     "date": "2026-12-29",
-     "image": "",
-     "publishedAt": "2026-12-29T10:00:00+00:00",
-     "guid": "f035bc2f3bf76ebbe17a9205",
-     "topic": "Cybersecurity",
-     "summary": {
-      "kind": "brief",
-      "text": "After a series of outages linked to software updates, MIT Technology Review examines whether the rush to fix flaws found by AI could cause more disruptions."
      }
     },
     {
