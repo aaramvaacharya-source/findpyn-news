@@ -5,8 +5,8 @@
    "day": "2026-12-31",
    "policy": 2,
    "reader": 0,
-   "builtAt": "2026-12-31T11:26:54+00:00",
-   "lastCheckedAt": "2026-12-31T15:31:57+00:00",
+   "builtAt": "2026-12-31T22:00:01+00:00",
+   "lastCheckedAt": "2026-12-31T22:00:01+00:00",
    "releaseAt": "2026-12-31T12:00:00+00:00",
    "checked": {
     "usm": "2026-12-31",
@@ -54,6 +54,101 @@
     "wired"
    ],
    "stories": [
+    {
+     "id": "e383b51e9ebbe08439e17f85",
+     "source": "tc",
+     "title": "AI is coming up with math that even experts find strange",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "date": "2026-12-31",
+     "image": "",
+     "publishedAt": "2026-12-31T19:27:58+00:00",
+     "guid": "5052ea6fd6b59a7e7e852927",
+     "topic": "AI & ML",
+     "summary": {
+      "kind": "excerpt",
+      "text": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+     }
+    },
+    {
+     "id": "4b792b0c7338808c3a877e66",
+     "source": "ieee",
+     "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+     "url": "https://spectrum.ieee.org/computer-science-board-game",
+     "date": "2026-12-31",
+     "image": "https://spectrum.ieee.org/media-library/man-in-a-black-t-shirt-has-his-hand-on-a-board-game-box.jpg?id=69028595&width=980",
+     "publishedAt": "2026-12-31T19:00:02+00:00",
+     "guid": "d593c7f20cc06852cc93c71a",
+     "topic": "Software engineering",
+     "brief": {
+      "paragraphs": [
+       "IEEE member Allan Pincus created Computer Junkyard, a board game where players build vintage computers from puzzle pieces representing hardware components.",
+       "The Kickstarter campaign that launched the game seven months ago raised more than US $248,000."
+      ],
+      "takeaways": [
+       "Pincus spent over two decades developing the project while managing family life and career changes.",
+       "His daughter Jordan created all the artwork for the game released in retail stores and online."
+      ]
+     },
+     "summary": {
+      "kind": "brief",
+      "text": "IEEE member Allan Pincus created Computer Junkyard, a board game where players build vintage computers from puzzle pieces representing hardware components."
+     }
+    },
+    {
+     "id": "700f4a1ed8eec1a025716114",
+     "source": "tc",
+     "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+     "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+     "date": "2026-12-31",
+     "image": "",
+     "publishedAt": "2026-12-31T16:10:00+00:00",
+     "guid": "9c8d09ac138e96999213a496",
+     "topic": "AI & ML",
+     "brief": {
+      "paragraphs": [
+       "A new group of fusion startups plans to reduce costs and speed up development by using AI and manufacturing from day one. Fusion startups raised significant funding in 2026 while building demonstration devices.",
+       "Existing companies like Commonwealth Fusion Systems have raised nearly $4 billion but admit it is insufficient for a commercial power plant. Starforge co-founder Ana Koller previously led diagnostic systems at Commonwealth Fusion Systems.",
+       "Europa Fusion founder Nantas Nardelli plans to use AI to run a plasma physics lab that also manufactures and assembles pulsed power modules. Cambridge Heavy Industries performs 50 to 80 experiments per day on a desktop-scale device before feeding data into simulations."
+      ],
+      "takeaways": [
+       "AI-driven rapid experimentation could potentially lower the amount of capital startups need to raise before proving a viable product."
+      ]
+     },
+     "summary": {
+      "kind": "brief",
+      "text": "A new group of fusion startups plans to reduce costs and speed up development by using AI and manufacturing from day one."
+     }
+    },
+    {
+     "id": "79446c5e3a219882a3d765ab",
+     "source": "mit",
+     "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+     "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+     "date": "2026-12-31",
+     "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Fusion-Magnets-01.jpg?itok=2fNklFlC",
+     "publishedAt": "2026-12-31T16:00:00+00:00",
+     "guid": "37602fd7494ad6a99228f9fd",
+     "topic": "AI & ML",
+     "summary": {
+      "kind": "excerpt",
+      "text": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors."
+     }
+    },
+    {
+     "id": "fdc2e341ddb603eb1c98820f",
+     "source": "tc",
+     "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+     "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+     "date": "2026-12-31",
+     "image": "",
+     "publishedAt": "2026-12-31T16:00:00+00:00",
+     "guid": "5a55c079a49b632f466846fa",
+     "topic": "AI & ML",
+     "summary": {
+      "kind": "excerpt",
+      "text": "Here's the full list of startups that were minted as unicorns this year."
+     }
+    },
     {
      "id": "4e832ca53cd148d20631b360",
      "source": "wired",
@@ -187,66 +282,6 @@
      "summary": {
       "kind": "brief",
       "text": "TechCrunch reporters revisit investigations into defense, AI and electric vehicles, explaining how public records and confidential sources helped uncover the stories."
-     }
-    },
-    {
-     "id": "f7dce330e94eb91cb345f899",
-     "source": "tc",
-     "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-     "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-     "date": "2026-12-29",
-     "image": "",
-     "publishedAt": "2026-12-29T20:15:00+00:00",
-     "guid": "473832bc3ec19659d5ad2fe0",
-     "topic": "Robotics",
-     "summary": {
-      "kind": "brief",
-      "text": "XPeng plans to start mass production of its IRON robot in January 2027. Its CEO expects robot profits to surpass car profits within four years."
-     }
-    },
-    {
-     "id": "3efabfa67510b5d0d49593fe",
-     "source": "tc",
-     "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-     "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-     "date": "2026-12-29",
-     "image": "",
-     "publishedAt": "2026-12-29T19:44:30+00:00",
-     "guid": "2269b87a69b256ef3900ad65",
-     "topic": "Hardware",
-     "summary": {
-      "kind": "brief",
-      "text": "Future Ventures raised $275 million for its fifth fund. Despite strong demand after its SpaceX investment, the firm turned down additional money."
-     }
-    },
-    {
-     "id": "f5e9e9b24d141b7b3a72b91e",
-     "source": "tc",
-     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-     "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-     "date": "2026-12-29",
-     "image": "",
-     "publishedAt": "2026-12-29T16:05:00+00:00",
-     "guid": "98d2d055ef4272efbdb4694b",
-     "topic": "Robotics",
-     "summary": {
-      "kind": "brief",
-      "text": "Nvidia has backed more than 100 AI startups. TechCrunch tracks its largest investments across AI labs, robotics companies and other businesses."
-     }
-    },
-    {
-     "id": "7a234d8e4e840197b0bd84dd",
-     "source": "tc",
-     "title": "AI will get cheaper to use, and pricier to build, in 2027",
-     "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-     "date": "2026-12-29",
-     "image": "",
-     "publishedAt": "2026-12-29T15:45:00+00:00",
-     "guid": "82b08d61c3a35c674b36d78b",
-     "topic": "AI & ML",
-     "summary": {
-      "kind": "brief",
-      "text": "Investors expect more efficient models to drive down the cost of running AI. That could make it harder for developers to recover their infrastructure spending."
      }
     },
     {
