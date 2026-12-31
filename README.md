@@ -14,11 +14,15 @@ In each edition, `day` and `releaseAt` describe the release. `builtAt` is when t
 
 ## Reading on FindPYN
 
-The current site shows attributed, dated headlines that open the original publisher. Each story must pass the source and editorial checks, including duplicates. No morning job waits on a model. Previously validated briefs stay attached to matching articles. The publisher can add optional summaries in scheduled runs starting during the 10 AM, 4 PM and 9 PM Central hours with a separate three-minute budget. The feed sets `reader` to 1 only if every story has a validated brief. Clients must handle individual stories without a brief by linking to the original. A missing brief does not make the collection incomplete.
+The three news sections show a short preview under each headline. Selecting a trending story with a preview opens it on FindPYN and pauses the carousel. **Read full story** opens the publisher in a new tab. If no safe preview is available, readers can still open the original article directly.
+
+Each story can have a `summary` object with `text` and `kind`. A `brief` is a short, AI-assisted summary of up to 36 words. An `excerpt` is a publisher sentence of up to 25 words, displayed in quotation marks. Both are plain text capped at 240 characters. The collector checks for repeated headlines, unsafe text, truncated sentences and boilerplate. It keeps matching summaries when stories move into earlier coverage. See `summaries` and `missing_summaries` in the run report.
+
+Every collection can prepare previews using verified publisher text. During the 10 AM, 4 PM and 9 PM Central hours, scheduled runs also have up to three minutes to generate briefs, prioritizing stories without a suitable excerpt. The morning collection never waits for the model. The legacy `reader` flag refers to complete sets of longer briefs. Each short preview works independently.
 
 For summaries only, the publisher reads a bounded part of a verified public article in memory. It downloads the pinned [Qwen3.5-4B GGUF](https://huggingface.co/unsloth/Qwen3.5-4B-GGUF) and [llama.cpp CPU runtime](https://github.com/ggml-org/llama.cpp/releases/tag/b13597) into a temporary directory on the Ubuntu runner. Both downloads must pass SHA-256 checks. The model runs offline. Article bodies, runtime and model weights stay out of Git. Generated summaries can contain errors. Check the original source for corrections.
 
-To correct a summary, update its brief in feed.json on main, including its paragraphs and takeaways. Keep its identity, headline and dates intact. For withdrawal use blocked.json as described below.
+To correct a preview, edit `summary.text` in feed.json on main and set `summary.kind` to `brief`. Correct the longer brief too if needed. Keep the story ID, headline and dates intact. For withdrawals, use blocked.json as described below.
 
 ## Editorial policy
 
