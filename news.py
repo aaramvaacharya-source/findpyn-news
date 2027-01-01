@@ -734,7 +734,7 @@ def verify_report(r, when):
     if len(body.split()) < 120 or not geo(key, "", body) or PROMO.search(body[:550]):
         return None
     category = topic(title) or topic(body[:500])
-    if not category or not topic(body[:1500]) or RISK.search(title + " " + body[:150]):
+    if not category or not topic(body[:1500]):
         return None
     pic = image_url(key, r.get("picture", ""), url)
     row = dict(id=identity(url), source=key, title=title, url=url, date=r["date"],
@@ -908,7 +908,7 @@ def verify(r, day, withdrawn=None):
             ids = set(re.findall(r"\bCVE-\d{4}-\d{4,9}\b", title + " " + text, re.I))
             if len(ids) == 1:
                 row["event"] = next(iter(ids)).upper()
-        if RISK.search(title + " " + desc[:150]) and src.get("press"):
+        if section == "world" and src.get("press") and RISK.search(title + " " + desc[:150]):
             row["_needsPrimary"] = True
         if src.get("company") and (
             not company_match(key, title + " " + lead[:650]) or RISK.search(title)
@@ -1074,6 +1074,55 @@ def rank(row):
     )
 
 
+# Multiple feeds, domains or publications from the same organization count once.
+PUBLISHER_GROUP = {"deepmind": "google", "msresearch": "github", "wired": "ars", "tr": "mit"}
+EVIDENCE_FIELDS = ("source", "id", "url", "title", "date", "publishedAt", "guid", "event")
+
+
+def corroborates(lead, peer, a, b):
+    """Compare two eligible World reports directly. Never infer support through a third story."""
+    first, second = lead["source"], peer["source"]
+    if PUBLISHER_GROUP.get(first, first) == PUBLISHER_GROUP.get(second, second):
+        return False
+    if a["id"] == b["id"] or (a["guid"] and a["guid"] == b["guid"]):
+        return False
+    if lead.get("_needsPrimary") or (SOURCES[first].get("press") and (
+        peer.get("_needsPrimary") or RISK.search(lead["title"]) or RISK.search(peer["title"])
+    )):
+        return False
+    return duplicate(a, b)
+
+
+def valid_evidence(row, when, withdrawn=()):
+    if SOURCES[row["source"]]["section"] != "world":
+        return True
+    peer = row.get("corroboration")
+    return bool(
+        isinstance(peer, dict) and peer.keys() <= set(EVIDENCE_FIELDS)
+        and eligible(peer, when) and peer["id"] not in withdrawn
+        and SOURCES[peer["source"]]["section"] == "world"
+        and parse_time(row.get("publishedAt")) and parse_time(peer.get("publishedAt"))
+        and corroborates(row, peer, mark(row), mark(peer))
+    )
+
+
+def confirmed_reports(pool, stats):
+    # Match before deduplication, while the other publisher's account is still
+    # available. Keep just the fields needed to recheck it at the next run.
+    world = [(r, fp) for r, fp in pool if SOURCES[r["source"]]["section"] == "world"
+             and parse_time(r.get("publishedAt"))]
+    for row, fp in pool:
+        if SOURCES[row["source"]]["section"] != "world":
+            yield row, fp
+            continue
+        peer = next((r for r, other in world if corroborates(row, r, fp, other)), None)
+        if not peer or not parse_time(row.get("publishedAt")):
+            stats["unconfirmed"] += 1
+            continue
+        evidence = {k: peer[k] for k in EVIDENCE_FIELDS if k in peer}
+        yield {**row, "corroboration": evidence}, fp
+
+
 def merge(day, old, items, history, stats=None):
     stats = stats if stats is not None else Counter()
     today = instant(day).astimezone(CENTRAL).date()
@@ -1084,13 +1133,14 @@ def merge(day, old, items, history, stats=None):
     }
     known = {r["id"]: r for r in old}
     latest = {r["id"] for r in items}
-    pool = [r for r in items] + [r for r in old if r["id"] not in latest]
-    # A temporary omission must not permanently hide a verified campus or
-    # state story. Restore only its original URL, headline and publication day.
-    # Changed dates, alternate links and previous World stories stay retired.
+    # Both sides of a World match must pass verification on this collection.
+    pool = list(items) + [r for r in old if r["id"] not in latest
+                          and SOURCES.get(r["source"], {}).get("section") != "world"]
+    # Restore the same article after a temporary omission only if the original
+    # URL, headline and date still match and today's source checks pass.
     unseen = [m for i, m in past.items() if i not in known]
-    chosen = []
-    for row in sorted(pool, key=lambda r: (authority(r), r["id"] in known, rank(r)), reverse=True):
+    candidates = []
+    for row in pool:
         if row["id"] in known:
             prev = known[row["id"]]
             if prev["date"] < row["date"] or prev.get("publishedAt") and rank(prev)[0] < rank(row)[0]:
@@ -1098,10 +1148,14 @@ def merge(day, old, items, history, stats=None):
         if not eligible(row, day):
             stats["expired_or_invalid"] += 1
             continue
-        fp = mark(row)
+        candidates.append((row, mark(row)))
+    candidates.sort(key=lambda item: (authority(item[0]), item[0]["id"] in known, rank(item[0])),
+                    reverse=True)
+    chosen = []
+    for row, fp in confirmed_reports(candidates, stats):
         record = past.get(row["id"])
         restored = (
-            record and SOURCES[row["source"]]["section"] != "world"
+            record
             and record["date"] == row["date"] and record["words"] == fp["words"]
             and (not record.get("guid") or record["guid"] == fp["guid"])
         )
@@ -1635,6 +1689,7 @@ def valid_summary(value, title):
             or not 7 <= len(text.split()) <= (25 if kind == "excerpt" else 36)
             or not re.search(r'[.!?][”"]?$', text) or re.search(r'\.\.|…|\ufffd', text)
             or CONTROL.search(text) or INJECTION.search(text) or NOISE.search(text)
+            or re.search(r"\b(?:Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec|Gov|Sen|Rep)\.$", text)
             or PROMO.search(text) or NON_STORY.search(text)):
         return False
     if text.count('"') % 2 or text.count("“") != text.count("”") or text.count("(") != text.count(")"):
@@ -1652,7 +1707,13 @@ def short_summary(title, description, body, brief=None):
                     return item
     keywords = tokens(title)
     best, score = None, -1
-    for index, line in enumerate([description, *body.splitlines()[:6]]):
+    lines = body.splitlines()[:12]
+    lead_terms = tokens(re.sub(r"['’]s\b", "", lines[0])) - keywords if lines else set()
+    for index, line in enumerate([description, *lines]):
+        # A long lead can exceed the excerpt limit. Only look farther when
+        # the opening paragraphs supplied no usable sentence.
+        if index == 7 and best:
+            break
         if not line or CONTROL.search(line) or INJECTION.search(line) or NOISE.search(line[:180]):
             continue
         # Some publishers omit the final period on a complete metadata description.
@@ -1667,9 +1728,17 @@ def short_summary(title, description, body, brief=None):
                 continue
             if re.search(r"\b(?:I|[Yy]ou|[Oo]ur|[Mm]y|[Ww]e)\b|^(?:Buckle up|Revisit |To read |Here.s how)", text):
                 continue
-            shared = len(keywords & tokens(text))
+            terms = tokens(text)
+            shared = len(keywords & terms)
             if not shared and (index > 2 or position > 1):
                 continue
+            if index > 6:
+                # A broad subject such as "data centers" can recur in
+                # background paragraphs unrelated to the reported event.
+                specific = (keywords & terms) - {"ai", "ml", "data", "center", "computer", "science", "technology"}
+                if (not specific or len(lead_terms & terms) < 2
+                        or re.search(r"\b(?:separate|unrelated|another)\b", text, re.I)):
+                    continue
             rank = min(shared, 4) * 2 + (9 if index == 0 else 0) - index - position
             if best is None or rank > score:
                 best, score = item, rank
@@ -1730,6 +1799,8 @@ def validate(data, history):
                     raise ValueError("World stories cannot enter the regional archive")
             elif not live(r, sec, stamp, RECENT):
                 raise ValueError("archive item in the current edition")
+            if not valid_evidence(r, stamp):
+                raise ValueError("missing or invalid second World publisher")
             counts[sec] += 1
             if (
                 counts[sec] > LIMIT[sec]
@@ -1777,6 +1848,7 @@ def build(out, now, prepare=False, backup=False):
     # successful overnight edition can still receive freshly published stories.
     last_check = parse_time(last.get("lastCheckedAt") or last.get("builtAt"))
     if (backup and last.get("day") == day.isoformat() and last.get("complete")
+            and last.get("worldMinSources") == 2
             and last_check and timedelta(0) <= now - last_check < timedelta(minutes=35)):
         if now >= gate and len(previous) > 1:
             data = {"version": 1, "editions": [last]}
@@ -1831,17 +1903,19 @@ def build(out, now, prepare=False, backup=False):
                 budget[r["source"]] += 1
             else:
                 metrics["over_budget"] += 1
+        # Revisit both pages if a still-current pair scrolls out of an index.
+        # A cached World card alone cannot satisfy the new collection.
+        for row in last.get("stories", []):
+            if (eligible(row, cutoff) and SOURCES[row["source"]]["section"] == "world"
+                    and valid_evidence(row, cutoff)):
+                for report in (row, row["corroboration"]):
+                    if report["id"] not in found:
+                        shortlist.append(dict(report, desc="", picture=report.get("image", "")))
         log("Checking", len(shortlist), "candidates from", len(available), "publishers")
         approved = []
         for r, verified in zip(shortlist, pool.map(lambda item: verify(item, now, withdrawn), shortlist)):
             if not verified:
                 metrics["failed_verification"] += 1
-                continue
-            # Publish only the primary account in sensitive cases. Multiple links to a
-            # wire report are not proof of independent corroboration.
-            if verified.pop("_needsPrimary", False):
-                metrics["unconfirmed"] += 1
-                withdrawn.add(identity(r["url"]))
                 continue
             materials[verified["id"]] = verified.pop("_prose", "")
             descriptions[verified["id"]] = verified.pop("_description", "")
@@ -1861,7 +1935,7 @@ def build(out, now, prepare=False, backup=False):
                 withdrawn.add(row["id"])
     metrics["verified"] = len(approved)
     metrics["temporary_errors"] = len(withdrawn.temporary)
-    metrics["invalid_or_filtered"] += metrics["failed_verification"] + metrics["unconfirmed"]
+    metrics["invalid_or_filtered"] += metrics["failed_verification"]
     if not approved:
         summarize(metrics)
         raise RuntimeError("All candidates failed verification. Previous feed preserved.")
@@ -1884,6 +1958,7 @@ def build(out, now, prepare=False, backup=False):
         )
     ]
     rows, updated = merge(cutoff, old, approved, history, metrics)
+    metrics["invalid_or_filtered"] += metrics["unconfirmed"]
     # Keep cached summaries and use a short, off-peak budget for new ones.
     # Headline, publisher, topic, original URL and date are verified separately.
     enrich = backup and local_hour in (10, 16, 21)
@@ -1925,6 +2000,7 @@ def build(out, now, prepare=False, backup=False):
     edition = dict(
         day=day.isoformat(),
         policy=2,
+        worldMinSources=2,
         reader=int(not metrics["missing_briefs"]),
         builtAt=last["builtAt"] if unchanged else stamp,
         lastCheckedAt=stamp,
@@ -1940,7 +2016,8 @@ def build(out, now, prepare=False, backup=False):
         unblocked = [
             r
             for r in all_stories(prior)
-            if r["id"] not in withdrawn and eligible(r, now) and r["id"] in {m["id"] for m in history}
+            if r["id"] not in withdrawn and eligible(r, now) and valid_evidence(r, now, withdrawn)
+            and r["id"] in {m["id"] for m in history}
         ]
         prior_coverage = split_coverage(unblocked, now)
         if prior_coverage["stories"]:

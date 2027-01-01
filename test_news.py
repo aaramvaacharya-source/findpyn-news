@@ -46,6 +46,13 @@ def story(
     )
 
 
+def world(key, slug="research", title="Engineers unveil optical chips for satellite networks"):
+    url = "https://" + n.SOURCES[key]["articles"][0]
+    url += ("26/" if url.endswith("/20") else "") + slug
+    return dict(story(slug, title, "mit"), source=key, url=url, id=n.identity(url),
+                publishedAt="2026-12-20T18:00:00Z")
+
+
 class Policy(TestCase):
     def test_timezones(self):
         for utc, d in [
@@ -470,6 +477,17 @@ class Reliability(TestCase):
         self.assertEqual(n.short_summary(title, sentence + " A second sentence.", "")["text"], sentence)
         self.assertIsNone(n.short_summary(title, "", "The campus will test coastal robots without a finished sentence"))
 
+    def test_long_local_report_uses_a_relevant_complete_sentence(self):
+        title = "New robotics laboratory in Hattiesburg"
+        lead = "The robotics program at Oak Hall’s campus will host a series of community workshops " * 3
+        body = (lead + ".\n") * 6 + "Hattiesburg residents expect to receive a letter on Nov. 9."
+        self.assertIsNone(n.short_summary(title, "", body))
+        line = "Oak Hall will open the robotics workshop to local high school students."
+        separate = "Oak Hall held a separate robotics demonstration for visiting faculty."
+        self.assertEqual(n.short_summary(title, "", body + "\n" + separate + "\n" + line)["text"], line)
+        background = "Oak Hall also has a data center for the campus research team."
+        self.assertIsNone(n.short_summary("New data center permits", "", body + "\n" + background))
+
     def test_summary_reuse_respects_article_identity_and_source_controls(self):
         saved = story()
         saved["summary"] = dict(kind="brief", text="Students will test underwater robots in a new tank before taking them to the Gulf.")
@@ -590,6 +608,10 @@ class Reliability(TestCase):
         with patch.object(n, "fetch", side_effect=AssertionError("RSS should be sufficient")):
             row = n.verify(item, DAY)
         self.assertTrue(row["fullFeed"])
+        investigation = n.verify_report(dict(item, title="Mississippi investigates robotics lab data breach"), DAY)
+        self.assertIsNotNone(investigation)
+        self.assertNotIn("_needsPrimary", investigation)
+        self.assertEqual(n.merge(DAY, [], [investigation], [])[0], [investigation])
         self.assertNotIn("_report", row)
         for bad in [dict(item, _report="<p>A short teaser.</p>"), dict(item, guid=""),
                     dict(item, url=link.replace("/20/", "/19/")),
@@ -647,13 +669,103 @@ class Reliability(TestCase):
             self.assertNotEqual(edition()["lastCheckedAt"], at)
             self.assertEqual(len(edition()["stories"]), 2)
 
+    def test_each_region_can_publish_one_credible_report(self):
+        for row in [story(), story("state", "Mississippi investigates a campus data breach", "msstate")]:
+            self.assertEqual(n.merge(DAY, [], [row], [])[0], [row])
+        article = story("incident", "Mississippi investigates a computing data breach", "msstate")
+        body = ("<article><h1>" + article["title"] +
+                "</h1><p>Mississippi State is reviewing how software protects student records.</p></article>")
+        with (patch.dict(n.SOURCES["msstate"], {"press": True}),
+              patch.object(n, "fetch", return_value=(body.encode(), article["url"]))):
+            verified = n.verify(article, DAY)
+            self.assertIsNotNone(verified)
+            self.assertNotIn("_needsPrimary", verified)
+
+    def test_world_needs_distinct_publishers_reporting_the_same_event(self):
+        a = world("mit")
+        for other in [a, world("mit", "copy"), world("tr"), world("bbc", title="New rules for robot cars"),
+                      dict(world("bbc"), publishedAt=""), dict(world("bbc"), source="unknown"),
+                      dict(world("bbc"), date="2026-12-19", publishedAt="2026-12-19T06:00:00Z")]:
+            self.assertFalse(n.merge(DAY, [], [a, other], [])[0], other)
+        self.assertFalse(n.merge(DAY, [], [world("google"), world("deepmind")], [])[0])
+        self.assertFalse(n.merge(DAY, [], [world("ars"), world("wired")], [])[0])
+        self.assertFalse(n.merge(DAY, [], [dict(a, guid="same"), dict(world("bbc"), guid="same")], [])[0])
+        local = story(title=a["title"])
+        self.assertEqual(n.merge(DAY, [], [a, local], [])[0], [local])
+        self.assertFalse(n.merge(DAY, [a], [], [n.mark(a)])[0])
+
+    def test_world_matching_and_evidence(self):
+        a = world("mit")
+        b = world("bbc", title="Engineers launch optical chips for satellite networks")
+        rows, history = n.merge(DAY, [], [a, b, a], [])
+        self.assertEqual(len(rows), 1)
+        row = rows[0]
+        self.assertEqual(row["id"], a["id"])
+        self.assertEqual(row["corroboration"]["url"], b["url"])
+        self.assertNotIn("brief", row["corroboration"])
+        self.assertTrue(n.valid_evidence(row, DAY))
+        self.assertFalse(n.valid_evidence(row, DAY, {b["id"]}))
+        self.assertFalse(n.merge(DAY, rows, [a], history)[0])
+        self.assertEqual(n.merge(DAY, [], [a, b], history)[0], rows)
+        with patch.object(n, "BLOCKED", {b["url"]}):
+            self.assertFalse(n.merge(DAY, rows, [a, b], history)[0])
+            self.assertFalse(n.valid_evidence(row, DAY))
+        for evidence in [None, {}, a, dict(row["corroboration"], _prose="private"),
+                         dict(row["corroboration"], title="An unrelated report on electric cars")]:
+            invalid = dict(row, corroboration=evidence)
+            with self.assertRaisesRegex(ValueError, "second World publisher"):
+                n.validate({"version": 1, "editions": [{"day": DAY.isoformat(),
+                            "builtAt": "2026-12-21T12:00:00Z", "stories": [invalid]}]}, history)
+
+    def test_world_sensitive_report_needs_primary_and_distinct_coverage(self):
+        secondary = dict(world("bbc"), _needsPrimary=True)
+        self.assertFalse(n.merge(DAY, [], [secondary, world("ieee")], [])[0])
+        rows = n.merge(DAY, [], [secondary, world("mit")], [])[0]
+        self.assertEqual([r["source"] for r in rows], ["mit"])
+        self.assertNotIn("_needsPrimary", json.dumps(rows))
+        release = world("mit", title="Engineers launch GPT-7.2 for robotics projects")
+        for title in ["Engineers launch GPT-7.3 for robotics projects",
+                      "Engineers recall GPT-7.2 for robotics projects"]:
+            self.assertFalse(n.merge(DAY, [], [release, world("bbc", title=title)], [])[0])
+
+    def test_world_evidence_checked_across_collections_and_morning_gate(self):
+        campus = story()
+        state = story("state", "Mississippi researchers study cybersecurity for ports", "msstate")
+        primary, peer = world("mit"), world("bbc")
+        items = [campus, state, primary]
+        def source(pair):
+            key = pair[0]
+            return key, [dict(r, desc="") for r in items if r["source"] == key], True
+        def verify(item, *args):
+            return dict(item) if item["id"] in {r["id"] for r in items} else None
+        with (TemporaryDirectory() as folder,
+              patch.object(n, "read_feed", side_effect=source),
+              patch.object(n, "verify", side_effect=verify),
+              patch.object(n, "retired", return_value=False)):
+            out = Path(folder)
+            file = out / "feed.json"
+            n.write_json(file, {"version": 1, "editions": [{"day": "2026-12-20",
+                         "builtAt": "2026-12-20T19:30:00Z", "stories": items}]})
+            n.write_json(out / "history.json", [n.mark(r) for r in items])
+            t = datetime.fromisoformat("2026-12-21T05:10:00-06:00")
+            m = n.build(out, t, prepare=True)
+            self.assertEqual(m["published_world"], 0)
+            self.assertEqual(m["published_mississippi"], 1)
+            self.assertEqual(m["published_usm"], 1)
+            self.assertTrue(all(len(e["stories"]) == 2 for e in n.read_json(file, {})["editions"]))
+            items.append(peer)
+            self.assertEqual(n.build(out, t, prepare=True)["published_world"], 1)
+            data = n.read_json(file, {})
+            self.assertIn("corroboration", json.dumps(data))
+            self.assertEqual(n.build(out, t, prepare=True)["published_world"], 1)
+            items.remove(peer)
+            self.assertEqual(n.build(out, t, prepare=True)["published_world"], 0)
+
     def test_soft_limits_fill_quiet_days_but_never_duplicate(self):
         names = ["Compilers", "Training", "Robotics", "Graph", "Clustering",
                  "Scheduling", "Phones", "Networks", "Search"]
-        rows = [dict(story(str(i), name + " applications in computing", "mit"), topic="AI & ML")
-                for i, name in enumerate(names)]
-        for i, r in enumerate(rows):
-            r["title"] = names[i] + " developments " + str(i) + " " + names[-1-i]
+        rows = [dict(world(key, str(i), name + " developments " + str(i) + " " + names[-1-i]),
+                     topic="AI & ML") for i, name in enumerate(names) for key in ("mit", "bbc")]
         stats = n.Counter()
         result, _ = n.merge(DAY, [], rows + [rows[0]], [], stats)
         self.assertGreater(len(result), 4)
