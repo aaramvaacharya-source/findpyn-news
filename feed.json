@@ -4,10 +4,10 @@
   {
    "day": "2026-12-31",
    "policy": 2,
-   "worldMinSources": 2,
+   "worldMinSources": 1,
    "reader": 0,
-   "builtAt": "2027-01-01T03:53:21+00:00",
-   "lastCheckedAt": "2027-01-01T03:53:21+00:00",
+   "builtAt": "2027-01-01T04:06:55+00:00",
+   "lastCheckedAt": "2027-01-01T04:06:55+00:00",
    "releaseAt": "2026-12-31T12:00:00+00:00",
    "checked": {
     "usm": "2026-12-31",
@@ -55,6 +55,246 @@
     "wired"
    ],
    "stories": [
+    {
+     "id": "782ddf09d23a38eb4b09ed89",
+     "source": "tc",
+     "title": "The government squeezes in one more startup stake before 2027",
+     "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+     "date": "2026-12-31",
+     "image": "",
+     "publishedAt": "2027-01-01T00:27:13+00:00",
+     "guid": "94efeac6565203f13a207ed7",
+     "topic": "AI & ML",
+     "summary": {
+      "kind": "excerpt",
+      "text": "As 2026 draws to a close, the government is lining up one last startup stake."
+     }
+    },
+    {
+     "id": "e383b51e9ebbe08439e17f85",
+     "source": "tc",
+     "title": "AI is coming up with math that even experts find strange",
+     "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "date": "2026-12-31",
+     "image": "",
+     "publishedAt": "2026-12-31T19:27:58+00:00",
+     "guid": "5052ea6fd6b59a7e7e852927",
+     "topic": "AI & ML",
+     "summary": {
+      "kind": "excerpt",
+      "text": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+     }
+    },
+    {
+     "id": "4b792b0c7338808c3a877e66",
+     "source": "ieee",
+     "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+     "url": "https://spectrum.ieee.org/computer-science-board-game",
+     "date": "2026-12-31",
+     "image": "https://spectrum.ieee.org/media-library/man-in-a-black-t-shirt-has-his-hand-on-a-board-game-box.jpg?id=69028595&width=980",
+     "publishedAt": "2026-12-31T19:00:02+00:00",
+     "guid": "d593c7f20cc06852cc93c71a",
+     "topic": "Software engineering",
+     "summary": {
+      "kind": "excerpt",
+      "text": "The IEEE member spent two decades creating Computer Junkyard."
+     }
+    },
+    {
+     "id": "81b294ade6c082e616089fc2",
+     "source": "tc",
+     "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+     "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+     "date": "2026-12-31",
+     "image": "",
+     "publishedAt": "2026-12-31T18:30:00+00:00",
+     "guid": "bcf7f36406b46612dce9cdf6",
+     "topic": "AI & ML",
+     "summary": {
+      "kind": "excerpt",
+      "text": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+     }
+    },
+    {
+     "id": "700f4a1ed8eec1a025716114",
+     "source": "tc",
+     "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+     "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+     "date": "2026-12-31",
+     "image": "",
+     "publishedAt": "2026-12-31T16:10:00+00:00",
+     "guid": "9c8d09ac138e96999213a496",
+     "topic": "AI & ML",
+     "summary": {
+      "kind": "excerpt",
+      "text": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants."
+     }
+    },
+    {
+     "id": "79446c5e3a219882a3d765ab",
+     "source": "mit",
+     "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+     "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+     "date": "2026-12-31",
+     "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Fusion-Magnets-01.jpg?itok=2fNklFlC",
+     "publishedAt": "2026-12-31T16:00:00+00:00",
+     "guid": "37602fd7494ad6a99228f9fd",
+     "topic": "AI & ML",
+     "summary": {
+      "kind": "excerpt",
+      "text": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors."
+     }
+    },
+    {
+     "id": "fdc2e341ddb603eb1c98820f",
+     "source": "tc",
+     "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+     "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+     "date": "2026-12-31",
+     "image": "",
+     "publishedAt": "2026-12-31T16:00:00+00:00",
+     "guid": "5a55c079a49b632f466846fa",
+     "topic": "AI & ML",
+     "summary": {
+      "kind": "excerpt",
+      "text": "Here's the full list of startups that were minted as unicorns this year."
+     }
+    },
+    {
+     "id": "4e832ca53cd148d20631b360",
+     "source": "wired",
+     "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+     "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+     "date": "2026-12-31",
+     "image": "",
+     "publishedAt": "2026-12-31T11:00:00+00:00",
+     "guid": "517d15f50a44ae2e606d58ca",
+     "topic": "Robotics",
+     "summary": {
+      "kind": "excerpt",
+      "text": "Answer these 12 questions to find out."
+     }
+    },
+    {
+     "id": "e76f3dd2dcac7598061c51f5",
+     "source": "bbc",
+     "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+     "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+     "date": "2026-12-30",
+     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+     "publishedAt": "2026-12-31T01:38:59+00:00",
+     "guid": "01f01d90b09c6e0bc2821478",
+     "topic": "Cybersecurity",
+     "summary": {
+      "kind": "excerpt",
+      "text": "The retailer shut down its website earlier this month after hackers gained access to its systems."
+     }
+    },
+    {
+     "id": "da296a7535e0d9abcc7e932c",
+     "source": "tc",
+     "title": "The worst hacks, breaches, and cyberattacks of 2026",
+     "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+     "date": "2026-12-30",
+     "image": "",
+     "publishedAt": "2026-12-30T17:05:00+00:00",
+     "guid": "badf31f194f124e00c61a7b1",
+     "topic": "Cybersecurity",
+     "summary": {
+      "kind": "excerpt",
+      "text": "Thanks to a massive uptick in cyberattacks, 2026 has made clear that cyber is no longer a background concern."
+     }
+    },
+    {
+     "id": "ba84cdee5e88bea5f6136701",
+     "source": "github",
+     "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+     "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+     "date": "2026-12-30",
+     "image": "https://blog.github.com/media/blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/header.png",
+     "publishedAt": "2026-12-30T16:00:00+00:00",
+     "guid": "65133ad1a7f1db45f1f10557",
+     "topic": "Software engineering",
+     "summary": {
+      "kind": "excerpt",
+      "text": "In Building an agentic memory system for GitHub Copilot, check out how coding agent, CLI, and code review can share what they learn."
+     }
+    },
+    {
+     "id": "3e6b1d8bc0d5f94cf87d3c36",
+     "source": "ieee",
+     "title": "Top Tech 2027",
+     "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+     "date": "2026-12-30",
+     "image": "https://spectrum.ieee.org/media-library/colorful-tech-poster-reading-top-tech-2027-innovation-in-interesting-times.png?id=69049141&width=980",
+     "publishedAt": "2026-12-30T13:51:35+00:00",
+     "guid": "dfc027882e1e5bb82d981e4e",
+     "topic": "Data & systems",
+     "summary": {
+      "kind": "excerpt",
+      "text": "Better data centers, wheeled humanoids, underwater volcano power, and other things to look for in the year ahead."
+     }
+    },
+    {
+     "id": "68e7d33af5491c196c92ee6b",
+     "source": "ars",
+     "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+     "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+     "date": "2026-12-30",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp",
+     "publishedAt": "2026-12-30T13:00:27+00:00",
+     "guid": "b8b667d26a1214ca519c8ba8",
+     "topic": "Software engineering",
+     "summary": {
+      "kind": "excerpt",
+      "text": "Op-ed: A fridge should keep food cold, even without the latest software."
+     }
+    },
+    {
+     "id": "097efb9d640c9bf55a070ea2",
+     "source": "ncsc",
+     "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+     "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+     "date": "2026-12-30",
+     "image": "",
+     "publishedAt": "2026-12-30T12:00:00+00:00",
+     "guid": "9659a2fdd904ce578d768710",
+     "topic": "Cybersecurity",
+     "summary": {
+      "kind": "excerpt",
+      "text": "NCSC CEO Richard Horne reinforces the importance of urgent action on post-quantum cryptography migration following an update from US advisory."
+     }
+    },
+    {
+     "id": "b036429202ece5acd17ca316",
+     "source": "wired",
+     "title": "Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot",
+     "url": "https://www.wired.com/story/best-pet-hair-vacuums/",
+     "date": "2026-12-30",
+     "image": "",
+     "publishedAt": "2026-12-30T11:30:00+00:00",
+     "guid": "db041bd075f7d3f9692d2679",
+     "topic": "Robotics",
+     "summary": {
+      "kind": "excerpt",
+      "text": "The best vacuum for pet hair is one that actually sucks up the fur."
+     }
+    },
+    {
+     "id": "ea0cbc26b9021e27952c0e9c",
+     "source": "wired",
+     "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+     "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+     "date": "2026-12-30",
+     "image": "",
+     "publishedAt": "2026-12-30T11:00:00+00:00",
+     "guid": "cfdc7f618a5ac1971e13226d",
+     "topic": "Cybersecurity",
+     "summary": {
+      "kind": "excerpt",
+      "text": "Put simply: People are giving AI agents more data and dramatically more digital access than they have ever granted to other tech giants."
+     }
+    },
     {
      "id": "76f20a439600c548d4d18e57",
      "source": "mstoday",
