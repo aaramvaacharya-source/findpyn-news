@@ -282,7 +282,12 @@ class Reliability(TestCase):
                 patch.object(n, "fetch", return_value=(html, a["url"])),
             ):
                 row = n.verify(a, DAY)
-                self.assertEqual(bool(row and row.get("_needsPrimary")), expected)
+                self.assertEqual(bool(row), expected)
+                if row:
+                    row.pop("_prose", None)
+                    row.pop("_description", None)
+                    self.assertNotIn("_needsPrimary", row)
+                    self.assertEqual(n.merge(DAY, [], [row], [])[0], [row])
 
     def test_canonical_date_and_injection(self):
         a = story()
@@ -681,57 +686,49 @@ class Reliability(TestCase):
             self.assertIsNotNone(verified)
             self.assertNotIn("_needsPrimary", verified)
 
-    def test_world_needs_distinct_publishers_reporting_the_same_event(self):
-        a = world("mit")
-        for other in [a, world("mit", "copy"), world("tr"), world("bbc", title="New rules for robot cars"),
-                      dict(world("bbc"), publishedAt=""), dict(world("bbc"), source="unknown"),
-                      dict(world("bbc"), date="2026-12-19", publishedAt="2026-12-19T06:00:00Z")]:
-            self.assertFalse(n.merge(DAY, [], [a, other], [])[0], other)
-        self.assertFalse(n.merge(DAY, [], [world("google"), world("deepmind")], [])[0])
-        self.assertFalse(n.merge(DAY, [], [world("ars"), world("wired")], [])[0])
-        self.assertFalse(n.merge(DAY, [], [dict(a, guid="same"), dict(world("bbc"), guid="same")], [])[0])
-        local = story(title=a["title"])
-        self.assertEqual(n.merge(DAY, [], [a, local], [])[0], [local])
-        self.assertFalse(n.merge(DAY, [a], [], [n.mark(a)])[0])
+    def test_one_verified_world_publisher_is_enough(self):
+        for key in ("mit", "bbc", "ieee"):
+            article = world(key)
+            rows, history = n.merge(DAY, [], [article], [])
+            self.assertEqual(rows, [article])
+            n.validate({"version": 1, "editions": [{"day": DAY.isoformat(), "worldMinSources": 1,
+                        "builtAt": "2026-12-21T12:00:00Z", "stories": rows}]}, history)
+            self.assertEqual(n.merge(DAY, [], [article], history)[0], [article])
+            self.assertEqual(n.merge(DAY, rows, [], history)[0], [article])
 
-    def test_world_matching_and_evidence(self):
+    def test_world_rejects_untrusted_expired_and_unverified_articles(self):
+        a = world("bbc")
+        for bad in (dict(a, publishedAt=""), dict(a, publishedAt="2026-12-20T18:00:00"),
+                    dict(a, source="unknown"), dict(a, url="https://untrusted.invalid/story"),
+                    dict(a, date="2026-12-19", publishedAt="2026-12-19T06:00:00Z"),
+                    dict(a, title="Rumors about new computing facilities"),
+                    dict(a, title="Sponsored content on robotics research")):
+            self.assertFalse(n.merge(DAY, [], [bad], [])[0], bad)
+        with patch.object(n, "BLOCKED", {a["url"]}):
+            self.assertFalse(n.merge(DAY, [a], [a], [n.mark(a)])[0])
+        expiry = datetime.fromisoformat("2026-12-22T18:00:00Z")
+        self.assertFalse(n.merge(expiry, [a], [], [n.mark(a)])[0])
+
+    def test_world_still_deduplicates_and_prefers_original(self):
         a = world("mit")
         b = world("bbc", title="Engineers launch optical chips for satellite networks")
-        rows, history = n.merge(DAY, [], [a, b, a], [])
-        self.assertEqual(len(rows), 1)
-        row = rows[0]
-        self.assertEqual(row["id"], a["id"])
-        self.assertEqual(row["corroboration"]["url"], b["url"])
-        self.assertNotIn("brief", row["corroboration"])
-        self.assertTrue(n.valid_evidence(row, DAY))
-        self.assertFalse(n.valid_evidence(row, DAY, {b["id"]}))
-        self.assertFalse(n.merge(DAY, rows, [a], history)[0])
-        self.assertEqual(n.merge(DAY, [], [a, b], history)[0], rows)
-        with patch.object(n, "BLOCKED", {b["url"]}):
-            self.assertFalse(n.merge(DAY, rows, [a, b], history)[0])
-            self.assertFalse(n.valid_evidence(row, DAY))
-        for evidence in [None, {}, a, dict(row["corroboration"], _prose="private"),
-                         dict(row["corroboration"], title="An unrelated report on electric cars")]:
-            invalid = dict(row, corroboration=evidence)
-            with self.assertRaisesRegex(ValueError, "second World publisher"):
-                n.validate({"version": 1, "editions": [{"day": DAY.isoformat(),
-                            "builtAt": "2026-12-21T12:00:00Z", "stories": [invalid]}]}, history)
-
-    def test_world_sensitive_report_needs_primary_and_distinct_coverage(self):
-        secondary = dict(world("bbc"), _needsPrimary=True)
-        self.assertFalse(n.merge(DAY, [], [secondary, world("ieee")], [])[0])
-        rows = n.merge(DAY, [], [secondary, world("mit")], [])[0]
-        self.assertEqual([r["source"] for r in rows], ["mit"])
-        self.assertNotIn("_needsPrimary", json.dumps(rows))
+        rows, history = n.merge(DAY, [], [b, a, a, world("mit", "copy")], [])
+        self.assertEqual(rows, [a])
+        self.assertEqual(n.merge(DAY, rows, [a], history)[0], [a])
+        self.assertEqual(n.merge(DAY, [], [b], [])[0], [b])
+        event = "CVE-2026-123456"
+        news = [dict(a, event=event), dict(world("bbc", title="An advisory on software security"), event=event)]
+        self.assertEqual(len(n.merge(DAY, [], news, [])[0]), 1)
         release = world("mit", title="Engineers launch GPT-7.2 for robotics projects")
         for title in ["Engineers launch GPT-7.3 for robotics projects",
                       "Engineers recall GPT-7.2 for robotics projects"]:
-            self.assertFalse(n.merge(DAY, [], [release, world("bbc", title=title)], [])[0])
+            self.assertEqual(len(n.merge(DAY, [], [release, world("bbc", title=title)], [])[0]), 2)
 
-    def test_world_evidence_checked_across_collections_and_morning_gate(self):
+    def test_world_standalone_article_across_morning_gate(self):
         campus = story()
         state = story("state", "Mississippi researchers study cybersecurity for ports", "msstate")
         primary, peer = world("mit"), world("bbc")
+        primary["_description"] = "Researchers tested the optical chips using a pair of satellites in low orbit."
         items = [campus, state, primary]
         def source(pair):
             key = pair[0]
@@ -745,21 +742,33 @@ class Reliability(TestCase):
             out = Path(folder)
             file = out / "feed.json"
             n.write_json(file, {"version": 1, "editions": [{"day": "2026-12-20",
-                         "builtAt": "2026-12-20T19:30:00Z", "stories": items}]})
+                         "builtAt": "2026-12-20T19:30:00Z", "stories": [campus, state, world("mit")]}]})
             n.write_json(out / "history.json", [n.mark(r) for r in items])
             t = datetime.fromisoformat("2026-12-21T05:10:00-06:00")
             m = n.build(out, t, prepare=True)
-            self.assertEqual(m["published_world"], 0)
+            self.assertEqual(m["published_world"], 1)
             self.assertEqual(m["published_mississippi"], 1)
             self.assertEqual(m["published_usm"], 1)
-            self.assertTrue(all(len(e["stories"]) == 2 for e in n.read_json(file, {})["editions"]))
+            editions = n.read_json(file, {})["editions"]
+            self.assertEqual([len(e["stories"]) for e in editions], [3, 3])
+            self.assertEqual(editions[0]["worldMinSources"], 1)
             items.append(peer)
             self.assertEqual(n.build(out, t, prepare=True)["published_world"], 1)
             data = n.read_json(file, {})
-            self.assertIn("corroboration", json.dumps(data))
-            self.assertEqual(n.build(out, t, prepare=True)["published_world"], 1)
+            self.assertNotIn("corroboration", json.dumps(data))
             items.remove(peer)
-            self.assertEqual(n.build(out, t, prepare=True)["published_world"], 0)
+            self.assertEqual(n.build(out, t, prepare=True)["published_world"], 1)
+            active = n.read_json(file, {})["editions"][0]
+            active.update(worldMinSources=2, complete=True)
+            active["stories"] = [r for r in active["stories"] if r["source"] != "mit"]
+            n.write_json(file, {"version": 1, "editions": [active]})
+            # Even a very recent edition with the old rule needs a fresh collection.
+            self.assertEqual(n.build(out, t, prepare=True, backup=True)["published_world"], 1)
+            latest = n.read_json(file, {})["editions"][0]
+            self.assertEqual(latest["worldMinSources"], 1)
+            article = next(r for r in latest["stories"] if r["source"] == "mit")
+            self.assertEqual(article["url"], primary["url"])
+            self.assertTrue(n.valid_summary(article["summary"], article["title"]))
 
     def test_soft_limits_fill_quiet_days_but_never_duplicate(self):
         names = ["Compilers", "Training", "Robotics", "Graph", "Clustering",
