@@ -5,8 +5,8 @@
    "day": "2026-12-31",
    "policy": 2,
    "reader": 0,
-   "builtAt": "2026-12-31T22:00:01+00:00",
-   "lastCheckedAt": "2026-12-31T22:00:01+00:00",
+   "builtAt": "2027-01-01T02:57:04+00:00",
+   "lastCheckedAt": "2027-01-01T02:57:04+00:00",
    "releaseAt": "2026-12-31T12:00:00+00:00",
    "checked": {
     "usm": "2026-12-31",
@@ -54,6 +54,21 @@
     "wired"
    ],
    "stories": [
+    {
+     "id": "782ddf09d23a38eb4b09ed89",
+     "source": "tc",
+     "title": "The government squeezes in one more startup stake before 2027",
+     "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+     "date": "2026-12-31",
+     "image": "",
+     "publishedAt": "2027-01-01T00:27:13+00:00",
+     "guid": "94efeac6565203f13a207ed7",
+     "topic": "AI & ML",
+     "summary": {
+      "kind": "excerpt",
+      "text": "As 2026 draws to a close, the government is lining up one last startup stake."
+     }
+    },
     {
      "id": "e383b51e9ebbe08439e17f85",
      "source": "tc",
@@ -252,36 +267,6 @@
      "summary": {
       "kind": "brief",
       "text": "An AI assistant that works across several apps can combine details about your life that a tracker on a single website would never see."
-     }
-    },
-    {
-     "id": "4c4342721f9b8cb0ecc8d263",
-     "source": "tc",
-     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-     "date": "2026-12-29",
-     "image": "",
-     "publishedAt": "2026-12-30T00:02:26+00:00",
-     "guid": "50304a584804ad5b9b434aeb",
-     "topic": "AI & ML",
-     "summary": {
-      "kind": "brief",
-      "text": "TechCrunch reports that Meta’s Alexandr Wang privately predicted AI could outperform people at building businesses, even as Mark Zuckerberg emphasized helping workers."
-     }
-    },
-    {
-     "id": "048fb5afdeea23ac46e66ea1",
-     "source": "tc",
-     "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-     "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-     "date": "2026-12-29",
-     "image": "",
-     "publishedAt": "2026-12-29T23:23:56+00:00",
-     "guid": "b3e26e2101cac3aa1ffc264e",
-     "topic": "Cybersecurity",
-     "summary": {
-      "kind": "brief",
-      "text": "TechCrunch reporters revisit investigations into defense, AI and electric vehicles, explaining how public records and confidential sources helped uncover the stories."
      }
     },
     {
