@@ -7,7 +7,7 @@
    "worldMinSources": 1,
    "reader": 0,
    "builtAt": "2027-01-01T20:11:10+00:00",
-   "lastCheckedAt": "2027-01-01T20:11:10+00:00",
+   "lastCheckedAt": "2027-01-02T01:22:43+00:00",
    "releaseAt": "2027-01-01T12:00:00+00:00",
    "checked": {
     "usm": "2027-01-01",
@@ -47,7 +47,6 @@
     "python",
     "quanta",
     "rust",
-    "stennis",
     "tc",
     "usm",
     "verge",
