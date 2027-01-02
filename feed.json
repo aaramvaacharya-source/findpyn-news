@@ -7,7 +7,7 @@
    "worldMinSources": 1,
    "reader": 0,
    "builtAt": "2027-01-02T08:08:34+00:00",
-   "lastCheckedAt": "2027-01-02T08:08:34+00:00",
+   "lastCheckedAt": "2027-01-02T11:27:10+00:00",
    "releaseAt": "2027-01-02T12:00:00+00:00",
    "checked": {
     "usm": "2027-01-02",
@@ -38,6 +38,7 @@
     "msresearch",
     "msstate",
     "mstoday",
+    "muw",
     "ncs4",
     "ncsc",
     "nist",
@@ -878,21 +879,6 @@
      "summary": {
       "kind": "excerpt",
       "text": "Here's the full list of startups that were minted as unicorns this year."
-     }
-    },
-    {
-     "id": "4e832ca53cd148d20631b360",
-     "source": "wired",
-     "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-     "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-     "date": "2026-12-31",
-     "image": "",
-     "publishedAt": "2026-12-31T11:00:00+00:00",
-     "guid": "517d15f50a44ae2e606d58ca",
-     "topic": "Robotics",
-     "summary": {
-      "kind": "excerpt",
-      "text": "Answer these 12 questions to find out."
      }
     },
     {
